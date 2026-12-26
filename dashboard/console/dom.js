@@ -24,6 +24,16 @@ const button = (text, onclick, cls, attrs) => h("button", {type: "button", cls, 
 const box = (title, ...body) => h("section", {cls: "box"}, title && h("h2", {}, title), body);
 const head = (title, text, ...side) => h("div", {cls: "head"}, h("div", {}, h("h1", {}, title), text && h("p", {cls: "muted"}, text)), side.length ? h("div", {cls: "row"}, side) : "");
 const redline = (wrong, truth, big) => h("div", {cls: "redline" + (big ? " big" : "")}, h("del", {}, h("span", {cls: "sr"}, "False: "), wrong), h("ins", {}, h("span", {cls: "sr"}, "True: "), truth));
+const icon = path => svg("svg", {viewBox: "0 0 24 24", class: "icon", "aria-hidden": "true"}, svg("path", {d: path}));
+const points = items => h("ul", {cls: "points"}, items.filter(Boolean).map(item => h("li", {}, item)));
+const pairs = rows => h("dl", {cls: "pairs"}, rows.map(([name, ...value]) => h("div", {}, h("dt", {}, name), h("dd", {}, value))));
+/* A section that opens when it is needed: the title says what is inside. */
+const fold = (title, hint, ...body) => h("details", {cls: "fold"}, h("summary", {}, title, hint && h("span", {cls: "hint"}, hint)), h("div", {cls: "fold-body"}, body));
+/* Real or invented: said with an icon, a word and a different outline. */
+const ORIGINS = {real: ["Real incident", "M12 3 20 6v6c0 5-3.6 7.8-8 9-4.4-1.2-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5"], synthetic: ["Synthetic test", "M9.5 3.5h5M10.5 3.5v6L5 19a1.2 1.2 0 0 0 1 1.7h12a1.2 1.2 0 0 0 1-1.7L13.5 9.500v-6M7.800 14.500h8.400"]};
+const origin = (kind, text) => h("span", {cls: `origin is-${kind}`}, icon(ORIGINS[kind][1]), text || ORIGINS[kind][0]);
+const outside = (url, text) => h("a", {href: url, target: "_blank", rel: "noopener noreferrer"}, text, h("span", {cls: "sr"}, " (opens in a new tab)"));
+const REPOSITORY = "https://github.com/shro-2002/countersign-recall", UPSTREAM = "https://github.com/o11y-dev/opentelemetry-skill/pull/132";
 const tag = (kind, text) => h("span", {cls: `tag is-${kind} ${kind === "idle" ? "" : kind}`}, text);
 function table(columns, rows, label) {
   return h("div", {cls: "scroll", tabindex: "0", role: "region", "aria-label": label},

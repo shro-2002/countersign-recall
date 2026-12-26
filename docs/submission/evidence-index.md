@@ -56,7 +56,7 @@ One line for each claim, with the judging criterion it supports. **Kind** says w
 | A stopped investigation resumes, and nothing is done twice | Theme 7 | Offline | `tests/test_orchestrator.py`, `tests/test_workflow.py` |
 | A finished recall was restored from Meko alone | Theme 7 | Live | `runs/live-recall-2.json`, `after_the_run` |
 | A refusal cannot slip in between approval and action | Technical | Offline | `tests/test_ledger.py`, on SQLite, PostgreSQL and YugabyteDB |
-| The audit chain shows later edits | Theme 7 | Live | Public page, *Audit*, *Integrity check* |
+| The audit chain shows later edits | Theme 7 | Live | Public page, *Audit*, *Integrity* |
 | Much of the loop exists elsewhere | Innovation | Public | [Comparison](../competitive-differentiation.md) |
 
 ## Not shown by anything here

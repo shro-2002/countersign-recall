@@ -16,8 +16,8 @@ Only the folder `dashboard/public/` is published: one page and one file of heade
 ## After, in a private window
 
 - [x] The page opens without a sign-in and the first box is *Why did the agent say that?*
-- [x] *Walk through one answer* goes through all four steps
-- [x] *Audit*, *Integrity check* verifies the records and catches a changed one
+- [x] *Start the 2-minute walkthrough* goes through all six steps, *Evidence tour* through its four stops
+- [x] *Audit*, *Integrity* verifies the records and catches a changed one
 - [x] The developer tools show one request and no error
 - [x] It works on a phone
 - [x] The address is in the README

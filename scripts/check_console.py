@@ -3,7 +3,8 @@ whole investigation from the report form to the recovery report (scripts/demo_se
 
 Needs Google Chrome. Playwright and axe-core come with the command and are not project dependencies. The live checks start
 the real server on the synthetic human-trial incident (scripts/human_approval_trial.py): no Meko, no model calls, no keys.
-Usage: uv run --with playwright --with axe-playwright-python python scripts/check_console.py [page.html] [--shots DIR]
+Usage: uv run --with playwright --with axe-playwright-python python scripts/check_console.py [page.html] [--shots DIR] [--only layouts,links,...]
+The parts do not depend on each other, so several commands with different --only values can run at the same time.
 """
 
 import asyncio
@@ -16,6 +17,7 @@ import tempfile
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
+from itertools import pairwise
 from pathlib import Path
 from urllib.parse import quote
 
@@ -31,10 +33,11 @@ import human_approval_trial as trial  # noqa: E402
 
 from countersign import app  # noqa: E402
 
-SIZES = {"mobile": (375, 812), "tablet": (768, 1024), "small-laptop": (1024, 768), "laptop": (1280, 800)}
+SIZES = {"small-mobile": (320, 640), "mobile": (375, 812), "tablet": (768, 1024), "small-laptop": (1024, 768), "laptop": (1280, 800), "desktop": (1440, 900), "wide": (1920, 1080)}
 WORKSPACES = ("overview", "incidents", "investigation", "recovery", "monitoring", "audit")
 DEEP = (*WORKSPACES, "investigation/RC-31", "recovery/RC-31?show=notes", "audit/integrity", "audit/approvals", "audit/benchmarks",
-        "audit/advisory", "audit/restatement", "audit/reproduce")
+        "audit/advisory", "audit/second", "audit/architecture", "audit/restatement", "audit/reproduce")
+STORY_STEPS = {"decision": 6, "vendors": 3, "rebuild": 4, "ledger": 3}
 REVIEWER, TOKEN = "R0", "check-console-token-0001"
 failures: list[str] = []
 
@@ -59,6 +62,7 @@ def serve(page: Path) -> str:
 def open_page(browser, url: str, size: str = "laptop", scheme: str = "light") -> tuple[Page, list[str]]:
     width, height = SIZES[size]
     context = browser.new_context(viewport={"width": width, "height": height}, color_scheme=scheme, reduced_motion="reduce")
+    context.add_init_script(f"localStorage.setItem('countersign.theme', localStorage.getItem('countersign.theme') || '{scheme}')")  # the page starts dark for a new visitor
     page, errors = context.new_page(), []
     page.set_default_timeout(10_000)
     page.on("pageerror", lambda e: errors.append(str(e)))
@@ -116,22 +120,102 @@ def check_counts(page: Page) -> None:
 
 def check_tour(browser, url: str) -> None:
     page, errors = open_page(browser, url)
-    check("nothing covers the first page, and it answers six questions", not page.locator("#dialog").is_visible() and page.locator("#six-answers dt").count() == 6)
-    decision = page.inner_text("#decision")
-    check("the first page explains one real decision", all(words in decision for words in ("PENDING", "WITHDRAWN", "0 of 4", "4 of 4", "No person approved")))
+    check("nothing covers the first page, and it answers six questions", not page.locator("#dialog").is_visible() and page.locator("#six-answers summary").count() == 6)
+    page.locator("#first-incidents summary", has_text="Lobby kiosk").click()
     check("the first page explains one blocked customer", "That points to the false notes as the cause" in page.inner_text("#main"))
-    page.click("#start-tour")
+    page.click("#evidence")
     steps = 0
     while page.locator("#tour").is_visible() and steps < 12:
         page.wait_for_timeout(200)
-        check(f"tour step {steps + 1} points at something on the page: {page.inner_text('#tour-title')}", page.locator(".spot:visible").count() == 1)
+        check(f"tour stop {steps + 1} points at something on the page: {page.inner_text('#tour-title')}", page.locator(".spot:visible").count() == 1)
         if page.locator("#tour-next").is_disabled():
             check(f"tour step {steps + 1} can be skipped", page.locator("#tour button", has_text="Skip").count() == 1)
             page.locator("#integrity button", has_text="Change one record").click()
             page.wait_for_function("!document.querySelector('#tour-next').disabled")
         page.click("#tour-next")
         steps += 1
-    check("the tour has 4 steps and ends", steps == 4 and not errors)
+    check("the tour has 4 stops and ends", steps == 4 and not errors)
+
+
+def lit(page: Page) -> set[str]:
+    return set(page.eval_on_selector_all("#map .is-on[data-node]", "all => all.map(e => e.dataset.node)"))
+
+
+def check_walkthrough(browser, url: str) -> None:
+    """The first screen says what went wrong; the six steps explain it with the keyboard alone and light up the parts involved."""
+    page, errors = open_page(browser, url)
+    first = page.inner_text("#decision")
+    check("the first screen names the wrong and the right answer", "PENDING" in first and "WITHDRAWN" in first)
+    fits = "id => { const r = document.querySelector(id).getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }"
+    check("the walkthrough, its map and its Next button are above the fold", all(page.evaluate(fits, target) for target in ("#start-walkthrough", "#map", "#story-next")))
+    check("four numbers, each with its experiment", page.locator("#metrics .metric").count() == 4 == page.locator("#metrics .origin").count())
+    page.evaluate("scrollTo(0, 900)")
+    page.click("#start-walkthrough")
+    page.wait_for_function("document.activeElement.id === 'story-next'")
+    told, parts = page.inner_text("#decision .story-body"), [lit(page)]
+    for step in range(2, 7):
+        page.keyboard.press("Enter")
+        page.wait_for_function("n => document.querySelector('#story-count').textContent.startsWith(`Step ${n} of`)", arg=step)
+        told += page.inner_text("#decision .story-body")
+        parts.append(lit(page))
+    check("the walkthrough tells the decision, its cause, the approval, the result and the limits",
+          all(words in told for words in ("PENDING", "check the live advisory before acting", "122", "06:16:21", "4 of 4", "0 of 4", "No person approved", "with AI help", "not proof of cause", "public files are not yet")))
+    check("each step lights up other parts of the system", all(parts) and all(a != b for a, b in pairwise(parts)) and {"traces"} <= parts[1] and {"person", "ledger"} <= parts[3])
+    page.reload()
+    page.wait_for_selector("#main h1")
+    check("the address keeps the step", "Step 6 of 6" in page.inner_text("#story-count"))
+    page.evaluate("go('overview?story=decision&step=2')")
+    page.wait_for_timeout(100)
+    page.focus("#story-back")
+    page.keyboard.press("Enter")
+    check("going back to the first step keeps the keyboard focus", page.evaluate("document.activeElement.id") == "story-next")
+    page.locator("#map .unit").first.click()
+    page.locator("#decision button", has_text="Back to the story").focus()
+    page.keyboard.press("Enter")
+    check("closing a part keeps the keyboard focus", page.evaluate("document.activeElement.id") == "story-next")
+    page.evaluate("go('overview?story=decision&step=6')")
+    page.click("#start-tour")
+    page.wait_for_selector("#trace.spot")
+    check("the last step leads to the evidence", page.locator("#tour").is_visible() and page.locator("#trace").count() == 1)
+    page.keyboard.press("Escape")
+    check("ending the tour leaves the focus on something visible", page.evaluate("document.activeElement.checkVisibility() && document.activeElement !== document.body"))
+    broken = []
+    for story, steps in STORY_STEPS.items():
+        for step in range(1, steps + 1):
+            page.evaluate("path => go(path)", f"overview?story={story}&step={step}")
+            page.wait_for_timeout(60)
+            text = page.inner_text("#decision")
+            if f"Step {step} of {steps}" not in text or not lit(page) or page.locator(".story-body .limit").inner_text() == "":
+                broken.append(f"{story} {step}")
+    check(f"every story step has text, a limit and lit parts {broken}", not broken)
+    parts_told = []
+    for part in page.locator("#map .unit").all():
+        part.click()
+        parts_told.append("In the recording" in page.inner_text("#decision .story-body"))
+        page.locator("#decision button", has_text="Back to the story").click()
+    check("each of the 11 parts says what it did", len(parts_told) == 11 and all(parts_told))
+    check(f"no script errors in the walkthrough {errors[:2]}", not errors)
+
+
+def check_origins(page: Page) -> None:
+    """Real and synthetic are told apart on every page that shows results."""
+    unmarked = []
+    for path in DEEP:
+        visit(page, path)
+        if path not in ("audit/benchmarks", "audit/reproduce") and not page.locator("#main .origin:visible").count():
+            unmarked.append(path)
+    check(f"every page says whether it is real or synthetic {unmarked}", not unmarked)
+    visit(page, "incidents")
+    page.locator("select").nth(0).select_option("Real")
+    check("the incidents can be filtered by origin", page.locator("#main .box").count() == 2)
+    page.locator("select").nth(0).select_option("All")
+    missed = []
+    for words in ("fraud ring", "front for stolen", "GHSA-gcqx", "GO-2026-4923"):
+        page.fill("#find", words)
+        if page.locator("#main .box").count() != 1 or "No incident matches" in page.inner_text("#main"):
+            missed.append(words)
+    check(f"the search finds words of the claim and identifiers {missed}", not missed)
+    page.fill("#find", "")
 
 
 def check_practice_rules(page: Page) -> None:
@@ -417,26 +501,30 @@ def main() -> int:
     args = sys.argv[1:]
     shots = Path(args.pop(args.index("--shots") + 1)) if "--shots" in args else None
     args = [a for a in args if a != "--shots"]
+    only = args.pop(args.index("--only") + 1).split(",") if "--only" in args else []
+    args = [a for a in args if a != "--only"]
     source = Path(args[0]) if args else ROOT / "dashboard" / "app.html"
     if shots:
         shots.mkdir(parents=True, exist_ok=True)
     url = serve(source.resolve())
-    with sync_playwright() as p:
-        browser = p.chromium.launch(channel="chrome")
-        check_layouts(browser, url, shots)
-        page, _ = open_page(browser, url)
-        check_links(page)
-        check_counts(page)
-        check_practice_rules(page)
-        check_tour(browser, url)
-        check_accessibility(browser, url)
-        with tempfile.TemporaryDirectory() as folder:
-            check_other_outcomes(browser, source, Path(folder))
-            check_public_is_offline(browser, source, Path(folder))
-            check_live(browser, source, Path(folder))
-            check_investigation(browser, source, Path(folder), shots)
-            check_reliance(browser, source, Path(folder), shots)
-            check_reported_date(browser, source, Path(folder), shots)
+    with sync_playwright() as p, tempfile.TemporaryDirectory() as folder:
+        browser, scratch = p.chromium.launch(channel="chrome"), Path(folder)
+
+        def on_one_page(*checks) -> None:
+            page, _ = open_page(browser, url)
+            for run in checks:
+                run(page)
+        parts = {
+            "layouts": lambda: check_layouts(browser, url, shots),
+            "links": lambda: on_one_page(check_links, check_counts, check_origins, check_practice_rules),
+            "walkthrough": lambda: (check_walkthrough(browser, url), check_tour(browser, url)),
+            "accessibility": lambda: check_accessibility(browser, url),
+            "outcomes": lambda: (check_other_outcomes(browser, source, scratch), check_public_is_offline(browser, source, scratch)),
+            "live": lambda: (check_live(browser, source, scratch), check_reported_date(browser, source, scratch, shots)),
+            "investigation": lambda: check_investigation(browser, source, scratch, shots),
+            "reliance": lambda: check_reliance(browser, source, scratch, shots)}
+        for name in only or parts:
+            parts[name]()
         browser.close()
     print(f"{len(failures)} problem(s)")
     return 1 if failures else 0

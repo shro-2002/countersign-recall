@@ -39,4 +39,4 @@ Hint: *Recovery*, needs a person.
 
 ## T6. Proof
 `unaided` if they reach *Audit and evidence*, check the records and can say what the result means. A bonus observation, not a
-requirement: changing one record is caught. Hint: *Integrity check*.
+requirement: changing one record is caught. Hint: *Integrity*.

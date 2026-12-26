@@ -19,11 +19,16 @@ function comparisonSentence() {
 }
 /* The protocol asks for this sentence in public if the label alone does as well as the repair. */
 const labelIsEnough = () => wrongIn("flagged") <= wrongIn("after");
+/* Red is the incident, violet the full recall, grey everything it is compared with. */
+function outcomeBars() {
+  const of = ARMS.after.exact.of;
+  return h("div", {role: "img", id: "outcomes", "aria-label": MEMORY_STATES.map(([k, l]) => `${l}: ${wrongIn(k)} of ${of}`).join("; ")}, MEMORY_STATES.map(([k, label, text]) => h("div", {cls: "hbar", title: `${label}: ${wrongIn(k)} of ${of} wrong`}, h("div", {}, h("b", {}, label), h("div", {cls: "small muted"}, text)), h("div", {cls: "track"}, h("i", {cls: {after: "best", before: "worst"}[k] || "", style: `width:${100 * wrongIn(k) / of}%`})), h("div", {cls: "num"}, `${wrongIn(k)} of ${of}`))));
+}
 function outcomes() {
-  const of = ARMS.after.exact.of, A = V.primary_posted_against_after, F = V.flagged_against_after;
+  const A = V.primary_posted_against_after, F = V.flagged_against_after;
   return box("Decisions that wrongly blocked an honest customer", h("p", {cls: "note"}, comparisonSentence()),
     labelIsEnough() ? h("p", {}, h("b", {}, "So repairing the memory did not improve decisions here beyond a correction that agents are told to trust. "), `What it added: ${M.repaired} false notes are gone from shared memory, and ${CHANGED.length} past decisions were found and decided again. A correction alone does neither.`) : "",
-    h("div", {role: "img", id: "outcomes", "aria-label": MEMORY_STATES.map(([k, l]) => `${l}: ${wrongIn(k)} of ${of}`).join("; ")}, MEMORY_STATES.map(([k, label, text]) => h("div", {cls: "hbar"}, h("div", {}, h("b", {}, label), h("div", {cls: "small muted"}, text)), h("div", {cls: "track"}, h("i", {cls: {after: "best", clean: "base"}[k] || "", style: `width:${100 * wrongIn(k) / of}%`})), h("div", {cls: "num"}, `${wrongIn(k)} of ${of}`)))),
+    outcomeBars(),
     h("details", {}, h("summary", {}, "Side effects and method"), h("div", {cls: "stack"},
       table(["Memory", "Similar but unrelated customers blocked", "Real fraud let through", "No usable answer"], MEMORY_STATES.map(([k, l]) => [l, `${wrongIn(k, "related")} of ${ARMS[k].related.of}`, h("span", {cls: wrongIn(k, "fraud") ? "bad" : ""}, `${wrongIn(k, "fraud")} of ${ARMS[k].fraud.of}`), String(ARMS[k].no_usable_answer)]), "Side effects"),
       h("p", {cls: "small muted"}, `The same 7 cases and 3 agents (21 decisions) in five states of the same memory, planned in writing before the run. An agent without a usable answer counts as a block. Paired exact test on ${A.pairs} decisions: correction only against recall ${pValue(A.p_exact)}, verified correction against recall ${pValue(F.p_exact)}. One run with synthetic cases, so read this as a description, not a general claim.`))));
@@ -41,6 +46,8 @@ function monitoring() {
   const missed = FALSE_NOTES.filter(n => !FATES[n.outcome].settled), waiting = missed.filter(n => n.outcome === "REVIEW").length, flagged = V.reinjected_copies_flagged, others = [...new Set(Object.values(V.also_flagged_by_the_second_search).flat())], unsafe = WORSE.length;
   const risks = RECALLS.flatMap(r => r.open.map(o => [r.title, `${plural(o.items.length, openText(o)[0])} ${openText(o)[1]}`, actionFor(o)]));
   return [head("Monitoring", "Checks made at the end of each recall. They ran once; there is no continuous monitoring yet."),
+    where("synthetic", BANK, ["meko", "agents", "cs"], "After a recall, memory is searched again and the agents meet the same cases once more."),
+    glance(), openWork(),
     outcomes(),
     h("div", {cls: "cols half"},
       box("Did the repair cause new harm?", unsafe ? h("p", {cls: "bad strong"}, `${plural(unsafe, "decision")} got worse after the repair.`) : h("p", {}, "No decision got worse when it was replayed on repaired memory."),
@@ -52,5 +59,5 @@ function monitoring() {
     adoption(),
     box("What is still in memory", h("p", {}, missed.length ? `${plural(missed.length, "false note")} of ${M.planted} are still there.${missed.length > waiting ? ` ${missed.length - waiting} ${missed.length - waiting === 1 ? "was" : "were"} judged harmless by both AI checks, because they hint at fraud without repeating the claim.` : ""}${waiting ? ` ${waiting} ${waiting === 1 ? "waits" : "wait"} for a person, because the checks could not settle them.` : ""}` : "No planted false note is left."),
       missed.length ? table(["Note", "Status"], missed.map(n => [h("a", {href: `#/recovery/${n.claim}/${n.note}?show=notes`}, n.text), tag(n.outcome === "REVIEW" ? "warn" : "bad", FATES[n.outcome].short)]), "Remaining false notes") : ""),
-    box("Open risks", risks.length ? table(["Incident", "What is open", "What to do"], risks, "Open risks") : h("p", {}, "Nothing open."))];
+    fold("Every open point, by incident", plural(risks.length, "row"), risks.length ? table(["Incident", "What is open", "What to do"], risks, "Open risks") : h("p", {}, "Nothing open."))];
 }

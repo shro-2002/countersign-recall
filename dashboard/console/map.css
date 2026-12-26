@@ -1,0 +1,39 @@
+/* The architecture map: parts are buttons on a grid, routes are drawn between their measured positions. */
+.map{position:relative;display:grid;grid-template-columns:minmax(98px,.5fr) minmax(0,1.6fr) minmax(128px,.6fr);grid-template-areas:"files meko agents" "person cs ledger";gap:34px 38px;align-content:start;--part:var(--act)}
+.map>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map path{fill:none;stroke:var(--line-strong);stroke-width:1.5;opacity:.38}.map path.is-on{stroke:var(--route);stroke-width:2.5;opacity:1}
+.map marker path{fill:var(--route);stroke:none;opacity:1}
+.r-bad{--route:var(--c-missed)}.r-good{--route:var(--good)}.r-act{--route:var(--act-fill)}.r-infra{--route:var(--infra)}.r-person{--route:var(--c-review)}
+.unit{position:relative;width:100%;min-height:0;padding:10px 13px;display:grid;gap:1px;align-content:center;background:var(--raised);border:1px solid var(--line);border-radius:var(--r-m);line-height:1.35}
+.unit b{font-size:14.5px;font-weight:600;letter-spacing:-.005em}.unit span{font-size:12.5px;color:var(--muted)}
+.unit .fact{justify-self:start;margin-top:5px;font-size:12.5px;font-weight:600;line-height:18px;padding:1px 8px;border-radius:5px;color:var(--ink);background:var(--sunk);border:1px solid var(--line-strong)}
+.unit .fact.is-bad{color:var(--bad);background:var(--bad-soft);border-color:var(--bad-line)}.unit .fact.is-good{color:var(--good);background:var(--good-soft);border-color:var(--good-line)}.unit .fact.is-person{color:var(--warn);background:var(--warn-soft);border-color:var(--warn-line)}
+.unit.is-on{border-color:var(--part);box-shadow:0 0 0 1px var(--part)}.unit[aria-pressed=true]{background:var(--act-soft);box-shadow:0 0 0 2px var(--focus)}
+.map.has-focus .unit:not(.is-on):not([aria-pressed=true]):not(:hover) b{color:var(--muted)}
+.unit.is-gone{border-style:dashed}
+.p-files{grid-area:files;align-self:center;--part:var(--c-missed)}.p-person{grid-area:person;--part:var(--c-review)}.p-cs{grid-area:cs;--part:var(--act)}.p-ledger{grid-area:ledger;--part:var(--infra)}
+.unit.for-bad{--part:var(--c-missed)}.unit.for-good{--part:var(--good)}.unit.for-person{--part:var(--c-review)}
+.meko{grid-area:meko;position:relative;margin-inline:20px;border:1px solid var(--line-strong);border-radius:14px;background:var(--act-soft);padding:12px 13px 13px;display:grid;gap:7px}
+.meko h4{margin:0;font-size:15.5px;font-weight:600;color:var(--act);display:flex;gap:8px;align-items:baseline}.meko h4 span{font-size:12.5px;font-weight:400;color:var(--muted)}
+.meko .unit{padding:7px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:1px 6px}.meko .unit>b,.meko .unit .fact{white-space:nowrap}.meko .unit>b{font-size:14px}.meko .unit>span:not(.fact){flex:1 0 100%;order:3}.meko .unit .fact{margin:0 0 0 auto;font-size:12px;padding:0 6px}
+.agents{grid-area:agents;display:grid;gap:12px;align-content:space-evenly}.agents .unit{--part:var(--act)}
+.phases{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:12.5px;color:var(--muted)}.phases i{font-style:normal}.phases i.is-on{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--act-fill);text-decoration-thickness:2px;text-underline-offset:4px}
+
+/* the story beside the map */
+.story{padding:0;gap:0;overflow:hidden}
+.story-tabs{display:flex;align-items:center;gap:2px;overflow-x:auto;padding:0 16px 0 10px;border-bottom:1px solid var(--line);background:var(--sunk)}
+.story-tabs .origin{margin-left:auto;flex:none}.story-tabs button{border:0;background:none;border-radius:0;white-space:nowrap;font-size:14.5px;color:var(--muted);padding:12px 12px;min-height:46px;border-bottom:2px solid transparent}.story-tabs button:hover{color:var(--ink)}.story-tabs button[aria-pressed=true]{color:var(--ink);font-weight:600;border-color:var(--act-fill)}
+.story-grid{display:grid;grid-template-columns:clamp(312px,26vw,390px) minmax(0,1fr)}
+.story-text{padding:16px 22px 18px;display:grid;grid-template-rows:auto 1fr auto;gap:12px;border-right:1px solid var(--line);min-height:500px}.story-text .row button{min-height:38px;padding:5px 14px}
+.story-body{display:grid;gap:12px;align-content:start}.story-body h3{font-size:21px;line-height:1.22;letter-spacing:-.02em}.story-body h3:focus{outline:none}
+.story-body .said{font-size:35px;line-height:1.05;font-weight:600;letter-spacing:-.03em}.said-pair{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:baseline}.said-pair .stack{display:contents}.said-pair .said{font-size:29px}.story-body .limit{font-size:13.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+.story-map{padding:20px 22px;min-width:0}
+.dots{display:flex;gap:4px;list-style:none;margin:0;padding:0}.dots button{width:27px;min-height:27px;padding:0;border-radius:var(--r-s);display:grid;place-items:center;font-size:13.5px;font-weight:600;border-color:var(--line);background:none;color:var(--muted)}.dots button[aria-current]{background:var(--act-fill);border-color:var(--act-fill);color:var(--act-ink)}.dots .is-past button{color:var(--ink);border-color:var(--line-strong)}
+.pairs{display:grid;gap:7px;margin:0}.pairs div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;border-top:1px solid var(--line);padding-top:7px}.pairs div:first-child{border-top:0;padding-top:0}.pairs dt{font-weight:400;color:var(--muted);font-size:14.5px}.pairs dd{font-weight:600;color:var(--ink);text-align:right}
+
+@media (max-width:1180px){.story-grid{grid-template-columns:minmax(0,1fr)}.story-text{border-right:0;border-bottom:1px solid var(--line);min-height:0}}
+@media (max-width:800px){.story-tabs{padding:0 6px}.story-tabs .origin{display:none}.story-text{padding:18px 16px 16px}.story-map{padding:16px}.story-body .said{font-size:31px}
+.map{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"files files" "meko meko" "agents agents" "cs cs" "person ledger";gap:10px}.map>svg{display:none}.meko{margin-inline:0}.agents{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.agents .unit{padding:9px 8px;align-content:start}
+.dots button{width:38px;min-height:44px}.story-text .row button{min-height:44px}.unit{min-height:48px}}
+@media (max-width:430px){.story-body h3{font-size:20px}}
+@media (prefers-reduced-motion:no-preference){.unit{transition:border-color .2s,box-shadow .2s}.map path.is-on{stroke-dasharray:7 5;animation:route .9s linear infinite}.map:not(.is-fresh) path.is-on{animation:none;stroke-dasharray:none}@keyframes route{to{stroke-dashoffset:-24}}}

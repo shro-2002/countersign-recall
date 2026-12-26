@@ -5,8 +5,8 @@ One question carries the film: **why did the agent say that?** It is the questio
 | | Open before you start | How |
 |---|---|---|
 | **A** | Meko portal: agent `otel-live-reviewer`, conversation "otel-live baseline" | [Steps](../meko-portal-demo.md#to-show-it-live-for-the-owner). Crop the address bar and the account name |
-| **B** | The public page, *Audit and evidence*, *Real advisory* | [shro-2002.github.io/countersign-recall/#/audit/advisory](https://shro-2002.github.io/countersign-recall/#/audit/advisory), window 1280 pixels wide |
-| **C** | The public page, *Integrity check* | [shro-2002.github.io/countersign-recall/#/audit/integrity](https://shro-2002.github.io/countersign-recall/#/audit/integrity) |
+| **B** | The public page, *Audit and evidence*, *Incident 1* | [shro-2002.github.io/countersign-recall/#/audit/advisory](https://shro-2002.github.io/countersign-recall/#/audit/advisory), window 1280 pixels wide |
+| **C** | The public page, *Integrity* | [shro-2002.github.io/countersign-recall/#/audit/integrity](https://shro-2002.github.io/countersign-recall/#/audit/integrity) |
 
 Everything on the page is a recording, and the page says so. No run is repeated for the film. If a number on the screen differs from this page, the screen is right.
 

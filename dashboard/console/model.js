@@ -62,7 +62,7 @@ const verdict = (v, expected) => h("span", {cls: "verdict" + (expected && v !== 
 // Severity follows from harm that was shown, not from a guess.
 function severityOf(recall) {
   const harmed = recall.changed.filter(r => r.expected === "ALLOW").length;
-  if (harmed) return {level: "High", why: `${plural(harmed, "honest customer decision")} went wrong because of it`};
+  if (harmed) return {level: "High", why: `${plural(harmed, "honest customer decision")} went wrong after agents had read it`};
   return recall.decisions.length ? {level: "Medium", why: "agents read it, but no decision changed"} : {level: "Low", why: "no agent read it"};
 }
 const STATES = {OPEN: ["warn", "Under investigation"], DETECTED: ["bad", "Detected"], CONTAINED: ["warn", "Contained"], WAITING: ["warn", "Awaiting approval"],

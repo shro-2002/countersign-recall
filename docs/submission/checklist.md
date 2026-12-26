@@ -17,7 +17,7 @@
 |---|---|---|
 | A multi-agent system that makes real decisions | Three bank agents, live on Meko Cloud, synthetic customers | Done |
 | Traces for 10 or more decisions | 36 traced decisions for each incident | Done |
-| "Explain this decision" for a non-technical reader, within 2 minutes | *Overview*, first box, *Why did the agent say that?*, then *Walk through one answer*; [Meko's portal](../meko-portal-demo.md); *Investigation*, any customer | Built. All of it is about 460 words, 2 minutes at 230 words a minute. **Not tried by an independent person** |
+| "Explain this decision" for a non-technical reader, within 2 minutes | *Overview*, *Start the 2-minute walkthrough*; [Meko's portal](../meko-portal-demo.md); *Investigation*, any customer | Built. All of it is about 460 words, 2 minutes at 230 words a minute. **Not tried by an independent person** |
 | An audit report made from trace data | *Download the recovery report*; for the real advisory it was stored in Meko and read back | Done |
 | Encouraged: replay or resume a failed workflow | Stop the demonstration and press *Resume*. A finished recall was restored from Meko alone, live | Done, and a run killed in the middle was continued from Meko, live |
 

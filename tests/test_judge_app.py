@@ -49,7 +49,7 @@ def test_console_leaves_out_meko_document_ids_and_shows_no_trial_result_before_t
 def test_every_link_in_the_console_leads_to_a_workspace():
     sources = {name: (build_judge_app.CONSOLE / f"{name}.js").read_text() for name in build_judge_app.SCRIPTS}
     main = sources["main"]
-    workspaces = set(re.findall(r"(\w+): \[\"", main[main.index("const WORKSPACES"):main.index("const icon")]))
+    workspaces = set(re.findall(r"(\w+): \[\"", main[main.index("const WORKSPACES"):main.index("function route")]))
     paths = {p for text in sources.values() for p in re.findall(r"""(?:link|go|metric)\(["`](\w+)""", text)}
     assert workspaces == {"overview", "incidents", "investigation", "recovery", "monitoring", "audit", "report"}
     assert paths and paths <= workspaces

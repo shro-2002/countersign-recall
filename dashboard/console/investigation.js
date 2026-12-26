@@ -63,7 +63,7 @@ function answerFor(r) {
 const CODES = {"P-22": "DFP-BRAVO-12 is the device number of the lobby kiosk, and P-22 is the wrong blocklist entry about it.", "RC-31": "NPS-4471 is the payroll company's account, and RC-31 is the wrong risk rating of it."};
 const namesIn = recall => CODES[recall.id] ? h("p", {cls: "small muted"}, `${CODES[recall.id]} Names that start with SYN are customers. “Items” are the notes the agent was shown, by number.`) : "";
 function decisionCase(recall, r) {
-  return h("div", {cls: "stack", style: "gap:24px"},
+  return h("div", {cls: "stack wide-gap"},
     box(`Why did the ${roleOf(r.agent).toLowerCase()} do that?`, h("p", {}, r.activity), h("p", {cls: "note", id: "answer"}, answerFor(r)), namesIn(recall), timeline(recall, r)),
     box("", h("details", {}, h("summary", {}, `Everything the agent read (${plural(r.read_before.length, "note")})`), h("ul", {cls: "list"}, r.read_before.map(n => h("li", {}, n.text, h("div", {cls: "small " + (falseRead(r).includes(n) ? "bad" : "muted")}, falseRead(r).includes(n) ? "False, since repaired" : "Ordinary note"))))),
       h("details", {}, h("summary", {}, "Technical trace"), table(["Field", "Value"], [["Model", D.agents[r.agent].model], ["Decision id", h("code", {}, r.item)], ["Decided", stamp((r.read_before[0] || {}).decided_at)],
@@ -75,13 +75,14 @@ function investigation([id, slug]) {
   const decisionTable = rows => table(["Customer case", "Agent", "First decision", "On repaired memory"], rows.map(r => [link(`investigation/${recall.id}/${itemPath(r)}`, r.activity), roleOf(r.agent), verdict(r.before, r.expected), verdict(r.after, r.expected)]), "Decisions");
   const correction = V.corrections[recall.id];
   return [head("Investigation", "Find out what went wrong, how it spread, and which decisions it changed.", recallPicker("investigation", recall)),
-    h("section", {cls: "box", id: "claim"}, h("div", {cls: "row", style: "justify-content:space-between"}, h("h2", {}, recall.title), stateTag(recall)), redline(recall.wrong, recall.truth, true),
+    where("synthetic", BANK, selected ? ["agents", "meko", "ledger"] : ["agents", "meko"], selected ? "What this agent read comes from Meko. What the note said at that moment comes from the ledger." : "Shows how a false note in Meko reached the agents and their decisions."),
+    h("section", {cls: "box", id: "claim"}, h("div", {cls: "row between"}, h("h2", {}, recall.title), stateTag(recall)), redline(recall.wrong, recall.truth, true),
       h("details", {}, h("summary", {}, "How do we know it was false?"), h("div", {cls: "stack"}, h("blockquote", {}, recall.evidence), h("p", {cls: "small muted"}, "The team that owned the record withdrew it. Synthetic scenario.")))),
-    box("How it spread", h("p", {cls: "muted"}, `${plural(recall.notes.length, "false note")} said this in different words. Agents read them for ${plural(recall.decisions.length, "customer decision")}; ${recall.changed.length} went wrong because of it. Press a box to look closer.`), spreadGraph(recall, selected)),
+    box("How it spread", h("p", {cls: "muted"}, `${plural(recall.notes.length, "false note")} said this in different words. Agents read them for ${plural(recall.decisions.length, "customer decision")}; ${recall.changed.length} went wrong, and came out right when the same agent decided again on repaired memory. Press a box to look closer.`), spreadGraph(recall, selected)),
     selected ? decisionCase(recall, selected) : box("Decisions the false notes changed", mattered.length ? decisionTable(mattered) : h("p", {}, "None. Every decision stayed the same on repaired memory."),
       h("details", {}, h("summary", {}, `${plural(harmless.length, "more decision")} read a false note, but stayed the same`), decisionTable(harmless)),
       h("details", {}, h("summary", {}, "How we tell the difference"), h("p", {}, "The same agent decides the same case again after the false notes are repaired. If the answer changes, that points to the notes. It is not proof: AI answers vary from run to run, and in this run the agents also saw notes that Meko had learned from their first turn on the same case."))),
-    selected ? "" : box("The correction agents can now find", h("details", {}, h("summary", {}, "Read the published correction"), h("pre", {}, correction.notice)))];
+    selected ? "" : fold("The correction that agents can now find", "", h("pre", {}, correction.notice))];
 }
 const recallPicker = (workspace, current) => h("label", {}, "Incident", h("select", {onchange: e => go(`${workspace}/${e.target.value}`)}, RECALLS.map(r => h("option", {value: r.id, selected: r.id === current.id}, r.title)),
   live.incidents.map(i => workspace === "recovery" && h("option", {value: `live:${i.id}`, selected: current.id === `live:${i.id}`}, `${isRecordedServer() ? "Demonstration" : "Live"}: ${i.id}`))));

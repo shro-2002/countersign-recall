@@ -67,7 +67,7 @@ def test_pages_and_errors_never_expose_secrets(server):
     assert call(server, "/api/incidents", {"id": "bad id!", "spec": {}})[0] == 400
     for body in pages:
         assert b"sk-ant" not in body and b"correct-horse" not in body
-    assert b"Two-minute answer" in pages[0]  # the console is served at /
+    assert b"2-minute walkthrough" in pages[0]  # the console is served at /
 
 
 def test_cross_site_and_rebinding_requests_are_refused(server):

@@ -40,7 +40,8 @@ function recovery([id, slug], query) {
   const selected = items.find(i => i.slug === slug) || listed.find(needsDecision) || listed[0], waiting = items.filter(i => needsDecision(i) && !["APPROVE", "REJECT"].includes(practiceFor(recall, i.id)));
   const groups = [...new Set(listed.map(i => i.group))].map(name => ({name, items: listed.filter(i => i.group === name)}));
   return [head("Recovery", "Review each fix before it counts. Nothing about a customer changes without an approval.", recallPicker("recovery", recall)),
-    box("", h("div", {cls: "row", style: "justify-content:space-between"}, h("h2", {}, recall.title), stateTag(recall)), phases(recall), recoveryBar(recall.notes), fateKey()),
+    where("synthetic", BANK, ["cs", "person", "ledger", "meko"], "A decision about a customer waits for an approval, and the ledger keeps it. Notes that both checking models call false are removed from Meko without asking; the unclear ones wait."),
+    box("", h("div", {cls: "row between"}, h("h2", {}, recall.title), stateTag(recall)), phases(recall), recoveryBar(recall.notes), fateKey()),
     h("nav", {cls: "subnav", "aria-label": "Filter fixes"}, Object.entries(SHOW).map(([key, text]) => h("a", {href: `#/recovery/${recall.id}?show=${key}`, "aria-current": key === show ? "true" : null}, text))),
     h("p", {}, h("b", {}, waiting.length ? `${waiting.length} of ${items.filter(needsDecision).length} decisions still wait for you` : "You have decided every item"), h("span", {cls: "muted"}, " in this practice copy.")),
     h("div", {cls: "cols half"},

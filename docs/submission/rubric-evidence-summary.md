@@ -10,11 +10,11 @@ notes. *Real*: SEC filings and a withdrawn security advisory.
 
 | Claim | Check it |
 |---|---|
-| The product uses five parts of Meko: conversations, decision traces, memory, knowledge, artifacts. The first three carry it; knowledge did not raise accuracy, and artifacts store the certificate. Learning is checked for new copies, but showed no benefit of its own. 956 successful calls in this run | Audit, *The audit question*; [architecture](architecture.md) |
-| The agent's reason is stored in Meko's native `reasoning` field: 54 of 54 came back unchanged | Audit, *The audit question* |
+| The product uses five parts of Meko: conversations, decision traces, memory, knowledge, artifacts. The first three carry it; knowledge did not raise accuracy, and artifacts store the certificate. Learning is checked for new copies, but showed no benefit of its own. 956 successful calls in this run | Audit, *Audit question*; [architecture](architecture.md) |
+| The agent's reason is stored in Meko's native `reasoning` field: 54 of 54 came back unchanged | Audit, *Audit question* |
 | "Why did the agent do that?" is answered from the trace: what it read, what it said, what the replay shows | Investigation, any customer |
 | Agents with different models find the published correction without being told: 18 of 18 unseen decisions found it, and a newcomer from a third model family got 6 of 6 right. It did not raise accuracy (17 of 18 before and after) | Monitoring, *Do other agents learn* |
-| Meko and YugabyteDB answer one audit question together, joined on Meko's ids. The database is ours, not part of Meko | Audit, *The audit question*; `src/countersign/validity.py` |
+| Meko and YugabyteDB answer one audit question together, joined on Meko's ids. The database is ours, not part of Meko | Audit, *Audit question*; `src/countersign/validity.py` |
 | Fresh agents were right in 0 of 4 answers before the correction and in 4 of 4 after it, and each found it by its own search. An agent with only a second account found it too. *Live, one incident; both accounts belong to one person* | [Protocol and result](../live-run-protocol.md), `runs/live-recall-2.json` |
 | Promotion after a person approved the exact words, traces with the steps of each search, the report read back from Meko, a finished recall restored from Meko's checkpoints. *Live* | `runs/live-recall-2.json` |
 | Meko's self-learning replayed earlier searches: 2 better and 2 slightly worse in the first incident, 8 of 8 better in the second. It rates searches, not answers. *Live* | `runs/live-recall-2.json`, `runs/second-incident.json` |
@@ -34,7 +34,7 @@ notes. *Real*: SEC filings and a withdrawn security advisory.
 | Is a correction enough? Measured against our own claim: a trusted correction did as well (0 of 21), a plain one worse but not clearly (5 of 21). The recall also removed the false notes and found the 10 wrong past decisions | Monitoring; [protocol](../cloud-recall-v3-protocol.md) |
 | 39 of 42 false notes found, 37 repaired, 0 of 49 true notes damaged | Overview; Recovery |
 | Cleaning up without destroying knowledge: 1 of 167 true facts lost, against 119 when every match is deleted (272 unseen notes) | Audit, *Benchmarks* |
-| A real case: 9 of 9 dated answers right after a restatement, 3 of 9 with deletion. *Real figures, simulated analyst* | Audit, *Real SEC case* |
+| A real case: 9 of 9 dated answers right after a restatement, 3 of 9 with deletion. *Real figures, simulated analyst* | Audit, *SEC case* |
 | One report starts everything; a person makes the judgements and no longer runs the stages: 3 operating steps instead of 8. Counted from the design, not timed | [Recovery completeness](../recovery-completeness.md) |
 | An unchanged decision is not taken as "nobody was harmed": wrong advice that a customer acted on goes to a person with quotes, dates and later decisions. *Reconstructed case, scripted answers; never run with real models* | `scripts/demo_server.py --incident BF-90`; `tests/test_harm.py`, `tests/test_reliance_case.py` |
 | What it leaves to a person, counted: 7 traces to judge instead of 27, and 3 instead of 7. A plain log search reached the same cases with fewer records in total, and with the agents asked again it also had no false leads. It repairs nothing | [Incident workload](../incident-workload.md) |
@@ -50,7 +50,7 @@ notes. *Real*: SEC filings and a withdrawn security advisory.
 | The whole application can be tried without keys, and resumes after a stop | `scripts/demo_server.py`, `tests/test_workflow.py` |
 | A rejection is final and cannot slip in between approval and action; tested on SQLite, YugabyteDB and PostgreSQL | `tests/test_ledger.py`, `tests/test_app.py` |
 | An interrupted or conflicting first start on YugabyteDB is finished by the next one, without touching existing data | `tests/test_schema_setup.py` |
-| The audit chain refuses edits; your browser verifies it | Audit, *Integrity check* |
+| The audit chain refuses edits; your browser verifies it | Audit, *Integrity* |
 | Each corrected file equals its original with exactly the approved text in place. No person approved the first published notice | `scripts/reconcile_approvals.py`, [record](../approval-record.md) |
 | The 22 registered public claims are recomputed from raw decisions | `scripts/reconcile_v3.py`, `scripts/validate_claims.py` |
 | The public page cannot reach the network (pinned content policy) and holds no credentials | `tests/test_judge_app.py`, `scripts/check_console.py` |
@@ -76,7 +76,7 @@ None of these is new by itself. For finding wrong decisions, a trusted correctio
 | An audit report that a person can read, written by code from the ledger | *Download the recovery report* in the demonstration |
 | The first page answers six questions about a real incident, the open ones included | Open the page |
 | Six workspaces that follow the work: Overview, Incidents, Investigation, Recovery, Monitoring, Audit | Open the page |
-| One real answer explained on the first screen, and a walk of four steps through its proof, about 460 words in all | *Why did the agent say that?*, *Walk through one answer* |
+| One real answer explained on the first screen, and a walk of six steps through its proof | *Overview*, *Start the 2-minute walkthrough* |
 | Failures are as visible as successes | Monitoring, *What is still in memory* and *Open risks* |
 | Phone to laptop, light and dark, keyboard, no serious accessibility problem found by axe | `scripts/check_console.py` |
 

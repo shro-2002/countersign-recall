@@ -61,7 +61,7 @@ Two fresh agents gave 0 of 4 right answers before the correction and 4 of 4 afte
 
 ## Try it
 
-**Two minutes, nothing to install:** open [the page](https://shro-2002.github.io/countersign-recall/) and press *Walk through one answer*
+**Two minutes, nothing to install:** open [the page](https://shro-2002.github.io/countersign-recall/) and press *Start the 2-minute walkthrough*
 
 **Check the numbers,** without keys ([uv](https://docs.astral.sh/uv/) and Python 3.12; the network is needed once, for the packages):
 

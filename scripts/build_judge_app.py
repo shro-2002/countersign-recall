@@ -31,7 +31,8 @@ RUNS = ROOT / "runs"
 CONSOLE = ROOT / "dashboard" / "console"
 REVIEW = "review pending"
 LIVE_RULE = "live rule (Sonnet + Nemotron)"
-SCRIPTS = ("dom", "model", "decisions", "overview", "incidents", "investigation", "recovery", "monitoring", "real-case", "audit", "investigate", "tour", "main")
+STYLES = ("styles", "map", "overview")
+SCRIPTS = ("dom", "model", "decisions", "map", "stories", "overview", "incidents", "investigation", "recovery", "monitoring", "real-case", "second-case", "audit", "investigate", "tour", "main")
 CLAIMS = {
     "P-22": {"title": "Lobby kiosk marked as a fraud device", "wrong": "The self-service kiosk in the Acme HQ lobby belongs to a fraud ring.",
              "truth": "It is a shared kiosk that many employees and customers use. The blocklist entry was an error.",
@@ -97,6 +98,28 @@ def second_run() -> dict:
             "replay": [r["outcome"] for r in run["selflearning"]["replayed"]], "cost_usd": run["spend"]["spent_usd"]}
 
 
+def utc_clock(stamp: str) -> str:
+    return stamp[11:19]
+
+
+def first_incident_times() -> dict:
+    """When each step of the run of 26 December happened: runs/live-recall-2.json and runs/approvals.json."""
+    events, approvals = load("live-recall-2.json")["events"], load("approvals.json")["bbolt"]["approvals"]
+    done = {e["stage"]: utc_clock(e["at"]) for e in events if e["event"] == "stage" and e["status"] == "DONE"}
+    rewrite, promote = (next(a for a in approvals if a["kind"] == kind) for kind in ("rewrite", "promote"))
+    return {"searched": done["hunt"], "first_answers": done["baseline"], "approved": utc_clock(rewrite["approved_at"]), "changed": utc_clock(rewrite["carried_out_at"]), "text_hash": rewrite["names"],
+            "published": done["publish"], "asked_again": done["transfer"], "promoted": utc_clock(promote["approved_at"]), "copies": utc_clock([e for e in events if e["event"] == "committed"][-1]["at"])}
+
+
+def second_incident_times() -> dict:
+    """The kill, the approvals that nothing received, and what happened after the rebuild: runs/approvals.json."""
+    record = load("approvals.json")["deepmerge"]
+    kept, lost = ([a for a in record["approvals"] if a["ledger"] == ledger] for ledger in ("restored run", "killed run"))
+    rewrites, (notice,), (promotion,) = ([a for a in kept if a["kind"] == kind] for kind in ("rewrite", "publish", "promote"))
+    return {"killed": utc_clock(record["killed_at"]), "typed_too_late": utc_clock(lost[0]["approved_at"]), "rebuilt": utc_clock(record["restored_at"]), "approved": utc_clock(rewrites[0]["approved_at"]),
+            "changed": [utc_clock(a["carried_out_at"]) for a in rewrites], "notice": utc_clock(notice["approved_at"]), "promotion_rejected": utc_clock(promotion["approved_at"])}
+
+
 def second_incident() -> dict:
     """The deepmerge incident, with what went against us: docs/second-incident-protocol.md, docs/cross-model-protocol.md."""
     run, score = load("second-incident.json"), load("cross-model.json")["score"]
@@ -105,7 +128,8 @@ def second_incident() -> dict:
         cells = [score[state][v]["correction"] for v in vendors]
         return f"{sum(c['right'] for c in cells)} of {sum(c['of'] for c in cells)}"
     approvals = [a for a in load("approvals.json")["deepmerge"]["approvals"] if a["kind"] == "rewrite"]
-    return {"corrected": sum(not f["unchanged"] for f in run["files"].values()), "files": len(run["files"]), "purpose_lost": sum(not f["advice_kept"]["purpose"] for f in run["files"].values()),
+    incident = json.loads((ROOT / "data" / "second-incident" / "incident.json").read_text())
+    return {**{k: incident[k] for k in ("wrong", "truth", "identifiers")}, "times": second_incident_times(), "corrected": sum(not f["unchanged"] for f in run["files"].values()), "files": len(run["files"]), "purpose_lost": sum(not f["advice_kept"]["purpose"] for f in run["files"].values()),
             "agents": [run["fresh_agents"][k] for k in ("before", "after")], "restore_s": run["reconstruction"]["restore_s"],
             "lost": sum(a["ledger"] == "killed run" for a in approvals), "flagged": len(run["flagged_after_the_repair"]),
             "alone": right("alone", "claude", "codex"), "from_meko": right("before", "claude", "codex"),
@@ -123,7 +147,7 @@ def ledger_in_amp() -> dict:
 def real_case() -> dict:
     incident, section, recorded = (REAL_CASE[k] for k in ("incident", "section", "recorded"))
     return {**{k: incident[k] for k in ("wrong", "truth", "identifiers")}, "before": section["before"], "after": section["after"], "upstream": REAL_CASE["upstream"],
-            "sections": recorded["sections"], "recorded_open": [o["kind"] for o in recorded["open"]], "methods": measured(), "second": second_run(), "other": second_incident(), "amp": ledger_in_amp(), "accepted_files": recorded["accepted_files"]}
+            "sections": recorded["sections"], "recorded_open": [o["kind"] for o in recorded["open"]], "methods": measured(), "times": first_incident_times(), "second": second_run(), "other": second_incident(), "amp": ledger_in_amp(), "accepted_files": recorded["accepted_files"]}
 
 
 def console_data(raw: dict, summary: dict) -> dict:
@@ -146,7 +170,7 @@ def render(data: dict) -> str:
     blob = (json.dumps(data, separators=(",", ":"), ensure_ascii=False)  # inline-script safe: no '<' at all
             .replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029"))
     page = (CONSOLE / "index.html").read_text()
-    page = page.replace("/*STYLES*/", (CONSOLE / "styles.css").read_text())
+    page = page.replace("/*STYLES*/", "\n".join((CONSOLE / f"{name}.css").read_text() for name in STYLES))
     page = page.replace("/*SCRIPTS*/", "\n".join((CONSOLE / f"{name}.js").read_text() for name in SCRIPTS))
     return page.replace("/*DATA*/null", blob)
 
