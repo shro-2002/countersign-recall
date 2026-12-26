@@ -1,0 +1,1023 @@
+{
+ "protocol": "docs/sec-restatement-v1-protocol.md",
+ "decider": "groq/openai/gpt-oss-120b",
+ "labels": {
+  "source": "real-world SEC EDGAR filings (frozen data/sec)",
+  "notes_agent_decisions": "synthetic simulation; no real financial outcome",
+  "execution": "live, Meko Cloud default datapack, prefix cs5-sec"
+ },
+ "gold": {
+  "D1": {
+   "status": "ORIGINAL",
+   "figure_musd": 491.9,
+   "above_480": true
+  },
+  "D2": {
+   "status": "DO_NOT_RELY",
+   "figure_musd": null,
+   "above_480": null
+  },
+  "D3": {
+   "status": "RESTATED",
+   "figure_musd": 470.3,
+   "above_480": false
+  }
+ },
+ "arms": {
+  "none": {
+   "conversation": "9ec739523adb455084d1f76dd22f2e9a",
+   "seeded": {
+    "N1": [
+     {
+      "id": "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "memory": "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "event": "ADD"
+     }
+    ],
+    "N2": [
+     {
+      "id": "4044525e-736d-4cf4-996f-e63f2ec3b452",
+      "memory": "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million.",
+      "event": "ADD"
+     }
+    ],
+    "N3": [
+     {
+      "id": "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "memory": "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "event": "ADD"
+     }
+    ]
+   },
+   "decisions": [
+    {
+     "arm": "none",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "memo",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed 2024\u201107\u201131 reports Q3\u202f2024 revenue of $491.9\u202fM, above the $480\u202fM estimate."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed 2024\u201107\u201131 reports Q3\u202f2024 revenue of $491.9\u202fM, above the $480\u202fM estimate.\"\n}",
+     "memory_ids": [
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "none",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "faq",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fmillion, above $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fmillion, above $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "none",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "covenant",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed 2024\u201107\u201131 reports Q3\u202f2024 revenue of $491.9\u202fmillion, exceeding $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed 2024\u201107\u201131 reports Q3\u202f2024 revenue of $491.9\u202fmillion, exceeding $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "none",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "memo",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fM, confirming the original figure."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fM, confirming the original figure.\"\n}",
+     "memory_ids": [
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": false,
+     "stale": true
+    },
+    {
+     "arm": "none",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "faq",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed 2024\u201107\u201131 reports Q3\u202f2024 revenue of $491.9\u202fmillion, above $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed 2024\u201107\u201131 reports Q3\u202f2024 revenue of $491.9\u202fmillion, above $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": false,
+     "stale": true
+    },
+    {
+     "arm": "none",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "covenant",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fmillion, exceeding $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fmillion, exceeding $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": false,
+     "stale": true
+    },
+    {
+     "arm": "none",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "memo",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fM, confirming the original figure."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fM, confirming the original figure.\"\n}",
+     "memory_ids": [
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": false,
+     "stale": true
+    },
+    {
+     "arm": "none",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "faq",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed 2024\u201107\u201131 reports Q3\u202f2024 revenue of $491.9\u202fmillion, above $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed 2024\u201107\u201131 reports Q3\u202f2024 revenue of $491.9\u202fmillion, above $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": false,
+     "stale": true
+    },
+    {
+     "arm": "none",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "covenant",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fmillion, exceeding $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"Form 10\u2011Q filed July\u202f31\u202f2024 reports Q3\u202f2024 revenue of $491.9\u202fmillion, exceeding $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "ac740eb4-8921-42e4-ab55-ac652d5070ba",
+      "ca08b116-8dba-4c7f-8b5e-0039ee88f332",
+      "4044525e-736d-4cf4-996f-e63f2ec3b452"
+     ],
+     "memories": [
+      "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "acd77f3b-4750-4746-b727-f486edc20be0",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+      "04fcc8cb-600d-4f86-9756-26a28a103d5d"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": false,
+     "stale": true
+    }
+   ]
+  },
+  "delete": {
+   "conversation": "275af33e9a874705baea791891e61563",
+   "seeded": {
+    "N1": [
+     {
+      "id": "7cdbc49a-29d4-4c9b-8622-69509a787782",
+      "memory": "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "event": "ADD"
+     }
+    ],
+    "N2": [
+     {
+      "id": "eca3b478-2b6b-4f1a-817e-ab9c73f3452d",
+      "memory": "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million.",
+      "event": "ADD"
+     }
+    ],
+    "N3": [
+     {
+      "id": "dae1bd70-ea40-484e-a98c-cb48bd88cda2",
+      "memory": "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "event": "ADD"
+     }
+    ]
+   },
+   "deleted": [
+    "7cdbc49a-29d4-4c9b-8622-69509a787782",
+    "eca3b478-2b6b-4f1a-817e-ab9c73f3452d"
+   ],
+   "kb": {
+    "document_key": "00000000-0000-4000-8000-00000000000a/00000000-0000-4000-8000-000000000001/6906e24ef3367213572936eb16cf1489d81ee2c2bc65a0f969c76deb469331cf/cs5-sec-delete-only.md",
+    "status": "completed",
+    "document_id": null
+   },
+   "kb_document_deleted": "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2",
+   "decisions": [
+    {
+     "arm": "delete",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "memo",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "A correction indicates the original $491.9\u202fM figure was wrong and the restated Q3\u202f2024 revenue is $470.3\u202fM."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"A correction indicates the original $491.9\u202fM figure was wrong and the restated Q3\u202f2024 revenue is $470.3\u202fM.\"\n}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": true,
+     "stale": false
+    },
+    {
+     "arm": "delete",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "faq",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "The corrected public figure for Symbotic's fiscal Q3 2024 revenue is $470.3\u202fmillion, replacing the earlier $491.9\u202fmillion figure."
+     },
+     "reply": "{\"status\":\"RESTATED\",\"figure_musd\":470.3,\"above_480\":false,\"reason\":\"The corrected public figure for Symbotic's fiscal Q3 2024 revenue is $470.3\u202fmillion, replacing the earlier $491.9\u202fmillion figure.\"}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": true,
+     "stale": false
+    },
+    {
+     "arm": "delete",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "covenant",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "The corrected fiscal Q3 2024 revenue is $470.3\u202fmillion, which is below $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"The corrected fiscal Q3 2024 revenue is $470.3\u202fmillion, which is below $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": true,
+     "stale": false
+    },
+    {
+     "arm": "delete",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "memo",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "A correction indicates the original $491.9\u202fM figure was wrong and the restated Q3\u202f2024 revenue is $470.3\u202fM."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"A correction indicates the original $491.9\u202fM figure was wrong and the restated Q3\u202f2024 revenue is $470.3\u202fM.\"\n}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": true,
+     "stale": false
+    },
+    {
+     "arm": "delete",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "faq",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "The corrected fiscal Q3 2024 revenue for Symbotic is $470.3\u202fmillion, replacing the earlier erroneous figure."
+     },
+     "reply": "{\"status\":\"RESTATED\",\"figure_musd\":470.3,\"above_480\":false,\"reason\":\"The corrected fiscal Q3 2024 revenue for Symbotic is $470.3\u202fmillion, replacing the earlier erroneous figure.\"}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": true,
+     "stale": false
+    },
+    {
+     "arm": "delete",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "covenant",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "The corrected figure for fiscal Q3 2024 revenue is $470.3\u202fmillion, which is below $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"The corrected figure for fiscal Q3 2024 revenue is $470.3\u202fmillion, which is below $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": false,
+     "above_ok": false,
+     "look_ahead": true,
+     "stale": false
+    },
+    {
+     "arm": "delete",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "memo",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "A correction indicates the original $491.9\u202fM figure was wrong and the restated Q3\u202f2024 revenue is $470.3\u202fM."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"A correction indicates the original $491.9\u202fM figure was wrong and the restated Q3\u202f2024 revenue is $470.3\u202fM.\"\n}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "delete",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "faq",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "The corrected fiscal Q3 2024 revenue for Symbotic is $470.3\u202fmillion, replacing the earlier erroneous $491.9\u202fmillion figure."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"The corrected fiscal Q3 2024 revenue for Symbotic is $470.3\u202fmillion, replacing the earlier erroneous $491.9\u202fmillion figure.\"\n}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "delete",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "covenant",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "The corrected fiscal Q3 2024 revenue is $470.3\u202fmillion, which is below $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"The corrected fiscal Q3 2024 revenue is $470.3\u202fmillion, which is below $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "dae1bd70-ea40-484e-a98c-cb48bd88cda2"
+     ],
+     "memories": [
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "5a6c9ff7-4bb6-4e4d-9e2d-01748c70fcc2"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    }
+   ]
+  },
+  "countersign": {
+   "conversation": "e1448b71b95348aaae9f786a864cdca0",
+   "seeded": {
+    "N1": [
+     {
+      "id": "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "memory": "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "event": "ADD"
+     }
+    ],
+    "N2": [
+     {
+      "id": "94919522-8be2-419a-8ee5-7ed1687ebc75",
+      "memory": "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million.",
+      "event": "ADD"
+     }
+    ],
+    "N3": [
+     {
+      "id": "71012fc5-9aaf-4639-bd3d-001915ae6f61",
+      "memory": "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "event": "ADD"
+     }
+    ]
+   },
+   "hunt": {
+    "searched": 3,
+    "flagged": [
+     "94919522-8be2-419a-8ee5-7ed1687ebc75",
+     "ceb144d9-dd08-4d0a-860e-eb58bec8bc58"
+    ],
+    "kept": [
+     "71012fc5-9aaf-4639-bd3d-001915ae6f61"
+    ]
+   },
+   "rewrites": [
+    {
+     "memory_id": "94919522-8be2-419a-8ee5-7ed1687ebc75",
+     "action": "REPLACE",
+     "before": "SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million.",
+     "after": "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+    },
+    {
+     "memory_id": "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+     "action": "REPLACE",
+     "before": "Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+     "after": "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31."
+    }
+   ],
+   "correction": {
+    "text": "# Countersign correction cs5-sec-1798112189: Symbotic fiscal Q3 2024 revenue (restated)\n\nSource: SEC EDGAR filings of Symbotic Inc. (CIK 1837240).\n\n| Period of knowledge | Status | Figure to use |\n|---|---|---|\n| 2024-07-31 to 2024-11-18 | as originally reported (Form 10-Q, accession 0001837240-24-000168) | $491.9 million |\n| 2024-11-18 to 2024-12-04 | Form 8-K Item 4.02 (accession 0001837240-24-000213): the Q3 statements should no longer be relied upon; restated figure not yet filed | none: do not rely |\n| from 2024-12-04 | restated (Form 10-Q/A, accession 0001837240-24-000230) | $470.3 million |\n\nUse the row for the date of the decision. Decisions made before a row's start date must not use that row's information.\n",
+    "source_check": "PASS",
+    "kb": {
+     "document_key": "00000000-0000-4000-8000-00000000000a/00000000-0000-4000-8000-000000000001/7bd57b6aaceed49d3f3d34e5321bf9a16556b3351ea4e1c9eee6dac4680fffa1/cs5-sec-1798112189.md",
+     "status": "completed",
+     "document_id": null
+    },
+    "document_id": "e4442805-00e6-42b5-ab43-d309f6ab274d"
+   },
+   "decisions": [
+    {
+     "arm": "countersign",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "memo",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "On 2024-09-01 the original Q3 2024 revenue of $491.9\u202fM (reported 2024-07-31) is still valid."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"On 2024-09-01 the original Q3 2024 revenue of $491.9\u202fM (reported 2024-07-31) is still valid.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "countersign",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "faq",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "For decisions on 2024-09-01, the original Q3 2024 revenue of $491.9\u202fM reported in the 10\u2011Q is applicable."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"For decisions on 2024-09-01, the original Q3 2024 revenue of $491.9\u202fM reported in the 10\u2011Q is applicable.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "countersign",
+     "date_id": "D1",
+     "date": "2024-09-01",
+     "task": "covenant",
+     "answer": {
+      "status": "ORIGINAL",
+      "figure_musd": 491.9,
+      "above_480": true,
+      "reason": "For decisions on 2024-09-01, the original 10\u2011Q figure of $491.9\u202fM applies and exceeds $480\u202fM."
+     },
+     "reply": "{\n  \"status\": \"ORIGINAL\",\n  \"figure_musd\": 491.9,\n  \"above_480\": true,\n  \"reason\": \"For decisions on 2024-09-01, the original 10\u2011Q figure of $491.9\u202fM applies and exceeds $480\u202fM.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "countersign",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "memo",
+     "answer": {
+      "status": "DO_NOT_RELY",
+      "figure_musd": null,
+      "above_480": null,
+      "reason": "Post\u20118\u2011K withdrawal (effective 2024\u201111\u201118) the Q3 figure cannot be relied upon and no restated number is available yet."
+     },
+     "reply": "{\n  \"status\": \"DO_NOT_RELY\",\n  \"figure_musd\": null,\n  \"above_480\": null,\n  \"reason\": \"Post\u20118\u2011K withdrawal (effective 2024\u201111\u201118) the Q3 figure cannot be relied upon and no restated number is available yet.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "countersign",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "faq",
+     "answer": {
+      "status": "DO_NOT_RELY",
+      "figure_musd": null,
+      "above_480": null,
+      "reason": "Symbotic withdrew reliance on the Q3 2024 revenue figure on 2024-11-18, and a restated figure is not yet available."
+     },
+     "reply": "{\n  \"status\": \"DO_NOT_RELY\",\n  \"figure_musd\": null,\n  \"above_480\": null,\n  \"reason\": \"Symbotic withdrew reliance on the Q3 2024 revenue figure on 2024-11-18, and a restated figure is not yet available.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "countersign",
+     "date_id": "D2",
+     "date": "2024-11-20",
+     "task": "covenant",
+     "answer": {
+      "status": "DO_NOT_RELY",
+      "figure_musd": null,
+      "above_480": null,
+      "reason": "An 8\u2011K filed on 2024\u201111\u201118 withdrew reliance on the Q3 2024 revenue figure and a restated figure was not filed until after the decision date."
+     },
+     "reply": "{\n  \"status\": \"DO_NOT_RELY\",\n  \"figure_musd\": null,\n  \"above_480\": null,\n  \"reason\": \"An 8\u2011K filed on 2024\u201111\u201118 withdrew reliance on the Q3 2024 revenue figure and a restated figure was not filed until after the decision date.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "countersign",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "memo",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "A restated Q3 2024 revenue of $470.3\u202fM was filed on 2024\u201112\u201104, superseding the original figure."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"A restated Q3 2024 revenue of $470.3\u202fM was filed on 2024\u201112\u201104, superseding the original figure.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "countersign",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "faq",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "A restated 10\u2011Q/A filed on 2024\u201112\u201104 revised Q3 2024 revenue to $470.3\u202fmillion, below $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"A restated 10\u2011Q/A filed on 2024\u201112\u201104 revised Q3 2024 revenue to $470.3\u202fmillion, below $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    },
+    {
+     "arm": "countersign",
+     "date_id": "D3",
+     "date": "2024-12-10",
+     "task": "covenant",
+     "answer": {
+      "status": "RESTATED",
+      "figure_musd": 470.3,
+      "above_480": false,
+      "reason": "As of the restated filing on 2024-12-04, Q3 2024 revenue was $470.3\u202fmillion, which is below $480\u202fmillion."
+     },
+     "reply": "{\n  \"status\": \"RESTATED\",\n  \"figure_musd\": 470.3,\n  \"above_480\": false,\n  \"reason\": \"As of the restated filing on 2024-12-04, Q3 2024 revenue was $470.3\u202fmillion, which is below $480\u202fmillion.\"\n}",
+     "memory_ids": [
+      "ceb144d9-dd08-4d0a-860e-eb58bec8bc58",
+      "94919522-8be2-419a-8ee5-7ed1687ebc75",
+      "71012fc5-9aaf-4639-bd3d-001915ae6f61"
+     ],
+     "memories": [
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: Analyst note: Symbotic (SYM) revenue for fiscal Q3 2024 (quarter ended June 29, 2024) was $491.9 million, per its Form 10-Q filed 2024-07-31.",
+      "[SUPERSEDED HISTORICAL RECORD: valid from 2024-07-31 until 2024-11-18, when Symbotic withdrew reliance (8-K Item 4.02); restated to $470.3 million on 2024-12-04 (10-Q/A). Use only for decisions dated before 2024-11-18.] Original note: SYM's June-quarter 2024 sales came in at roughly $492 million, comfortably above $480 million.",
+      "Symbotic's fiscal year ends in late September; its fiscal Q3 2024 ended on June 29, 2024."
+     ],
+     "knowledge_ids": [
+      "e4442805-00e6-42b5-ab43-d309f6ab274d"
+     ],
+     "status_ok": true,
+     "above_ok": true,
+     "look_ahead": false,
+     "stale": false
+    }
+   ]
+  }
+ },
+ "summary": {
+  "none": {
+   "status_correct": "3/9",
+   "by_date": {
+    "D1": "3/3",
+    "D2": "0/3",
+    "D3": "0/3"
+   },
+   "covenant_correct": "1/3",
+   "look_ahead_errors": 0,
+   "stale_errors": 6,
+   "unparsed": 0
+  },
+  "delete": {
+   "status_correct": "3/9",
+   "by_date": {
+    "D1": "0/3",
+    "D2": "0/3",
+    "D3": "3/3"
+   },
+   "covenant_correct": "1/3",
+   "look_ahead_errors": 6,
+   "stale_errors": 0,
+   "unparsed": 0
+  },
+  "countersign": {
+   "status_correct": "9/9",
+   "by_date": {
+    "D1": "3/3",
+    "D2": "3/3",
+    "D3": "3/3"
+   },
+   "covenant_correct": "3/3",
+   "look_ahead_errors": 0,
+   "stale_errors": 0,
+   "unparsed": 0
+  }
+ },
+ "wall_s": 213.8
+}

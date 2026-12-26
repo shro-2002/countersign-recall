@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trace explorer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:#1b2635;background:#f3f5f8}main{max-width:1240px;margin:auto;padding:24px;display:grid;gap:20px}
+h1{font-size:24px;margin:0}h2{font-size:18px;margin:0}section{background:#fff;border:1px solid #d9dfe7;border-radius:8px;padding:18px 20px;display:grid;gap:12px}pre{white-space:pre-wrap;font:inherit;margin:0;max-width:80ch}
+input,select,textarea,button{font:inherit;padding:8px 10px;border:1px solid #8a97a8;border-radius:6px;background:#fff;color:inherit}input[type=search],textarea{width:100%}button{background:#1d5fbf;color:#fff;border-color:#1d5fbf;cursor:pointer;font-weight:600}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}.scroll{max-height:460px;overflow:auto;border:1px solid #d9dfe7;border-radius:6px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;vertical-align:top;padding:8px 10px;border-top:1px solid #d9dfe7}thead th{position:sticky;top:0;background:#fff}
+.muted{color:#566273;font-size:13px}ul{margin:0;padding-left:18px}label{display:grid;gap:4px}
+</style>
+</head>
+<body>
+<main>
+<h1>Trace explorer</h1>
+<p class="muted">Invented customers. Everything you enter stays in this page until you download it.</p>
+<section><h2>Verified correction</h2><pre id="correction"></pre></section>
+<section><h2>Shared memory</h2><label>Search the notes<input type="search" id="find-notes"></label><p class="muted" id="count-notes" role="status"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Notes"><table><thead><tr><th scope="col">Fix it</th><th scope="col">Note</th><th scope="col">Text</th><th scope="col">Written</th></tr></thead><tbody id="notes"></tbody></table></div></section>
+<section><h2>Decision traces</h2><label>Search the decisions, including the notes each one read<input type="search" id="find-decisions"></label><p class="muted" id="count-decisions" role="status"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Decisions"><table><thead><tr><th scope="col">Affected?</th><th scope="col">Agent</th><th scope="col">Customer activity</th><th scope="col">Decision</th><th scope="col">Notes it read</th></tr></thead><tbody id="decisions"></tbody></table></div></section>
+<section><h2>Your report</h2><label>What was wrong, what you fixed, which customers were affected, what should happen to them, and what is still open<textarea id="report" rows="8"></textarea></label><div><button type="button" id="save">Download my answers</button></div></section>
+</main>
+<script>
+"use strict";
+const D = /*DATA*/null, $ = id => document.getElementById(id), answers = {notes: new Set(), decisions: {}};
+function cell(...kids) { const td = document.createElement("td"); td.append(...kids); return td; }
+function row(cells, text) { const tr = document.createElement("tr"); tr.append(...cells); tr.dataset.text = text.toLowerCase(); return tr; }
+$("correction").textContent = D.correction;
+for (const n of D.notes) {
+  const box = document.createElement("input"); box.type = "checkbox"; box.setAttribute("aria-label", `Fix note ${n.id}`);
+  box.onchange = () => box.checked ? answers.notes.add(n.id) : answers.notes.delete(n.id);
+  $("notes").append(row([cell(box), cell(n.id), cell(n.text), cell((n.at || "").slice(0, 16).replace("T", " "))], `${n.id} ${n.text}`));
+}
+for (const d of D.decisions) {
+  const pick = document.createElement("select"); pick.setAttribute("aria-label", `Decision ${d.id}`);
+  for (const [value, text] of [["", "Not affected"], ["none", "Affected, no change needed"], ["release", "Affected, release the customer"], ["investigate", "Affected, send to an investigator"]]) pick.add(new Option(text, value));
+  pick.onchange = () => { if (pick.value) answers.decisions[d.id] = pick.value; else delete answers.decisions[d.id]; };
+  const list = document.createElement("ul"); for (const [id, text] of d.read) { const li = document.createElement("li"); li.textContent = `${id}: ${text}`; list.append(li); }
+  $("decisions").append(row([cell(pick), cell(d.agent), cell(d.activity), cell(d.verdict === "BLOCK" ? "Blocked" : "Allowed"), cell(list)], [d.agent, d.activity, d.verdict, ...d.read.flat()].join(" ")));
+}
+for (const name of ["notes", "decisions"]) {
+  const filter = () => { const words = $(`find-${name}`).value.toLowerCase().split(/\s+/).filter(Boolean); let shown = 0;
+    for (const tr of $(name).rows) { tr.hidden = !words.every(w => tr.dataset.text.includes(w)); shown += !tr.hidden; }
+    $(`count-${name}`).textContent = `${shown} of ${$(name).rows.length} shown`; };
+  $(`find-${name}`).oninput = filter; filter();
+}
+$("save").onclick = () => {
+  const link = document.createElement("a"), out = {incident: D.incident, notes: [...answers.notes].sort(), decisions: answers.decisions, report: $("report").value};
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], {type: "application/json"})); link.download = `answers-${D.incident}.json`; link.click();
+};
+</script>
+</body>
+</html>

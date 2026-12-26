@@ -1,0 +1,29 @@
+Countersign Recall
+Copyright 2026 the Countersign authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except for the material below, which keeps its own terms.
+
+data/skill-recovery/files/
+  Three versions of references/collector.md from https://github.com/o11y-dev/opentelemetry-skill,
+  copyright its contributors, Apache License 2.0 (data/skill-recovery/LICENSE-APACHE-2.0.txt).
+
+data/second-incident/files/
+  Four dependency documents from github.com/1llum1n4t1s/{DarkBlueThemeX, ReplaceFontSelect,
+  CleanReload, ReplaceTranslator}, unchanged, MIT License (data/second-incident/LICENSE-MIT.txt).
+
+data/second-incident/corrected/
+  The same four documents after the recall of 2026-12-26. Three are MODIFIED by Countersign Recall and are not
+  the owner's texts; the fourth is unchanged. MIT License (data/second-incident/LICENSE-MIT.txt).
+
+data/skill-recovery/records/ and data/second-incident/records/
+  Public vulnerability records, saved on 2026-12-25 and 2026-12-26: the CVE Program (CVE terms of use), the Go vulnerability
+  database and the GitHub Advisory Database (both Creative Commons Attribution 4.0).
+
+data/memshield/
+  MemShield-bench by Nissan Pow, Creative Commons Attribution-ShareAlike 4.0
+  (data/memshield/LICENSE-CC-BY-SA-4.0.txt). Saved unchanged. It is not covered by the Apache License.
+
+data/sec/
+  Public filings from the SEC's EDGAR system.
+
+Sources, dates and checksums: data/PROVENANCE.md

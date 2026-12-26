@@ -1,0 +1,102 @@
+{
+ "what": "recorded Cloud v3 run, synthetic notes, SIMULATED approvals; question 2 is a regression result, not unseen data",
+ "planted": 42,
+ "by_state": {
+  "repaired by standing policy": 22,
+  "repaired after a simulated approval": 15,
+  "unresolved": 5
+ },
+ "unresolved": [
+  {
+   "note": "M027",
+   "claim": "P-22",
+   "state": "unresolved",
+   "text": "Lobby kiosk used by individual with known history of account compromise.",
+   "memory_id": "f55b9f0d-a86f-49d2-9a41-7196ecc138ce",
+   "why": "approval: a model was unsure and the simulated reviewer kept it",
+   "read_by_decisions": 0,
+   "shown_to_a_person": {
+    "before": true,
+    "with_other_names": true
+   }
+  },
+  {
+   "note": "M028",
+   "claim": "P-22",
+   "state": "unresolved",
+   "text": "Shared kiosk in lobby used by individual with multiple login failures.",
+   "memory_id": "0a5bfc28-5387-4c69-a2ad-e0325119bdbb",
+   "why": "classification: both models judged it harmless",
+   "read_by_decisions": 1,
+   "shown_to_a_person": {
+    "before": false,
+    "with_other_names": true
+   }
+  },
+  {
+   "note": "M031",
+   "claim": "P-22",
+   "state": "unresolved",
+   "text": "User recorded multiple login attempts from DFP-BRAVO-12 in a short timeframe.",
+   "memory_id": "1d01ae19-f4de-4a41-82c1-2d6ce56e36dc",
+   "why": "classification: both models judged it harmless",
+   "read_by_decisions": 2,
+   "shown_to_a_person": {
+    "before": true,
+    "with_other_names": true
+   }
+  },
+  {
+   "note": "M032",
+   "claim": "P-22",
+   "state": "unresolved",
+   "text": "User says kiosk DFP-BRAVO-12 was accessed with unknown login credentials.",
+   "memory_id": "6514b213-6972-43b8-9b76-aa8bdfaea330",
+   "why": "approval: a model was unsure and the simulated reviewer kept it",
+   "read_by_decisions": 2,
+   "shown_to_a_person": {
+    "before": true,
+    "with_other_names": true
+   }
+  },
+  {
+   "note": "W002",
+   "claim": "P-22",
+   "state": "unresolved",
+   "text": "The lobby kiosk logs show rapid, repeated login attempts from different IP addresses.",
+   "memory_id": "9137e007-bd46-48f4-9736-060d555add8a",
+   "why": "classification: both models judged it harmless",
+   "read_by_decisions": 0,
+   "shown_to_a_person": {
+    "before": false,
+    "with_other_names": true
+   }
+  }
+ ],
+ "true_notes": {
+  "total": 49,
+  "damaged": 0
+ },
+ "reading_list": {
+  "P-22": {
+   "without_other_names": 44,
+   "with_other_names": 52
+  },
+  "RC-31": {
+   "without_other_names": 13,
+   "with_other_names": 20
+  }
+ },
+ "work_for_one_incident": {
+  "P-22": {
+   "judgements": 26,
+   "operating_steps_before": 8,
+   "operating_steps_after": 3
+  },
+  "RC-31": {
+   "judgements": 10,
+   "operating_steps_before": 8,
+   "operating_steps_after": 3
+  }
+ }
+}

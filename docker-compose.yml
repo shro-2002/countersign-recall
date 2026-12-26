@@ -1,0 +1,39 @@
+# The recall ledger next to Meko. YugabyteDB (YSQL) by default; PostgreSQL 16 with `--profile postgres`.
+#   docker compose up -d --wait yugabyte
+#   export COUNTERSIGN_DATABASE_URL=postgresql://yugabyte@127.0.0.1:5433/yugabyte
+#   docker compose --profile postgres up -d --wait postgres
+#   export COUNTERSIGN_DATABASE_URL=postgresql://countersign:countersign@127.0.0.1:5434/countersign
+# Local demo settings: both ports are bound to this machine only.
+services:
+  yugabyte:
+    image: yugabytedb/yugabyte:2026.1.0.0-b118
+    hostname: yugabyte
+    command: >-
+      bin/yugabyted start --background=false --base_dir=/home/yugabyte/yb_data
+      --tserver_flags=yb_enable_read_committed_isolation=true
+    ports: ["127.0.0.1:5433:5433", "127.0.0.1:15433:15433"]
+    volumes: ["yugabyte:/home/yugabyte/yb_data"]
+    healthcheck:
+      test: ["CMD-SHELL", "bin/ysqlsh -h yugabyte -U yugabyte -c 'select 1'"]
+      interval: 5s
+      timeout: 5s
+      retries: 40
+
+  postgres:
+    image: postgres:16-alpine
+    profiles: ["postgres"]
+    environment:
+      POSTGRES_USER: countersign
+      POSTGRES_PASSWORD: countersign
+      POSTGRES_DB: countersign
+    ports: ["127.0.0.1:5434:5432"]
+    volumes: ["postgres:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U countersign"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  yugabyte:
+  postgres:

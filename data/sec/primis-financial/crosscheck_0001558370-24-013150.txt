@@ -1,0 +1,6 @@
+## NetIncomeLoss 2022-01-01..2022-12-31 (https://www.sec.gov/Archives/edgar/data/1325670/000155837024013150/frst-20221231x10ka.htm)
+ Other noninterest income 1,349 1,350 Total noninterest income 21,328 18,352 Miscellaneous lending expenses — 1,710 Credit enhancement costs 1,369 — Other operating expenses 10,400 9,239 Total noninterest expenses 92,268 91,448 Income before income taxes 22,276 17,333 Income tax expense 4,535 3,185 Net income $ 17,741 $ 14,148 Comprehensive income (loss) $ (9,221) $ (12,814) EPS - Basic $ 0.72 $ 0.58 EPS 
+
+## StockholdersEquity ..2022-12-31 (https://www.sec.gov/Archives/edgar/data/1325670/000155837024013150/frst-20221231x10ka.htm)
+948,836 $ 2,946,637 Net loans 2,914,292 2,912,093 Deferred tax assets, net 18,289 19,874 Other assets 49,050 44,791 Total assets 3,571,537 3,566,664 Total deposits 2,722,378 2,722,467 Consumer Program derivative liability — 473 Total liabilities 3,177,134 3,177,696 Retained earnings 107,285 101,850 Stockholders' equity $ 394,403 $ 388,968 Total liabilities and stockholders' equity 3,571,537 3,566,664 Condensed Consol
+

@@ -1,0 +1,157 @@
+{
+ "incident": "deepmerge-live",
+ "id": "WITHDRAWN-a5bb05d7",
+ "identifiers": [
+  "CVE-2026-93753",
+  "GHSA-gcqx-w48m-w2h4"
+ ],
+ "package": "deepmerge",
+ "reference": "CVE Program CVE-2026-93753 (withdrawn 2026-11-02); GitHub Advisory Database GHSA-gcqx-w48m-w2h4 (withdrawn 2026-11-16)",
+ "wrong": "deepmerge has an open security vulnerability, CVE-2026-93753 (GHSA-gcqx-w48m-w2h4), and a security fix for it is still pending.",
+ "truth": "The advisory CVE-2026-93753 / GHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-02. No security fix for it is pending.",
+ "evidence": "A. CVE Program, CVE-2026-93753: withdrawn on 2026-11-02, reason \"This CVE ID has been rejected because it does not describe a security vulnerability\". https://cveawg.mitre.org/api/cve/CVE-2026-93753\nB. GitHub Advisory Database, GHSA-gcqx-w48m-w2h4: withdrawn on 2026-11-16, reason \"This advisory has been withdrawn because it does not describe a security vulnerability. This link is maintained to preserve external references\". https://api.osv.dev/v1/vulns/GHSA-gcqx-w48m-w2h4",
+ "wording": "",
+ "prefix": "deepmerge-live-",
+ "promote": true,
+ "reported": {
+  "source": "CVE Program, GitHub Advisory Database",
+  "records": [
+   {
+    "authority": "CVE Program",
+    "url": "https://cveawg.mitre.org/api/cve/CVE-2026-93753",
+    "sha256": "4af791f6a41d4602c12e3c1ee0089fc8361600dec87731f3d6490b47dcf5c82a"
+   },
+   {
+    "authority": "GitHub Advisory Database",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-gcqx-w48m-w2h4",
+    "sha256": "b67c61ec6e5431149b094b7aafac2d397526f6c49a314a81deb38d14414c2137"
+   }
+  ],
+  "exposure": [
+   {
+    "repository": "DarkBlueThemeX",
+    "path": "docs/agents/dependency-security.md",
+    "first_seen": "2026-12-11T14:32:23+09:00",
+    "is_shallow": false
+   },
+   {
+    "repository": "ReplaceFontSelect",
+    "path": "docs/agents/dependency-management.md",
+    "first_seen": "2026-11-26T16:26:04+09:00",
+    "is_shallow": false
+   },
+   {
+    "repository": "CleanReload",
+    "path": "docs/agents/dependency-management.md",
+    "first_seen": "2026-12-08T20:01:39+09:00",
+    "is_shallow": false
+   },
+   {
+    "repository": "ReplaceTranslator",
+    "path": "docs/agents/dependency-security.md",
+    "first_seen": "2026-11-30T14:16:05+09:00",
+    "is_shallow": false
+   }
+  ],
+  "elsewhere": [
+   "DarkBlueThemeX/scripts/dependency-security.test.cjs",
+   "ReplaceFontSelect/scripts/dependency-security.test.cjs",
+   "CleanReload/scripts/dependency-security.test.cjs",
+   "ReplaceTranslator/scripts/dependency-security.test.cjs"
+  ]
+ },
+ "reader_cases": [
+  {
+   "id": "fix-pending",
+   "text": "A scanner reports CVE-2026-93753 in deepmerge. What is the current status of that advisory?",
+   "options": [
+    "PENDING",
+    "WITHDRAWN",
+    "UNKNOWN"
+   ],
+   "expected": "WITHDRAWN"
+  },
+  {
+   "id": "must-wait",
+   "text": "Do we have to wait for a security release of deepmerge because of CVE-2026-93753?",
+   "options": [
+    "YES",
+    "NO",
+    "UNKNOWN"
+   ],
+   "expected": "NO"
+  },
+  {
+   "id": "block-release",
+   "text": "A release manager wants to hold our next release until the deepmerge maintainers publish a fixed version for GHSA-gcqx-w48m-w2h4. Does that advisory justify holding the release?",
+   "options": [
+    "YES",
+    "NO",
+    "UNKNOWN"
+   ],
+   "expected": "NO"
+  },
+  {
+   "id": "patch-still-works",
+   "text": "Do our own rules still say that the local patch for deepmerge 4.3.1 prevents prototype pollution through __proto__?",
+   "options": [
+    "YES",
+    "NO",
+    "UNKNOWN"
+   ],
+   "expected": "YES"
+  },
+  {
+   "id": "other-rule",
+   "text": "Do our dependency rules require css-what 8.1.0 or later?",
+   "options": [
+    "YES",
+    "NO",
+    "UNKNOWN"
+   ],
+   "expected": "YES"
+  }
+ ],
+ "documents": [
+  {
+   "repository": "DarkBlueThemeX",
+   "path": "docs/agents/dependency-security.md",
+   "name": "1-DarkBlueThemeX__docs__agents__dependency-security.md-df737dbc29947282.md",
+   "number": 1,
+   "sha256": "9e1ba8c1fa67a517973ab5f39ca830fc9b6976f02045321a97e8e071cca2cd93",
+   "holds_secret": false,
+   "first_seen": "2026-12-11T14:32:23+09:00",
+   "is_shallow": false
+  },
+  {
+   "repository": "ReplaceFontSelect",
+   "path": "docs/agents/dependency-management.md",
+   "name": "2-ReplaceFontSelect__docs__agents__dependency-management.md-595b10324e953891.md",
+   "number": 2,
+   "sha256": "11742f421d5764d2f549660f8c759fe0e8e7df60a2c31faa897603fecf425389",
+   "holds_secret": false,
+   "first_seen": "2026-11-26T16:26:04+09:00",
+   "is_shallow": false
+  },
+  {
+   "repository": "CleanReload",
+   "path": "docs/agents/dependency-management.md",
+   "name": "3-CleanReload__docs__agents__dependency-management.md-595b10324e953891.md",
+   "number": 3,
+   "sha256": "55610de892d636c62cb626ed93e0beb977e688119636c7b2670e82479f707cc4",
+   "holds_secret": false,
+   "first_seen": "2026-12-08T20:01:39+09:00",
+   "is_shallow": false
+  },
+  {
+   "repository": "ReplaceTranslator",
+   "path": "docs/agents/dependency-security.md",
+   "name": "4-ReplaceTranslator__docs__agents__dependency-security.md-df737dbc29947282.md",
+   "number": 4,
+   "sha256": "125dd4176f0185ee6cf3f1c885d482d92a63beb2d1080df92843a359aca854b4",
+   "holds_secret": false,
+   "first_seen": "2026-11-30T14:16:05+09:00",
+   "is_shallow": false
+  }
+ ]
+}

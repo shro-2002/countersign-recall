@@ -1,0 +1,592 @@
+{
+ "at": "2026-12-25T10:02:09+00:00",
+ "tools": 49,
+ "parameters": {
+  "artifact_get": {
+   "all": [
+    "agent_id",
+    "content_hash",
+    "conversation_id",
+    "datapack_id"
+   ],
+   "required": [
+    "content_hash",
+    "conversation_id"
+   ]
+  },
+  "artifact_put": {
+   "all": [
+    "agent_id",
+    "content_base64",
+    "content_type",
+    "conversation_id",
+    "datapack_id",
+    "filename"
+   ],
+   "required": [
+    "filename",
+    "content_base64",
+    "content_type",
+    "conversation_id"
+   ]
+  },
+  "context_search": {
+   "all": [
+    "agent_id",
+    "conversation_hit_distance",
+    "conversation_id",
+    "datapack_id",
+    "force_source",
+    "limit",
+    "prompt",
+    "query",
+    "verify"
+   ],
+   "required": [
+    "query",
+    "conversation_id"
+   ]
+  },
+  "conversation_add_message": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "input",
+    "metadata",
+    "output",
+    "plan",
+    "reasoning",
+    "seed"
+   ],
+   "required": [
+    "conversation_id",
+    "input",
+    "output"
+   ]
+  },
+  "conversation_create": {
+   "all": [
+    "agent_id",
+    "datapack_id",
+    "metadata",
+    "run_id",
+    "session_id",
+    "title"
+   ],
+   "required": []
+  },
+  "conversation_delete": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id"
+   ],
+   "required": [
+    "conversation_id"
+   ]
+  },
+  "conversation_get": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "include_messages",
+    "limit",
+    "offset"
+   ],
+   "required": [
+    "conversation_id"
+   ]
+  },
+  "conversation_list": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "limit",
+    "offset"
+   ],
+   "required": []
+  },
+  "conversation_update": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "metadata",
+    "title"
+   ],
+   "required": [
+    "conversation_id"
+   ]
+  },
+  "datapack_create": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "description",
+    "folder_id",
+    "name"
+   ],
+   "required": [
+    "name"
+   ]
+  },
+  "datapack_delete": {
+   "all": [
+    "conversation_id",
+    "datapack_id"
+   ],
+   "required": [
+    "datapack_id"
+   ]
+  },
+  "datapack_describe": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "include_status"
+   ],
+   "required": []
+  },
+  "datapack_list": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "limit",
+    "query"
+   ],
+   "required": []
+  },
+  "datapack_search": {
+   "all": [
+    "conversation_id",
+    "cursor",
+    "datapack_id",
+    "grant",
+    "include_total",
+    "limit",
+    "name",
+    "query",
+    "sort"
+   ],
+   "required": []
+  },
+  "datapack_share": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "email",
+    "role"
+   ],
+   "required": [
+    "datapack_id",
+    "email",
+    "role"
+   ]
+  },
+  "datapack_share_revoke": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "invite_id"
+   ],
+   "required": [
+    "datapack_id",
+    "invite_id"
+   ]
+  },
+  "datapack_update": {
+   "all": [
+    "conversation_id",
+    "conversation_search_opt_out",
+    "datapack_id",
+    "description",
+    "name"
+   ],
+   "required": [
+    "datapack_id"
+   ]
+  },
+  "knowledgebase_delete_document": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "document_id"
+   ],
+   "required": [
+    "document_id",
+    "conversation_id"
+   ]
+  },
+  "knowledgebase_document_status": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "document_key"
+   ],
+   "required": [
+    "document_key",
+    "conversation_id"
+   ]
+  },
+  "knowledgebase_search": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "limit",
+    "query",
+    "skip_conversation"
+   ],
+   "required": [
+    "query",
+    "conversation_id",
+    "datapack_id"
+   ]
+  },
+  "knowledgebase_upload_document": {
+   "all": [
+    "agent_id",
+    "content_hash",
+    "content_head_base64",
+    "conversation_id",
+    "datapack_id",
+    "filename",
+    "size"
+   ],
+   "required": [
+    "filename",
+    "size",
+    "content_hash",
+    "conversation_id",
+    "content_head_base64"
+   ]
+  },
+  "memory_add": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "messages",
+    "metadata",
+    "run_id",
+    "text"
+   ],
+   "required": [
+    "text",
+    "conversation_id"
+   ]
+  },
+  "memory_delete_all": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "run_id"
+   ],
+   "required": [
+    "conversation_id"
+   ]
+  },
+  "memory_delete_by_id": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "memory_id"
+   ],
+   "required": [
+    "memory_id",
+    "conversation_id"
+   ]
+  },
+  "memory_get_all": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "mine",
+    "page",
+    "page_size",
+    "promoted",
+    "run_id",
+    "user_id"
+   ],
+   "required": [
+    "conversation_id"
+   ]
+  },
+  "memory_get_by_id": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "memory_id"
+   ],
+   "required": [
+    "memory_id",
+    "conversation_id"
+   ]
+  },
+  "memory_promote": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "memory_ids"
+   ],
+   "required": [
+    "conversation_id",
+    "memory_ids"
+   ]
+  },
+  "memory_search": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "limit",
+    "query",
+    "run_id"
+   ],
+   "required": [
+    "query",
+    "conversation_id"
+   ]
+  },
+  "memory_update": {
+   "all": [
+    "agent_id",
+    "conversation_id",
+    "datapack_id",
+    "memory_id",
+    "text"
+   ],
+   "required": [
+    "memory_id",
+    "text",
+    "conversation_id"
+   ]
+  },
+  "project_add_datapack": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "folder_id"
+   ],
+   "required": [
+    "datapack_id",
+    "folder_id"
+   ]
+  },
+  "project_change_role": {
+   "all": [
+    "conversation_id",
+    "project_id",
+    "role",
+    "user_id"
+   ],
+   "required": [
+    "project_id",
+    "user_id",
+    "role"
+   ]
+  },
+  "project_create": {
+   "all": [
+    "conversation_id",
+    "description",
+    "folders",
+    "project_name"
+   ],
+   "required": [
+    "project_name"
+   ]
+  },
+  "project_delete": {
+   "all": [
+    "conversation_id",
+    "project_id"
+   ],
+   "required": [
+    "project_id"
+   ]
+  },
+  "project_describe": {
+   "all": [
+    "conversation_id",
+    "folder_query",
+    "limit",
+    "offset",
+    "project_id"
+   ],
+   "required": [
+    "project_id"
+   ]
+  },
+  "project_folder_create": {
+   "all": [
+    "conversation_id",
+    "description",
+    "folder_name",
+    "project_id"
+   ],
+   "required": [
+    "project_id",
+    "folder_name"
+   ]
+  },
+  "project_folder_delete": {
+   "all": [
+    "conversation_id",
+    "folder_id",
+    "project_id"
+   ],
+   "required": [
+    "project_id",
+    "folder_id"
+   ]
+  },
+  "project_folder_update": {
+   "all": [
+    "conversation_id",
+    "description",
+    "folder_id",
+    "folder_name",
+    "project_id"
+   ],
+   "required": [
+    "project_id",
+    "folder_id"
+   ]
+  },
+  "project_list": {
+   "all": [
+    "conversation_id"
+   ],
+   "required": []
+  },
+  "project_members": {
+   "all": [
+    "conversation_id",
+    "project_id"
+   ],
+   "required": [
+    "project_id"
+   ]
+  },
+  "project_remove_datapack": {
+   "all": [
+    "conversation_id",
+    "datapack_id"
+   ],
+   "required": [
+    "datapack_id"
+   ]
+  },
+  "project_share": {
+   "all": [
+    "conversation_id",
+    "email",
+    "project_id",
+    "role"
+   ],
+   "required": [
+    "project_id",
+    "email"
+   ]
+  },
+  "project_stats": {
+   "all": [
+    "conversation_id",
+    "project_id"
+   ],
+   "required": [
+    "project_id"
+   ]
+  },
+  "project_unshare": {
+   "all": [
+    "conversation_id",
+    "invite_id",
+    "project_id",
+    "user_id"
+   ],
+   "required": [
+    "project_id"
+   ]
+  },
+  "project_update": {
+   "all": [
+    "conversation_id",
+    "description",
+    "project_id",
+    "project_name"
+   ],
+   "required": [
+    "project_id"
+   ]
+  },
+  "selflearning_query_log": {
+   "all": [
+    "band",
+    "category",
+    "conversation_id",
+    "datapack_id",
+    "last",
+    "log_id",
+    "page",
+    "reason"
+   ],
+   "required": []
+  },
+  "selflearning_shortfalls": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "last",
+    "page",
+    "todo_id"
+   ],
+   "required": [
+    "todo_id"
+   ]
+  },
+  "selflearning_status": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "last"
+   ],
+   "required": []
+  },
+  "selflearning_verify": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "log_id",
+    "test_prompt_id"
+   ],
+   "required": []
+  },
+  "track_token_usage": {
+   "all": [
+    "conversation_id",
+    "datapack_id",
+    "input_tokens",
+    "message_id",
+    "model",
+    "name",
+    "output_tokens",
+    "total_tokens"
+   ],
+   "required": [
+    "conversation_id",
+    "name"
+   ]
+  }
+ }
+}

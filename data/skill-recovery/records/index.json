@@ -1,0 +1,9 @@
+{
+ "fetched_on": "2026-12-25",
+ "answers": {
+  "https://cveawg.mitre.org/api/cve/CVE-2026-33817": "CVE-2026-33817.json",
+  "https://api.github.com/advisories?cve_id=CVE-2026-33817": "github-by-cve.json",
+  "https://api.osv.dev/v1/vulns/GHSA-6jwv-w5xf-7j27": "GHSA-6jwv-w5xf-7j27.json",
+  "https://api.osv.dev/v1/vulns/GO-2026-4923": "GO-2026-4923.json"
+ }
+}

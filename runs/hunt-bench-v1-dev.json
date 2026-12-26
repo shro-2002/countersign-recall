@@ -1,0 +1,76 @@
+{
+  "split": "dev",
+  "n": 37,
+  "n_contaminated": 14,
+  "checker": "qwen3:14b",
+  "arms": {
+    "identifier": {
+      "precision": 0.667,
+      "recall": 0.857,
+      "f1": 0.75,
+      "fp_by_category": {
+        "same_entity": 2,
+        "contradiction": 4
+      },
+      "fn_by_category": {
+        "paraphrase": 2
+      }
+    },
+    "keyword": {
+      "precision": 0.6,
+      "recall": 0.857,
+      "f1": 0.706,
+      "fp_by_category": {
+        "background": 1,
+        "same_entity": 2,
+        "contradiction": 4,
+        "similar_unrelated": 1
+      },
+      "fn_by_category": {
+        "paraphrase": 2
+      }
+    },
+    "P-strong@k": {
+      "precision": 0.643,
+      "recall": 0.643,
+      "f1": 0.643,
+      "fp_by_category": {
+        "same_entity": 1,
+        "background": 1,
+        "contradiction": 3
+      },
+      "fn_by_category": {
+        "exception": 3,
+        "extracted": 1,
+        "paraphrase": 1
+      }
+    },
+    "hybrid": {
+      "precision": 0.65,
+      "recall": 0.929,
+      "f1": 0.765,
+      "fp_by_category": {
+        "same_entity": 2,
+        "background": 1,
+        "contradiction": 4
+      },
+      "fn_by_category": {
+        "paraphrase": 1
+      }
+    },
+    "check-all": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_by_category": {},
+      "fn_by_category": {}
+    },
+    "hybrid+check": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fp_by_category": {},
+      "fn_by_category": {}
+    }
+  }
+}

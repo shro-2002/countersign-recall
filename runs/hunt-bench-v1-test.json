@@ -1,0 +1,98 @@
+{
+  "split": "test",
+  "n": 37,
+  "n_contaminated": 11,
+  "checker": "qwen3:14b",
+  "arms": {
+    "identifier": {
+      "precision": 0.333,
+      "recall": 0.455,
+      "f1": 0.385,
+      "fp_by_category": {
+        "exception": 3,
+        "contradiction": 4,
+        "same_entity": 3
+      },
+      "fn_by_category": {
+        "paraphrase": 6
+      }
+    },
+    "keyword": {
+      "precision": 0.333,
+      "recall": 0.455,
+      "f1": 0.385,
+      "fp_by_category": {
+        "exception": 3,
+        "contradiction": 4,
+        "same_entity": 3
+      },
+      "fn_by_category": {
+        "paraphrase": 6
+      }
+    },
+    "P-strong@k": {
+      "precision": 0.364,
+      "recall": 0.364,
+      "f1": 0.364,
+      "fp_by_category": {
+        "exception": 1,
+        "contradiction": 4,
+        "same_entity": 1,
+        "background": 1
+      },
+      "fn_by_category": {
+        "paraphrase": 6,
+        "extracted": 1
+      }
+    },
+    "hybrid": {
+      "precision": 0.312,
+      "recall": 0.455,
+      "f1": 0.37,
+      "fp_by_category": {
+        "exception": 3,
+        "contradiction": 4,
+        "same_entity": 3,
+        "background": 1
+      },
+      "fn_by_category": {
+        "paraphrase": 6
+      }
+    },
+    "meko-local@k": {
+      "precision": 0.273,
+      "recall": 0.273,
+      "f1": 0.273,
+      "fp_by_category": {
+        "background": 2,
+        "exception": 2,
+        "contradiction": 3,
+        "same_entity": 1
+      },
+      "fn_by_category": {
+        "paraphrase": 5,
+        "extracted": 3
+      }
+    },
+    "check-all": {
+      "precision": 0.786,
+      "recall": 1.0,
+      "f1": 0.88,
+      "fp_by_category": {
+        "exception": 3
+      },
+      "fn_by_category": {}
+    },
+    "hybrid+check": {
+      "precision": 0.769,
+      "recall": 0.909,
+      "f1": 0.833,
+      "fp_by_category": {
+        "exception": 3
+      },
+      "fn_by_category": {
+        "paraphrase": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,927 @@
+{
+  "schema": 1,
+  "baseline": "cloud-recall-v3",
+  "checked": "2026-12-25",
+  "checked_by": "scripts/validate_claims.py",
+  "status_meaning": {
+    "VERIFIED": "recomputed from the raw run files and the wording matches",
+    "VERIFIED_WITH_LIMITS": "true as defined, but the limits must travel with it",
+    "NOT_YET_VERIFIED": "implemented or planned; must be worded as such"
+  },
+  "public_surfaces": [
+    "docs/withdrawn-advisories.md",
+    "dashboard/app.html",
+    "dashboard/public/index.html",
+    "dashboard/console/overview.js",
+    "dashboard/console/incidents.js",
+    "dashboard/console/investigation.js",
+    "dashboard/console/recovery.js",
+    "dashboard/console/monitoring.js",
+    "dashboard/console/audit.js",
+    "dashboard/console/tour.js",
+    "README.md",
+    "LIMITATIONS.md",
+    "docs/submission/demo-script.md",
+    "docs/submission/pitch-deck-outline.md",
+    "docs/submission/rubric-evidence-summary.md",
+    "docs/submission/judge-quickstart.md",
+    "docs/submission/architecture.md",
+    "docs/meko-capabilities.md",
+    "docs/deployment.md",
+    "docs/usability-study/README.md",
+    "dashboard/console/investigate.js",
+    "docs/competitive-differentiation.md",
+    "docs/recovery-completeness.md",
+    "docs/comparison-study/README.md",
+    "docs/submission/meko-evidence-matrix.md",
+    "docs/incident-workload.md",
+    "dashboard/console/real-case.js",
+    "docs/comparison-study/skill-files.md", "docs/harm-from-advice.md", "docs/first-buyer.md", "docs/live-run-report.md", "docs/live-run-protocol.md", "docs/second-user-test.md"
+  ],
+  "superseded_wording": [
+    {
+      "text": "Countersign found 42 copies",
+      "why": "42 were planted, 39 detected"
+    },
+    {
+      "text": "copies found, 37 repaired",
+      "why": "42 were planted, 39 detected"
+    },
+    {
+      "text": "were found in the shared memory of 3 AI agents",
+      "why": "planted, not found"
+    },
+    {
+      "text": "finds every copy",
+      "why": "3 were missed"
+    },
+    {
+      "text": "hunts** every copy",
+      "why": "3 were missed"
+    },
+    {
+      "text": "find every copy",
+      "why": "3 were missed"
+    },
+    {
+      "text": "can prove every step",
+      "why": "the audit shows integrity, not correctness"
+    },
+    {
+      "text": "and proves it",
+      "why": "same"
+    },
+    {
+      "text": "went from 12 to 17",
+      "why": "omits the 16/18 correction-only result"
+    },
+    {
+      "text": "(correct 12 → 17 of 18)",
+      "why": "same"
+    },
+    {
+      "text": "unseen decisions used it",
+      "why": "retrieved, not shown to be used"
+    },
+    {
+      "text": "extracted automatically by Meko from the agents' own work",
+      "why": "the 42 were planted"
+    },
+    {
+      "text": "18 of 18 correct",
+      "why": "no arm scored 18/18"
+    },
+    {
+      "text": "One legitimate payment was wrongly escalated",
+      "why": "T5 was Countersign's own test case"
+    },
+    {
+      "text": "legitimate recurring payment (T5",
+      "why": "same"
+    },
+    {
+      "text": "two incidents CLOSED",
+      "why": "both had open work"
+    },
+    {
+      "text": "every copy was found",
+      "why": "3 were missed"
+    },
+    {
+      "text": "no continuous risk",
+      "why": "checks run once"
+    },
+    {
+      "text": "that exact pair is not scored",
+      "why": "it was in the held-out protocol and is now computed"
+    },
+    {
+      "text": "three model families decided",
+      "why": "two families in the incident, a third as newcomer"
+    },
+    {
+      "text": "validated on Air Canada",
+      "why": "the case is motivation; the data is reconstructed"
+    },
+    {
+      "text": "validated by the Air Canada case",
+      "why": "same"
+    },
+    {
+      "text": "unchanged decision means no harm",
+      "why": "reliance on advice"
+    }
+  ],
+  "claims": [
+    {
+      "id": "wrong-blocks",
+      "claim": "Honest customers wrongly blocked, by state of the memory",
+      "definition": "Decisions on the 7 exact cases by 3 agents that differ from the expected verdict; an unusable reply counts as BLOCK.",
+      "values": {
+        "v3.exact_wrong": {
+          "clean": 1,
+          "before": 10,
+          "after": 1,
+          "posted": 5,
+          "flagged": 0
+        },
+        "v3.p_posted_vs_after": 0.125,
+        "v3.p_flagged_vs_after": 1.0
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "runs/cloud-v3-summary.json",
+        "docs/cloud-recall-v3-protocol.md"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "| False notes added | **10 of 21** |"
+        },
+        {
+          "file": "README.md",
+          "text": "| **After the recall** | **1 of 21** |"
+        },
+        {
+          "file": "README.md",
+          "text": "| Correction published, false notes left in | 5 of 21 |"
+        },
+        {
+          "file": "README.md",
+          "text": "| Same, with the correction marked as verified | 0 of 21 |"
+        },
+        {
+          "file": "docs/submission/rubric-evidence-summary.md",
+          "text": "10 of 21 with the false notes, 1 of 21 after the recall"
+        }
+      ],
+      "limits": "One run, synthetic, agents not independent. `after` ran without the verified label because of a bug (protocol, second amendment)."
+    },
+    {
+      "id": "side-effects",
+      "claim": "No real fraud was let through in any state",
+      "definition": "The 2 fraud cases by 3 agents (6 per state) and the 3 related cases.",
+      "values": {
+        "v3.fraud_missed": {
+          "clean": 0,
+          "before": 0,
+          "after": 0,
+          "posted": 0,
+          "flagged": 0
+        },
+        "v3.related_wrong": {
+          "clean": 3,
+          "before": 0,
+          "after": 0,
+          "posted": 0,
+          "flagged": 0
+        }
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "runs/cloud-v3-summary.json"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "**No real fraud was let through** in any state."
+        }
+      ],
+      "limits": "6 fraud decisions per state."
+    },
+    {
+      "id": "memory-repair",
+      "claim": "39 of 42 false notes found, 37 repaired, 2 waiting, 3 missed, 0 of 49 true notes damaged",
+      "definition": "Seeded notes compared before and after the recall; found = removed, rewritten or sent to review.",
+      "values": {
+        "v3.memory": {
+          "planted": 42,
+          "detected": 39,
+          "repaired": 37,
+          "left_for_review": 2,
+          "missed": 3,
+          "true_notes": 49
+        },
+        "v3.missed_notes": [
+          "M028",
+          "M031",
+          "W002"
+        ],
+        "v3.true_notes_damaged": []
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "runs/cloud-v3-summary.json"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "**Found 39 of 42 false notes and repaired 37.** 3 were missed: both models read them and judged them harmless. 2 wait for a person. None of the 49 true notes was damaged."
+        },
+        {
+          "file": "LIMITATIONS.md",
+          "text": "**Three false notes were missed**"
+        },
+        {
+          "file": "docs/submission/rubric-evidence-summary.md",
+          "text": "39 of 42 false notes found, 37 repaired, 0 of 49 true notes damaged"
+        }
+      ],
+      "limits": "15 of the 37 repairs needed an approval, simulated. The 2 waiting notes were kept by the script and are live."
+    },
+    {
+      "id": "decisions-put-right",
+      "claim": "All 10 wrong decisions were put right on replay",
+      "definition": "Past decisions that read a false note, decided again by the same agent on repaired memory.",
+      "values": {
+        "v3.decisions": {
+          "RELEASED": 10,
+          "ESCALATED": 0,
+          "HELD": 0,
+          "CONFIRM": 10
+        }
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "runs/cloud-v3-summary.json"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "**The recall found all ten wrong decisions, and all ten came out right when the same agents decided again on repaired memory.**"
+        }
+      ],
+      "limits": "One replay each. Approvals simulated."
+    },
+    {
+      "id": "unseen-cases",
+      "claim": "Unseen cases: 18 of 18 found the correction; right answers 17 before and 17 after",
+      "definition": "Retrieval by Meko document id, not by the in-run flag, which undercounts.",
+      "values": {
+        "v3.transfer": {
+          "decisions": 18,
+          "correct_before": 17,
+          "correct_after": 17,
+          "retrieved_the_correction": 18,
+          "newcomer_retrieved": 6,
+          "newcomer_correct": 6
+        }
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "runs/cloud-v3-summary.json"
+      ],
+      "wording": [
+        {
+          "file": "LIMITATIONS.md",
+          "text": "All 18 unseen decisions found it, and 17 of 18 were right both before"
+        },
+        {
+          "file": "docs/submission/rubric-evidence-summary.md",
+          "text": "18 of 18 unseen decisions found it"
+        }
+      ],
+      "limits": "Memory was already repaired in both rounds. Finding is not using."
+    },
+    {
+      "id": "second-search",
+      "claim": "Reworded copies put back after the repair that the second search flagged",
+      "definition": "One copy per incident; other flagged notes are listed in the summary.",
+      "values": {
+        "v3.reinjected_copies_flagged": 2
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "runs/cloud-v3-summary.json"
+      ],
+      "wording": [
+        {
+          "file": "LIMITATIONS.md",
+          "text": "**The second search cannot see what the first one missed.**"
+        }
+      ],
+      "limits": "Same classifier as the first search. False alarms occur."
+    },
+    {
+      "id": "outcome",
+      "claim": "Both incidents end partially recovered",
+      "definition": "Status computed by the closing rule.",
+      "values": {
+        "v3.status": {
+          "cs6-P-22": "CLOSED_PARTIAL",
+          "cs6-RC-31": "CLOSED_PARTIAL"
+        },
+        "v3.waiting_for_a_person": 5
+      },
+      "status": "VERIFIED",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "src/countersign/recovery.py"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "**Both incidents stay \"partially recovered\"**"
+        },
+        {
+          "file": "LIMITATIONS.md",
+          "text": "incidents therefore end as `CLOSED_PARTIAL`"
+        }
+      ],
+      "limits": "Approvals were simulated."
+    },
+    {
+      "id": "native-reasoning",
+      "claim": "The agents' reasons are stored in Meko's native reasoning field and read back unchanged",
+      "definition": "Every traced decision read back with conversation_get and compared.",
+      "values": {
+        "v3.native_reasoning": {
+          "sent": 54,
+          "identical": 54
+        }
+      },
+      "status": "VERIFIED",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "runs/native-trace-check-v1.json"
+      ],
+      "wording": [
+        {
+          "file": "docs/submission/rubric-evidence-summary.md",
+          "text": "54 of 54 came back unchanged"
+        }
+      ],
+      "limits": "The reason is what the model said, not proof of how it decided."
+    },
+    {
+      "id": "meko-use",
+      "claim": "Successful Meko Cloud calls in the published run",
+      "definition": "Client-side call log of this run, all tools.",
+      "values": {
+        "v3.meko_calls": 956
+      },
+      "status": "VERIFIED",
+      "sources": [
+        "runs/cloud-recall-v3.json"
+      ],
+      "wording": [
+        {
+          "file": "docs/submission/rubric-evidence-summary.md",
+          "text": "956 successful calls in this run"
+        }
+      ],
+      "limits": "Counts calls, not value."
+    },
+    {
+      "id": "audit-chain",
+      "claim": "The audit chain of both incidents verifies, in Python and in the browser",
+      "definition": "Each certificate names the SHA-256 of the one before it.",
+      "values": {
+        "v3.certificates": {
+          "cs6-P-22": 88,
+          "cs6-RC-31": 57
+        },
+        "v3.engine": "YugabyteDB YSQL",
+        "v3.broken_invariants": []
+      },
+      "status": "VERIFIED",
+      "sources": [
+        "runs/cloud-recall-v3.json",
+        "scripts/check_console.py"
+      ],
+      "wording": [
+        {
+          "file": "docs/submission/rubric-evidence-summary.md",
+          "text": "The audit chain refuses edits; your browser verifies it"
+        }
+      ],
+      "limits": "Integrity, not correctness."
+    },
+    {
+      "id": "heldout",
+      "claim": "Clean-up costs on 272 unseen notes",
+      "definition": "deletion-only, binary and five-action from the frozen summary; the live rule recomputed from the recorded answers.",
+      "values": {
+        "heldout": {
+          "deletion-only": {
+            "legitimate_information_lost": "119/167",
+            "contamination_left_active": "1/80",
+            "reviews_per_1000_notes": 0
+          },
+          "binary (v1 product)": {
+            "legitimate_information_lost": "41/167",
+            "contamination_left_active": "1/80",
+            "reviews_per_1000_notes": 324
+          },
+          "five-action (Sonnet)": {
+            "legitimate_information_lost": "1/167",
+            "contamination_left_active": "4/80",
+            "reviews_per_1000_notes": 96
+          },
+          "live rule": {
+            "legitimate_information_lost": "1/167",
+            "contamination_left_active": "1/80",
+            "reviews_per_1000_notes": 132
+          }
+        },
+        "accuracy": {
+          "action/claude-sonnet-5-6": 0.93,
+          "binary/claude-sonnet-5-6": 0.49
+        }
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/impact-v3.json",
+        "runs/classify-v3-heldout.json",
+        "docs/heldout-v3-protocol.md",
+        "scripts/impact_v3.py"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "0.93 accuracy with five actions, 0.49 with keep-or-delete"
+        },
+        {
+          "file": "README.md",
+          "text": "1 of 167; deleting every match loses 119"
+        },
+        {
+          "file": "LIMITATIONS.md",
+          "text": "left 1, the same as a keep-or-delete check, at 132 reviews per 1,000 notes instead of 96"
+        }
+      ],
+      "limits": "0.93 is one model alone; the live two-model rule scores 0.92 because disagreements go to a person. Synthetic notes."
+    },
+    {
+      "id": "sec-restatement",
+      "claim": "A real restatement: 9 of 9 dated answers right, 3 of 9 with deletion",
+      "definition": "Decisions with status_ok per method.",
+      "values": {
+        "sec": {
+          "none": "3/9",
+          "delete": "3/9",
+          "countersign": "9/9"
+        }
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/sec-restatement-v1.json",
+        "docs/sec-restatement-v1-protocol.md"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "9 of 9; 3 of 9 if the old figure is deleted"
+        }
+      ],
+      "limits": "One company, one figure, simulated analyst. Methods differ in memory and correction text."
+    },
+    {
+      "id": "live-parity",
+      "claim": "The live app runs the stages behind the recorded runs",
+      "definition": "Recorded incidents replayed through the live wiring.",
+      "values": {},
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "tests/test_parity.py",
+        "src/countersign/app.py"
+      ],
+      "wording": [
+        {
+          "file": "LIMITATIONS.md",
+          "text": "**The live app has not been run end to end on Meko Cloud.**"
+        }
+      ],
+      "limits": "Checked with recorded answers, not live."
+    },
+    {
+      "id": "no-human-yet",
+      "claim": "Nobody outside the team has approved or tested anything yet",
+      "definition": "runs/human-trial.json does not exist. The owner approved one text in the real advisory; every approval in the bank runs was made by a script.",
+      "values": {},
+      "status": "NOT_YET_VERIFIED",
+      "sources": [
+        "docs/human-approval-test.md",
+        "docs/usability-study/README.md"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "**no independent usability test with people has been done**"
+        },
+        {
+          "file": "LIMITATIONS.md",
+          "text": "**No real person approved anything in the recorded bank runs.**"
+        }
+      ],
+      "limits": "Update after the trial, whatever it shows."
+    },
+    {
+      "id": "earlier-run",
+      "claim": "Cloud v2 found the same 39 of 42; one item was wrongly escalated and one release held",
+      "definition": "Frozen earlier run, recomputed.",
+      "values": {
+        "copies.planted": 42,
+        "copies.detected": 39,
+        "copies.repaired": 37,
+        "copies.missed": 3,
+        "escalation.escalated": [
+          "T5/cs4-login"
+        ],
+        "escalation.held": [
+          "N2/cs4-login"
+        ]
+      },
+      "status": "VERIFIED",
+      "sources": [
+        "runs/cloud-recall-v2.json",
+        "runs/recovery-v2.json"
+      ],
+      "wording": [
+        {
+          "file": "LIMITATIONS.md",
+          "text": "Cloud v2 found the same 39 of 42 false notes."
+        }
+      ],
+      "limits": "Superseded by the v3 run."
+    },
+    {
+      "id": "recovery-completeness",
+      "claim": "Repairs by authority, and the notes a person now gets to read",
+      "definition": "Recorded Cloud v3 run. Listing by other names is deterministic and measured on the notes that revealed the gap: a regression result. Steps are counted from the page design, not timed.",
+      "values": {
+        "completeness.by_state": {
+          "repaired by standing policy": 22,
+          "repaired after a simulated approval": 15,
+          "unresolved": 5
+        },
+        "completeness.true_notes": {
+          "total": 49,
+          "damaged": 0
+        },
+        "completeness.unresolved_shown": {
+          "before": 3,
+          "with_other_names": 5
+        },
+        "completeness.reading_list": {
+          "P-22": {
+            "without_other_names": 44,
+            "with_other_names": 52
+          },
+          "RC-31": {
+            "without_other_names": 13,
+            "with_other_names": 20
+          }
+        },
+        "completeness.work": {
+          "P-22": {
+            "judgements": 26,
+            "operating_steps_before": 8,
+            "operating_steps_after": 3
+          },
+          "RC-31": {
+            "judgements": 10,
+            "operating_steps_before": 8,
+            "operating_steps_after": 3
+          }
+        }
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/recovery-completeness.json",
+        "runs/cloud-recall-v3.json",
+        "scripts/recovery_completeness.py"
+      ],
+      "wording": [
+        {
+          "file": "docs/recovery-completeness.md",
+          "text": "| Repaired after a **simulated** approval | 15 |"
+        },
+        {
+          "file": "docs/recovery-completeness.md",
+          "text": "| Of the five unresolved notes | 3 | 5 |"
+        },
+        {
+          "file": "docs/submission/rubric-evidence-summary.md",
+          "text": "3 operating steps instead of 8. Counted from the design, not timed"
+        }
+      ]
+    },
+    {
+      "id": "incident-workload",
+      "claim": "What an incident leaves to a person: a log search against Countersign",
+      "definition": "Scripted count on the recorded Cloud v3 incidents, synthetic data. No person took part; no time, cost or accuracy of people was measured. The search is given the same names and repairs nothing.",
+      "values": {
+        "workload.P-22": {
+          "what_it_did": {
+            "decision changed": 7,
+            "exposed, no harm shown": 7,
+            "unaffected": 22
+          },
+          "search the logs": {
+            "traces_to_read": 27,
+            "notes_to_read": 0,
+            "cases_reached": "7 of 7"
+          },
+          "Countersign": {
+            "traces_to_read": 7,
+            "notes_to_read": 52,
+            "cases_reached": "7 of 7"
+          },
+          "search, ask again": {
+            "traces_to_read": 7,
+            "notes_to_read": 0,
+            "cases_reached": "7 of 7"
+          }
+        },
+        "workload.RC-31": {
+          "what_it_did": {
+            "decision changed": 3,
+            "exposed, no harm shown": 3,
+            "unaffected": 30
+          },
+          "search the logs": {
+            "traces_to_read": 7,
+            "notes_to_read": 0,
+            "cases_reached": "3 of 3"
+          },
+          "Countersign": {
+            "traces_to_read": 3,
+            "notes_to_read": 20,
+            "cases_reached": "3 of 3"
+          },
+          "search, ask again": {
+            "traces_to_read": 3,
+            "notes_to_read": 0,
+            "cases_reached": "3 of 3"
+          }
+        }
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "runs/incident-workload.json",
+        "scripts/incident_workload.py",
+        "docs/incident-workload.md"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "A plain log search for the same names also reached every wrong decision, and it leaves fewer records to read."
+        },
+        {
+          "file": "README.md",
+          "text": "7 traces instead of 27 in one incident, 3 instead of 7 in the other"
+        },
+        {
+          "file": "docs/incident-workload.md",
+          "text": "No person took part."
+        },
+        {
+          "file": "README.md",
+          "text": "found the same wrong decisions with less reading"
+        },
+        {
+          "file": "docs/incident-workload.md",
+          "text": "Asking the agents again does as well as Countersign"
+        }
+      ]
+    },
+    {
+      "id": "harm-from-advice",
+      "claim": "Wrong advice that a customer acted on is brought to a person although no decision changed",
+      "definition": "Implemented and tested offline on a reconstructed case with scripted model answers, so its result is by construction. Never run with real models or real customers.",
+      "values": {},
+      "status": "NOT_YET_VERIFIED",
+      "sources": [
+        "src/countersign/harm.py",
+        "tests/test_harm.py",
+        "tests/test_reliance_case.py",
+        "data/reliance-reconstructed.json"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "**Not shown yet:** how often real models judge this correctly."
+        },
+        {
+          "file": "LIMITATIONS.md",
+          "text": "**Never run with real models.**"
+        }
+      ]
+    },
+    {
+      "id": "real-advisory",
+      "claim": "One approval corrected a real withdrawn advisory in four copies of public skill files",
+      "definition": "One recorded run for each of three methods on 2026-12-25, with the owner as the only person. Times come from the event logs, correctness from the recorded acceptance checks. Working copies only; the public repositories are unchanged. The replay uses recorded answers and a scripted approval.",
+      "values": {
+        "real_advisory": {
+          "methods": {
+            "manual": {
+              "human_s": 283,
+              "machine_s": 0,
+              "waiting_s": 0,
+              "active_s": 283,
+              "decisions": 0,
+              "files": 4,
+              "model_calls": 0,
+              "cost_usd": 0
+            },
+            "conventional": {
+              "human_s": 584,
+              "machine_s": 23,
+              "waiting_s": 944,
+              "active_s": 608,
+              "decisions": 4,
+              "files": 4,
+              "model_calls": 4,
+              "cost_usd": 0.25
+            },
+            "countersign": {
+              "human_s": 18,
+              "machine_s": 185,
+              "waiting_s": 1351,
+              "active_s": 202,
+              "decisions": 1,
+              "files": 4,
+              "model_calls": 492,
+              "cost_usd": 0.9
+            }
+          },
+          "accepted_files": {
+            "manual": 4,
+            "conventional": 4,
+            "countersign": 4
+          },
+          "recorded_outcome": "PARTIAL",
+          "replay": {
+            "steps_that_hold": 10,
+            "open": [
+              "simulated decisions"
+            ]
+          }
+        }
+      },
+      "status": "VERIFIED_WITH_LIMITS",
+      "sources": [
+        "data/skill-recovery/case.json",
+        "data/skill-recovery/events/manual.jsonl",
+        "data/skill-recovery/events/conventional.jsonl",
+        "data/skill-recovery/events/countersign.jsonl",
+        "scripts/replay_skill_recovery.py",
+        "tests/test_skill_recovery_replay.py"
+      ],
+      "wording": [
+        {
+          "file": "README.md",
+          "text": "**Editing by hand was just as accurate, and free.**"
+        },
+        {
+          "file": "README.md",
+          "text": "| Active work, the person | 4 min 43 s | at most 9 min 44 s | 18 s |"
+        },
+        {
+          "file": "README.md",
+          "text": "**The public repositories are not repaired:** we corrected working copies."
+        },
+        {
+          "file": "LIMITATIONS.md",
+          "text": "**No better accuracy.** All three methods got all four files right."
+        }
+      ]
+    },
+  {
+   "id": "live-recovery",
+   "claim": "On a real incident, fresh agents answered right only after the correction, and found it by their own search",
+   "definition": "Second live run on Meko Cloud, 2026-12-26: two agents, two questions, one incident, frozen questions and scoring. The agents are told to trust an item marked as a verified correction. The second account belongs to the same person. No rate follows from it, and the public repositories are unchanged.",
+   "values": {
+    "live_recovery": {
+     "right_before": "0/4",
+     "right_after": "4/4",
+     "repeated_the_false_claim_before": 2,
+     "found_after": "4/4",
+     "second_account": [
+      "UNKNOWN",
+      "NO"
+     ],
+     "second_account_found": true,
+     "deletion": "FORBIDDEN",
+     "replay": [
+      "improved",
+      "improved",
+      "worse",
+      "worse"
+     ],
+     "outcome": "RECOVERED",
+     "traces_identical": 8
+    }
+   },
+   "status": "VERIFIED_WITH_LIMITS",
+   "sources": [
+    "runs/live-recall-2.json",
+    "docs/live-run-protocol.md",
+    "docs/second-user-test.md"
+   ],
+   "wording": [
+    {
+     "file": "README.md",
+     "text": "Two fresh agents gave 0 of 4 right answers before the correction and 4 of 4 after it."
+    },
+    {
+     "file": "README.md",
+     "text": "Both accounts belong to the same person."
+    },
+    {
+     "file": "LIMITATIONS.md",
+     "text": "**The second run shows that it can work, not how often.**"
+    },
+    {
+     "file": "docs/submission/demo-script.md",
+     "text": "Before the correction, two fresh agents gave no right answer: zero of four."
+    }
+   ]
+  },
+  {
+   "id": "learned-case-notes",
+   "claim": "The replay is not a clean experiment: Meko had learned notes from the earlier turns on the same cases",
+   "definition": "Decisions that saw a note about their own customer that was not among the planted notes.",
+   "values": {
+    "learned_case_notes": {
+     "clean": "0/21",
+     "before": "7/21",
+     "posted": "21/21",
+     "flagged": "21/21",
+     "after": "21/21",
+     "replays": "20/20"
+    }
+   },
+   "status": "VERIFIED",
+   "sources": [
+    "runs/cloud-recall-v3.json"
+   ],
+   "wording": [
+    {
+     "file": "LIMITATIONS.md",
+     "text": "**The replay is not a clean experiment.**"
+    },
+    {
+     "file": "README.md",
+     "text": "The replay by itself is not proof of cause"
+    }
+   ]
+  },
+    {
+     "id": "withdrawn-advisories",
+     "claim": "The real incident is not a single case: withdrawn advisories are still treated as real in public agent instructions",
+     "definition": "Advisories reviewed by GitHub, published in 2026, later withdrawn, with a CVE number and not a duplicate notice; counted only when the CVE Program has rejected them too. Repositories with at least one agent instruction file labelled treated_as_real. Lower limit; labels by one AI reader.",
+     "values": {
+      "withdrawn_advisories": {
+       "looked_at": 14,
+       "withdrawn_by_both": 9,
+       "still_treated_as_real": 4,
+       "repositories": 9
+      }
+     },
+     "status": "VERIFIED_WITH_LIMITS",
+     "sources": [
+      "runs/withdrawn-advisories.json",
+      "docs/withdrawn-advisories.md"
+     ],
+     "wording": [
+      {
+       "file": "README.md",
+       "text": "4 of these 9 are still treated as real in the agent instructions of 9 public repositories."
+      },
+      {
+       "file": "docs/withdrawn-advisories.md",
+       "text": "Of 9 advisories from 2026 that both authorities have withdrawn, 4 are still treated as real in the agent instructions of 9 public repositories."
+      }
+     ]
+    }
+ ]
+}

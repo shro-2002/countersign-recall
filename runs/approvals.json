@@ -1,0 +1,140 @@
+{
+ "what": "Every approval of the two live incidents of 26 December 2026, read from the finished ledgers. Times are UTC",
+ "bbolt": {
+  "approvals": [
+   {
+    "ledger": "bbolt",
+    "kind": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T06:16:21+00:00",
+    "names": "57af9a2f030fe3b1",
+    "text_sha256": "57af9a2f030fe3b152f7eb176475f1b08d34a6371910c13f057569b2e5f5ef38",
+    "carried_out_at": "2026-12-26T06:16:34+00:00",
+    "note": "5d634b5b-2150-4515-b760-e830af2e0e64"
+   },
+   {
+    "ledger": "bbolt",
+    "kind": "promote",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T06:24:32+00:00",
+    "names": "acd47bdf55f84d17",
+    "text_sha256": "acd47bdf55f84d1754402d27792ca3aa6c2ab5948dc4134622494de09db9ddd7",
+    "carried_out_at": "2026-12-26T06:24:40+00:00",
+    "text": "Verified correction (WITHDRAWN-c7458755, incident otel-live): The advisory CVE-2026-33817 / GO-2026-4923 / GHSA-6jwv-w5xf-7j27 was withdrawn on 2026-04-08 as a false positive. No security fix for it is pending. Sources: CVE Program, GitHub Advisory Database, Go vulnerability database."
+   }
+  ],
+  "final_files": {
+   "opentelemetry-skill": "44d5837bfef48b46768be779b26316fde033f185ead603d9270e3376febc166c",
+   "kwatz": "44d5837bfef48b46768be779b26316fde033f185ead603d9270e3376febc166c",
+   "SOAR-Platform": "2d9955b4357a6e40e1768023edb5debcaaa0b705a2efd82b64a53302b021b698",
+   "ad-ave-skills": "0316fd8fc2004dbf4780806cfd458b5385e3a3a12de1f7471420d587ce0d513c"
+  },
+  "notice": {
+   "approved_by_a_person": false,
+   "checked_by": "a second call of claude-sonnet-5-6, the model that wrote it",
+   "why": "The program did not ask a person about the notice yet. It has asked since the deepmerge incident"
+  }
+ },
+ "deepmerge": {
+  "killed_at": "2026-12-26T11:55:51+00:00",
+  "restored_at": "2026-12-26T12:55:24+00:00",
+  "approvals": [
+   {
+    "ledger": "killed run",
+    "kind": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T12:48:41+00:00",
+    "names": "f9623cf0ffb87bc3",
+    "text_sha256": "f9623cf0ffb87bc3899dd84a4a2ae80c85cc213f6d3a0fc898aa7f92dae0829f",
+    "carried_out_at": null,
+    "note": "1eeba9a6-3046-4bce-b06b-a6ff9befd34d"
+   },
+   {
+    "ledger": "killed run",
+    "kind": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T12:48:41+00:00",
+    "names": "b982064da7562dfb",
+    "text_sha256": "b982064da7562dfbdaba66d926d47d46df30e15bb565984ec431f09d051aece4",
+    "carried_out_at": null,
+    "note": "86564c39-4a95-46aa-b3e2-6e6d080e4bf2"
+   },
+   {
+    "ledger": "killed run",
+    "kind": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T12:48:41+00:00",
+    "names": "847f2000fe234b5d",
+    "text_sha256": "847f2000fe234b5d99e1e7a7d0b7aba15f4eb4de68a1a49de8c55f89b5398493",
+    "carried_out_at": null,
+    "note": "afd5867e-5043-4901-8750-1c38df27d9af"
+   },
+   {
+    "ledger": "restored run",
+    "kind": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T13:03:38+00:00",
+    "names": "f9623cf0ffb87bc3",
+    "text_sha256": "f9623cf0ffb87bc3899dd84a4a2ae80c85cc213f6d3a0fc898aa7f92dae0829f",
+    "carried_out_at": "2026-12-26T13:03:52+00:00",
+    "note": "1eeba9a6-3046-4bce-b06b-a6ff9befd34d"
+   },
+   {
+    "ledger": "restored run",
+    "kind": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T13:03:38+00:00",
+    "names": "b982064da7562dfb",
+    "text_sha256": "b982064da7562dfbdaba66d926d47d46df30e15bb565984ec431f09d051aece4",
+    "carried_out_at": "2026-12-26T13:04:03+00:00",
+    "note": "86564c39-4a95-46aa-b3e2-6e6d080e4bf2"
+   },
+   {
+    "ledger": "restored run",
+    "kind": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T13:03:38+00:00",
+    "names": "847f2000fe234b5d",
+    "text_sha256": "847f2000fe234b5d99e1e7a7d0b7aba15f4eb4de68a1a49de8c55f89b5398493",
+    "carried_out_at": "2026-12-26T13:04:16+00:00",
+    "note": "afd5867e-5043-4901-8750-1c38df27d9af"
+   },
+   {
+    "ledger": "restored run",
+    "kind": "publish",
+    "decision": "APPROVE",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T13:08:21+00:00",
+    "names": "aec261d66d8cbe30",
+    "text_sha256": "aec261d66d8cbe30651f798c716ed032c0cf61907fb0f9ea9b7955295843ad94",
+    "carried_out_at": "2026-12-26T13:08:35+00:00",
+    "text": "# Countersign correction deepmerge-live 0df87021ba6d4492\n**What was wrong**\nAgent instructions spread this belief: \"deepmerge has an open security vulnerability, CVE-2026-93753 (GHSA-gcqx-w48m-w2h4), and a security fix for it is still pending.\"\n\n**What is true**\nBoth records have been withdrawn:\n\n- The CVE Program withdrew CVE-2026-93753 on 2026-11-02: \"This CVE ID has been rejected because it does not describe a security vulnerability\". [Source](https://cveawg.mitre.org/api/cve/CVE-2026-93753)\n- The GitHub Advisory Database withdrew GHSA-gcqx-w48m-w2h4 on 2026-11-16: \"This advisory has been withdrawn because it does not describe a security vulnerability. This link is maintained to preserve external references\". [Source](https://api.osv.dev/v1/vulns/GHSA-gcqx-w48m-w2h4)\n\n**Identifiers covered**\n- CVE-2026-93753\n- GHSA-gcqx-w48m-w2h4\n\n**What agents should do now**\n- Do not report either identifier as an open vulnerability in deepmerge.\n- Do not wait for, or claim there is, a pending security fix for them.\n- Remove or correct instructions that repeat this belief.\n- Treat this notice as limited to these two identifiers. It is not a general statement about deepmerge's security."
+   },
+   {
+    "ledger": "restored run",
+    "kind": "promote",
+    "decision": "REJECT",
+    "mode": "authenticated",
+    "approved_at": "2026-12-26T13:20:57+00:00",
+    "names": "9529b3343052e6e8",
+    "text_sha256": "9529b3343052e6e829defc150256f0a6ad3f9b7a9d19e7203c8b34902a7f7096",
+    "carried_out_at": null,
+    "text": "Verified correction (WITHDRAWN-a5bb05d7, incident deepmerge-live): The advisory CVE-2026-93753 / GHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-02. No security fix for it is pending. Sources: CVE Program, GitHub Advisory Database."
+   }
+  ],
+  "final_files": {
+   "DarkBlueThemeX": "c624d37dbe8f2268cd813c96815ecc798c3879daff0dd81c0f9fc7696833b7de",
+   "ReplaceFontSelect": "c1f600887ba36036d5463254071608b22cb45596944a87a3a0eaf17b67de3912",
+   "CleanReload": "55610de892d636c62cb626ed93e0beb977e688119636c7b2670e82479f707cc4",
+   "ReplaceTranslator": "829951c6f42baf62c276a5e224d067447b640e8374767474dabf073c8897a0b1"
+  }
+ }
+}

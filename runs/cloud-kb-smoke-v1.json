@@ -1,0 +1,27 @@
+{
+  "tag": "kbs1798059339",
+  "datapack": "00000000-0000-4000-8000-000000000001",
+  "at": "2026-12-24T02:25:39+0530",
+  "before_found": false,
+  "logged": [],
+  "upload": {
+    "document_key": "00000000-0000-4000-8000-00000000000a/00000000-0000-4000-8000-000000000001/044bc8ca2b7f897b6958190385e99674a7363f9dc3c576f4302bc37b494fb83b/kbs1798059339.md",
+    "status": "completed",
+    "document_id": null
+  },
+  "after": {
+    "context_memory": false,
+    "context_kb": true,
+    "kb_search": true,
+    "kb_rerank": [
+      0.9996112503629959
+    ]
+  },
+  "deleted": [
+    {
+      "document_id": "7a62a220-3018-4dfc-9654-7dab8a52049b",
+      "s3_deleted": true
+    }
+  ],
+  "after_delete_found": false
+}

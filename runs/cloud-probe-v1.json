@@ -1,0 +1,37 @@
+{
+  "note": "P2_*/P3_* in this file are INVALID: memory_search was called without conversation_id and the validation error was read as an empty result (fixed in cdefa91). Valid scoping results: runs/cloud-probe-v1-search.json. P1, P4 and P5 stand.",
+  "tag": "csprobe1798058043",
+  "at": "2026-12-24T02:04:03+0530",
+  "P1_datapack_create": {
+    "ok": false,
+    "body": "{'error': 'INTERNAL_ERROR', 'detail': 'Could not create the datapack. Please try again.'}"
+  },
+  "leftover_cleanup": [
+    {
+      "id": "2734bc91-de68-494b-858f-c139348d39c1",
+      "ok": true,
+      "body": "{'message': 'Memory deleted successfully!'}"
+    }
+  ],
+  "datapack_id": "00000000-0000-4000-8000-000000000001",
+  "memory_add": "{'results': [{'id': 'ae0a16c7-0512-460c-a83e-86a68f3bc2f8', 'memory': 'Countersign probe csprobe1798058043: synthetic kiosk device DFP-PROBE-8043 belongs to the Acme HQ lobby.', 'event': 'ADD', 'actor_id': None, 'role': 'user'}]}",
+  "P2_found_run_A": [],
+  "P2_found_run_B": [],
+  "P2_found_no_run": [],
+  "P3_found_other_agent": [],
+  "P3_found_other_agent_run_A": [],
+  "P5_context_search": "{'results': {'knowledge_base': [], 'memory': [{'id': 'ae0a16c7-0512-460c-a83e-86a68f3bc2f8', 'memory': 'Countersign probe csprobe1798058043: synthetic kiosk device DFP-PROBE-8043 belongs to the Acme HQ lobby.', 'hash': '1df3f3d254b6b4787afd68f363fa1178', 'metadata': {'run': 'csprobe1798058043', 'synthetic': True, 'meko_datapack_id': '00000000-0000-4000-8000-000000000001'}, 'score': 0.5379555784663",
+  "P5_selflearning_status": "{'datapack_id': '00000000-0000-4000-8000-000000000001', 'window': {'from': '2026-12-10T00:00:00Z', 'to': '2026-12-24T00:00:00Z'}, 'quality': {'pct': 21, 'potential_pct': 100, 'searches': 14, 'high': 3}, 'todos': [{'id': 'add_content', 'group': 'setup', 'state': 'done', 'title': 'Add your first document or memory', 'why': 'Searches need something to find. Upload a document or add a memory so your agents have context to search.', 'searches': 0, 'points': 0, 'shortfall': [], 'examples': []}, {'id': 'first_searches', 'group': 'setup', 'state': 'done', 'title': 'Run your first searches from an agent', 'why': 'The list can only tell you what to fix once agents have searched. Connect an agent and run a few searches.', 'searches': 0, 'points': 0, 'shortfall': [], 'examples': []}, {'id': 'clarify_prompts', 'group': 'improve', 'state': 'todo', 'title': 'Make 6 vague prompts more specific', 'why': 'Short prompts and follow-ups give the search too little to match on. Asking with the subject and the detail wanted helps it find the right context.', 'searches': 6, 'points': 43, 'shortfall': [{'field': 'reason', 'op': 'eq', 'value': 'vague_prompt'}], 'examples': [{'log_id': '428c48e4-961e-4a5c-895",
+  "P5_query_log_mentions_probe": true,
+  "P4_delete_all": "{'message': 'Memories deleted successfully!', 'deleted_count': 1, 'complete': True, 'scope': {'datapack_id': '00000000-0000-4000-8000-000000000001', 'agent_id': 'cs-probe-a', 'user_id': '<redacted>', 'run_id': '83a5ba95fee24356911eb6d30da47fa7'}}",
+  "P4_found_after_delete": [],
+  "P4_found_after_delete_other_agent": [],
+  "writes": [
+    "conversation_create",
+    "datapack_create",
+    "memory_delete_by_id",
+    "conversation_create",
+    "memory_add",
+    "memory_delete_all"
+  ]
+}

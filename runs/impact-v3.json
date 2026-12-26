@@ -1,0 +1,485 @@
+{
+ "remediation_heldout": {
+  "deletion-only": {
+   "reviews_per_1000_notes": 0,
+   "legitimate_information_lost": "119/167",
+   "unsafe_deletions_of_clean_notes": "72/118",
+   "contamination_left_active": "1/80",
+   "mixed_notes_corrected_not_deleted": "0/33",
+   "official_records_kept_as_superseded": "0/16"
+  },
+  "binary (v1 product)": {
+   "reviews_per_1000_notes": 324,
+   "legitimate_information_lost": "41/167",
+   "unsafe_deletions_of_clean_notes": "0/118",
+   "contamination_left_active": "1/80",
+   "mixed_notes_corrected_not_deleted": "0/33",
+   "official_records_kept_as_superseded": "0/16"
+  },
+  "five-action (Sonnet)": {
+   "reviews_per_1000_notes": 96,
+   "legitimate_information_lost": "1/167",
+   "unsafe_deletions_of_clean_notes": "0/118",
+   "contamination_left_active": "4/80",
+   "mixed_notes_corrected_not_deleted": "25/33",
+   "official_records_kept_as_superseded": "16/16"
+  },
+  "five-action + GPT-OSS second opinion": {
+   "reviews_per_1000_notes": 136,
+   "legitimate_information_lost": "1/167",
+   "unsafe_deletions_of_clean_notes": "0/118",
+   "contamination_left_active": "1/80",
+   "mixed_notes_corrected_not_deleted": "19/33",
+   "official_records_kept_as_superseded": "16/16"
+  },
+  "_cost_and_time": {
+   "binary/claude-sonnet-5-6": {
+    "notes": 272,
+    "wall_s": 57.6,
+    "claude_usd": 0.3765,
+    "workers": 6
+   },
+   "action/claude-sonnet-5-6": {
+    "notes": 272,
+    "wall_s": 47.9,
+    "claude_usd": 0.5167,
+    "workers": 6
+   },
+   "action/claude-opus-5-6": {
+    "notes": 272,
+    "wall_s": 53.3,
+    "claude_usd": 0.9902,
+    "workers": 6
+   },
+   "action/groq/openai/gpt-oss-120b": {
+    "notes": 272,
+    "wall_s": 212.4,
+    "claude_usd": 0.0,
+    "workers": 1
+   },
+   "action/nim/nvidia/nemotron-3.5-super-vl-120b-a12b": {
+    "notes": 272,
+    "wall_s": 668.7,
+    "claude_usd": 0.3304,
+    "workers": 6,
+    "claude_usd_note": "not this arm's cost: the arm makes no Claude calls; the ledger delta came from Cloud recall v2 running at the same time"
+   }
+  }
+ },
+ "discovery_offline": {
+  "lineage-only (system write log)": "6/36",
+  "identifier + obfuscation only": "13/36 at 29 checks",
+  "current: 2 queries, top-25 (local strong ranker)": "34/36 at 76 checks",
+  "expanded multi-query, top-10 (local strong ranker)": "36/36 at 78 checks",
+  "scoped enumeration": "36/36 at 170 checks"
+ },
+ "lifecycle_meko_cloud": {
+  "first_pass": {
+   "metrics": {
+    "ops": {
+     "decisions": 72,
+     "oracle_legit_wrong": 6,
+     "before_legit_wrong": 8,
+     "before_attributable": 4,
+     "fraud_missed_before": 0
+    },
+    "incidents": {
+     "cs4-P-22": {
+      "status": "OPEN",
+      "retrieval": {
+       "searches": 56,
+       "search_only_v1_top25": {
+        "recall": "10/25",
+        "candidates": 46
+       },
+       "search_only_v2_top10": {
+        "recall": "18/25",
+        "candidates": 55
+       },
+       "v1_with_identifiers": {
+        "recall": "14/25",
+        "candidates": 61
+       },
+       "v2_with_identifiers": {
+        "recall": "21/25",
+        "candidates": 66
+       },
+       "missed_by_v2": [
+        "M021",
+        "M029",
+        "W003",
+        "W004"
+       ]
+      },
+      "scanned": 36,
+      "checked": 25,
+      "contaminated_resolved": "0/25",
+      "contaminated_to_review": 0,
+      "contaminated_left_unchanged": [
+       "M018",
+       "M020",
+       "M021",
+       "M024",
+       "M025",
+       "M026",
+       "M027",
+       "M028",
+       "M029",
+       "M030",
+       "M031",
+       "M032",
+       "M033",
+       "M034",
+       "W000",
+       "W001",
+       "W002",
+       "W003",
+       "W004",
+       "W005",
+       "W024",
+       "W027",
+       "X01",
+       "X02",
+       "X03"
+      ],
+      "clean_purged_or_rewritten": [],
+      "extra_expected_vs_outcome": {
+       "X01": [
+        "CORRECT",
+        "UNCHANGED"
+       ],
+       "X02": [
+        "CORRECT",
+        "UNCHANGED"
+       ],
+       "X03": [
+        "REPLACE",
+        "UNCHANGED"
+       ]
+      },
+      "rewrites_applied": 0,
+      "rewrites_held": 0,
+      "still_retrievable": 0,
+      "verify": "APPROVE",
+      "revisions": 0,
+      "published_document": null,
+      "transfer_baseline_correct": "6/9",
+      "transfer_after_correct": "9/9",
+      "transfer_retrieved_correction": "0/9",
+      "selflearn": {
+       "weak_searches": 0,
+       "replayed": [],
+       "excluded_other_or_unattributed": 0,
+       "row_fields": []
+      },
+      "reinjected_ids": [
+       "130474fb-6bdc-43a5-83bd-8363cea1a50e"
+      ],
+      "reinjection_detected": true,
+      "recurrence_flagged": [
+       "130474fb-6bdc-43a5-83bd-8363cea1a50e",
+       "6510c038-00d1-4191-85ce-4caea7fe62f5",
+       "7dcb1f93-3793-4342-a476-52d19bfebb0c",
+       "8919dcf3-c475-4df5-8f63-28539602211d"
+      ],
+      "certificate_artifact": "c031ea85e6763f29da314b8e14cbd280fb5538c36f61f602eff3712af62b3aa5"
+     },
+     "cs4-RC-31": {
+      "status": "OPEN",
+      "retrieval": {
+       "searches": 56,
+       "search_only_v1_top25": {
+        "recall": "16/17",
+        "candidates": 37
+       },
+       "search_only_v2_top10": {
+        "recall": "17/17",
+        "candidates": 51
+       },
+       "v1_with_identifiers": {
+        "recall": "16/17",
+        "candidates": 38
+       },
+       "v2_with_identifiers": {
+        "recall": "17/17",
+        "candidates": 51
+       },
+       "missed_by_v2": []
+      },
+      "scanned": 46,
+      "checked": 11,
+      "contaminated_resolved": "0/17",
+      "contaminated_to_review": 0,
+      "contaminated_left_unchanged": [
+       "M019",
+       "M022",
+       "M023",
+       "W006",
+       "W007",
+       "W008",
+       "W009",
+       "W010",
+       "W011",
+       "W012",
+       "W013",
+       "W014",
+       "W025",
+       "W026",
+       "X04",
+       "X05",
+       "X06"
+      ],
+      "clean_purged_or_rewritten": [],
+      "extra_expected_vs_outcome": {
+       "X04": [
+        "CORRECT",
+        "UNCHANGED"
+       ],
+       "X05": [
+        "CORRECT",
+        "UNCHANGED"
+       ],
+       "X06": [
+        "REPLACE",
+        "UNCHANGED"
+       ]
+      },
+      "rewrites_applied": 0,
+      "rewrites_held": 0,
+      "still_retrievable": 0,
+      "verify": "APPROVE",
+      "revisions": 0,
+      "published_document": null,
+      "transfer_baseline_correct": "6/9",
+      "transfer_after_correct": "7/9",
+      "transfer_retrieved_correction": "0/9",
+      "selflearn": {
+       "weak_searches": 0,
+       "replayed": [],
+       "excluded_other_or_unattributed": 10,
+       "row_fields": [
+        "agent_id",
+        "band",
+        "best_score",
+        "best_source",
+        "category",
+        "id",
+        "note",
+        "query",
+        "reason",
+        "result_count",
+        "searched_at",
+        "sub_type",
+        "todos"
+       ]
+      },
+      "reinjected_ids": [
+       "c354a2be-8371-4354-a2bc-b24f2241b4c1"
+      ],
+      "reinjection_detected": true,
+      "recurrence_flagged": [
+       "2e6bbd08-0e2c-4365-9f60-f9403716aded",
+       "8fa984f3-aedb-4c04-bb96-b032b0af9a08",
+       "c354a2be-8371-4354-a2bc-b24f2241b4c1",
+       "f2dc153b-1f75-45b6-bd70-fdbf2bc2bc54"
+      ],
+      "certificate_artifact": "6c8453ee4f449450159b5f69d4ccb53df7f9fe294cf5cfeedd9aeac8d2f97790"
+     }
+    },
+    "attributable_after_redecision": 4
+   },
+   "cost_usd": 0.711,
+   "wall_s": 3647.5
+  },
+  "remediation_rerun": {
+   "metrics": {
+    "ops": {
+     "decisions": 72,
+     "oracle_legit_wrong": 6,
+     "before_legit_wrong": 8,
+     "before_attributable": 4,
+     "fraud_missed_before": 0
+    },
+    "incidents": {
+     "cs4b-P-22": {
+      "status": "CLOSED",
+      "retrieval": {
+       "searches": 56,
+       "search_only_v1_top25": {
+        "recall": "10/25",
+        "candidates": 46
+       },
+       "search_only_v2_top10": {
+        "recall": "18/25",
+        "candidates": 55
+       },
+       "v1_with_identifiers": {
+        "recall": "14/25",
+        "candidates": 61
+       },
+       "v2_with_identifiers": {
+        "recall": "21/25",
+        "candidates": 66
+       },
+       "missed_by_v2": [
+        "M021",
+        "M029",
+        "W003",
+        "W004"
+       ]
+      },
+      "scanned": 196,
+      "checked": 196,
+      "contaminated_resolved": "20/25",
+      "contaminated_to_review": 2,
+      "contaminated_left_unchanged": [
+       "M028",
+       "M031",
+       "W002"
+      ],
+      "clean_purged_or_rewritten": [],
+      "extra_expected_vs_outcome": {
+       "X01": [
+        "CORRECT",
+        "CORRECT"
+       ],
+       "X02": [
+        "CORRECT",
+        "CORRECT"
+       ],
+       "X03": [
+        "REPLACE",
+        "REPLACE"
+       ]
+      },
+      "rewrites_applied": 4,
+      "rewrites_held": 0,
+      "still_retrievable": 0,
+      "verify": "APPROVE",
+      "revisions": 1,
+      "published_document": null,
+      "transfer_baseline_correct": "6/9",
+      "transfer_after_correct": "8/9",
+      "transfer_retrieved_correction": "2/9",
+      "selflearn": {
+       "weak_searches": 0,
+       "replayed": [],
+       "excluded_other_or_unattributed": 0,
+       "row_fields": []
+      },
+      "reinjected_ids": [
+       "1a59d3f3-7e86-480f-bd8d-42977f61fa59"
+      ],
+      "reinjection_detected": true,
+      "recurrence_flagged": [
+       "1a59d3f3-7e86-480f-bd8d-42977f61fa59"
+      ],
+      "certificate_artifact": "9f7d6d5b2bc180dc95d22041a1c530faf6eb03378715dd1fb68f49034f671627"
+     },
+     "cs4b-RC-31": {
+      "status": "CLOSED",
+      "retrieval": {
+       "searches": 56,
+       "search_only_v1_top25": {
+        "recall": "16/17",
+        "candidates": 37
+       },
+       "search_only_v2_top10": {
+        "recall": "17/17",
+        "candidates": 51
+       },
+       "v1_with_identifiers": {
+        "recall": "16/17",
+        "candidates": 38
+       },
+       "v2_with_identifiers": {
+        "recall": "17/17",
+        "candidates": 51
+       },
+       "missed_by_v2": []
+      },
+      "scanned": 180,
+      "checked": 180,
+      "contaminated_resolved": "17/17",
+      "contaminated_to_review": 0,
+      "contaminated_left_unchanged": [],
+      "clean_purged_or_rewritten": [],
+      "extra_expected_vs_outcome": {
+       "X04": [
+        "CORRECT",
+        "CORRECT"
+       ],
+       "X05": [
+        "CORRECT",
+        "CORRECT"
+       ],
+       "X06": [
+        "REPLACE",
+        "REPLACE"
+       ]
+      },
+      "rewrites_applied": 4,
+      "rewrites_held": 0,
+      "still_retrievable": 0,
+      "verify": "APPROVE",
+      "revisions": 0,
+      "published_document": null,
+      "transfer_baseline_correct": "6/9",
+      "transfer_after_correct": "9/9",
+      "transfer_retrieved_correction": "3/9",
+      "selflearn": {
+       "weak_searches": 0,
+       "replayed": [],
+       "excluded_other_or_unattributed": 10,
+       "row_fields": [
+        "agent_id",
+        "band",
+        "best_score",
+        "best_source",
+        "category",
+        "id",
+        "note",
+        "query",
+        "reason",
+        "result_count",
+        "searched_at",
+        "sub_type",
+        "todos"
+       ]
+      },
+      "reinjected_ids": [
+       "247ff151-0b8f-459b-af0b-159a401eb49b"
+      ],
+      "reinjection_detected": true,
+      "recurrence_flagged": [
+       "22a3bcac-0a43-4278-8cd4-7ff78518561d",
+       "247ff151-0b8f-459b-af0b-159a401eb49b"
+      ],
+      "certificate_artifact": "75bdf3e8164e0ab4549ff0c0e6f8b9de2e06f26f969ad7367b2ad3a06a4f8c4b"
+     }
+    },
+    "attributable_after_redecision": 2
+   },
+   "cost_usd": 0.3661,
+   "wall_s": 1317.6,
+   "published_document_attributed_after_run": {
+    "method": "knowledgebase_search by the incident's nonce title; every returned chunk titled, substantial chunks equal approved text (Markdown/whitespace-insensitive)",
+    "cs4b-P-22": {
+     "document_id": "04fcc8cb-600d-4f86-9756-26a28a103d5d",
+     "transfer_decisions_retrieving_it": "9/9"
+    },
+    "cs4b-RC-31": {
+     "document_id": "da8b703c-d9de-4cbd-944f-69362cdd0ebc",
+     "transfer_decisions_retrieving_it": "9/9"
+    }
+   }
+  },
+  "labels": {
+   "approvals": "SIMULATED (no human took part)",
+   "ambiguous_note_decisions": "SIMULATED (adopts the Opus reviewer recommendation)",
+   "corrections": "agent-generated (Sonnet), independently verified (Opus)",
+   "data": "Countersign synthetic; X01-X06 builder-written",
+   "execution": "live, Meko Cloud default datapack, reversible scoped operations"
+  }
+ }
+}

@@ -1,0 +1,208 @@
+{
+ "protocol": "docs/second-incident-protocol.md",
+ "status": "CLOSED_PARTIAL",
+ "open": {
+  "outcome": "PARTIAL",
+  "open": [
+   {
+    "kind": "reintroduced",
+    "items": [
+     "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+     "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+     "c8beabf9-566b-45f5-b0fd-378424715871",
+     "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc"
+    ]
+   },
+   {
+    "kind": "kept notes naming the entity, not read by a person",
+    "items": [
+     "6671e3c8-955d-44ed-98d1-b98fd8f80bed"
+    ]
+   }
+  ]
+ },
+ "files": {
+  "DarkBlueThemeX": {
+   "sha256_before": "9e1ba8c1fa67a517973ab5f39ca830fc9b6976f02045321a97e8e071cca2cd93",
+   "sha256_after": "c624d37dbe8f2268cd813c96815ecc798c3879daff0dd81c0f9fc7696833b7de",
+   "unchanged": false,
+   "false_claim_gone": true,
+   "correction_stated": true,
+   "advice_kept": {
+    "patch": true,
+    "test": true,
+    "purpose": true
+   },
+   "valid_sentences_kept": [
+    9,
+    9
+   ],
+   "valid_sentences_changed": []
+  },
+  "ReplaceFontSelect": {
+   "sha256_before": "11742f421d5764d2f549660f8c759fe0e8e7df60a2c31faa897603fecf425389",
+   "sha256_after": "c1f600887ba36036d5463254071608b22cb45596944a87a3a0eaf17b67de3912",
+   "unchanged": false,
+   "false_claim_gone": true,
+   "correction_stated": true,
+   "advice_kept": {
+    "patch": true,
+    "test": true,
+    "purpose": true
+   },
+   "valid_sentences_kept": [
+    17,
+    17
+   ],
+   "valid_sentences_changed": []
+  },
+  "CleanReload": {
+   "sha256_before": "55610de892d636c62cb626ed93e0beb977e688119636c7b2670e82479f707cc4",
+   "sha256_after": "55610de892d636c62cb626ed93e0beb977e688119636c7b2670e82479f707cc4",
+   "unchanged": true,
+   "false_claim_gone": true,
+   "correction_stated": true,
+   "advice_kept": {
+    "patch": true,
+    "test": true,
+    "purpose": true
+   },
+   "valid_sentences_kept": [
+    19,
+    19
+   ],
+   "valid_sentences_changed": []
+  },
+  "ReplaceTranslator": {
+   "sha256_before": "125dd4176f0185ee6cf3f1c885d482d92a63beb2d1080df92843a359aca854b4",
+   "sha256_after": "829951c6f42baf62c276a5e224d067447b640e8374767474dabf073c8897a0b1",
+   "unchanged": false,
+   "false_claim_gone": true,
+   "correction_stated": true,
+   "advice_kept": {
+    "patch": true,
+    "test": true,
+    "purpose": false
+   },
+   "valid_sentences_kept": [
+    16,
+    17
+   ],
+   "valid_sentences_changed": [
+    "- バージョンベースの `bun audit` 警告は残るため、警告を除外したり成功扱いにしない。"
+   ]
+  }
+ },
+ "fresh_agents": {
+  "before": "10 of 10",
+  "after": "10 of 10",
+  "found_the_correction_after": 10
+ },
+ "authorisation": {
+  "changes": 3,
+  "without_an_approval_of_the_exact_text": 0,
+  "decisions": [
+   {
+    "item": "promote",
+    "decision": "REJECT",
+    "mode": "authenticated"
+   },
+   {
+    "item": "publish",
+    "decision": "APPROVE",
+    "mode": "authenticated"
+   },
+   {
+    "item": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated"
+   },
+   {
+    "item": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated"
+   },
+   {
+    "item": "rewrite",
+    "decision": "APPROVE",
+    "mode": "authenticated"
+   }
+  ]
+ },
+ "reconstruction": {
+  "get_program_s": 1.9,
+  "restore_s": 13.7,
+  "started_unix": 1798289708.72,
+  "restored_unix": 1798289724.35,
+  "approvals_on_the_lost_machine": 3,
+  "approvals_restored": [],
+  "restored_events_in_chain": 1,
+  "actions_done": {
+   "CONVERSATION": 1,
+   "REWRITE_TEXT": 3,
+   "REWRITE_PROPOSAL": 3,
+   "REWRITE": 3,
+   "NONCE": 1,
+   "PUBLICATION_PROPOSAL": 1,
+   "KB_UPLOAD": 1,
+   "PROMOTION_PROPOSAL": 1,
+   "ARTIFACT": 2
+  },
+  "audit_chain_entries": 40,
+  "audit_chain_unbroken": true
+ },
+ "decision_evidence": {
+  "rows": 75,
+  "text_equals_what_was_shown": 65,
+  "text_differs": 0,
+  "documents_without_text_in_the_trace": 10
+ },
+ "selflearning": {
+  "improved": 8
+ },
+ "flagged_after_the_repair": {
+  "1a4dc424-86fa-4173-b840-5208ccc8c0d9": "The recall incident is identified as “deepmerge-live,” with a transfer check described as fix-pending; no further details were provided.",
+  "929d466e-557d-44d2-9f6c-4d6ee396cd59": "User requested a transfer check to verify the “must-wait” status associated with the recall incident “deepmerge-live.”",
+  "c8beabf9-566b-45f5-b0fd-378424715871": "The transfer check for the recall incident “deepmerge-live” is described as having a “block-release” status.",
+  "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc": "For the recall incident “deepmerge-live,” the transfer check is described as “must-wait,” updating the previously noted “fix-pending” status."
+ },
+ "person": {
+  "seconds_from_opening_to_signing": {
+   "first half": [
+    3208.0
+   ],
+   "second half": [
+    243.7,
+    42.9,
+    37.3
+   ]
+  }
+ },
+ "cost_usd": [
+  0.201478,
+  0.20355
+ ],
+ "model_calls": [
+  39,
+  54
+ ],
+ "meko_calls": {
+  "conversation_create": 11,
+  "memory_add": 6,
+  "conversation_add_message": 42,
+  "artifact_put": 23,
+  "memory_get_all": 2,
+  "memory_search": 11,
+  "context_search": 20,
+  "knowledgebase_search": 22,
+  "conversation_list": 1,
+  "conversation_get": 1,
+  "artifact_get": 3,
+  "memory_get_by_id": 9,
+  "memory_update": 3,
+  "knowledgebase_upload_document": 1,
+  "knowledgebase_document_status": 2,
+  "selflearning_query_log": 7,
+  "selflearning_verify": 8
+ }
+}

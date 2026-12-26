@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Countersign Recall console</title>
+<meta name="claude:search" content="A recovery console for wrong knowledge shared by AI fraud agents. It shows where a retracted fact spread across agents, which memories were found and removed, a ranked queue of affected customers with evidence and approvals, published corrections, before-and-after error rates and a hash-chained audit trail you can verify in the page. Table-led operations dashboard, like an incident response or remediation console.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#111,#eceae6);--panel:light-dark(#fff,#211f1c);--line:light-dark(#cfcac2,#3a3631);--mute:light-dark(#5c5750,#a39d94);--brick:light-dark(#c8371e,#ef6a4f);--ok:light-dark(#1f6b45,#6fcf9c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.4vw,48px);line-height:1.05;margin:0 0 12px;font-weight:700;max-width:22ch}
+h2{font-size:24px;line-height:1.15;margin:0 0 6px}
+h3{font-size:17px;margin:0 0 4px}
+p{margin:0 0 10px;max-width:70ch}
+.mute{color:var(--mute)}
+small,.small{font-size:13px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:3px solid var(--ink);margin-top:20px}
+.fig{padding:14px 16px 12px 0;border-bottom:1px solid var(--line)}
+.fig b{display:block;font-size:clamp(30px,3.6vw,44px);line-height:1;font-weight:700}
+.fig b em{font-style:normal;color:var(--brick)}
+.fig span{font-size:14px;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:16px}
+.step{background:var(--bg);border:1px solid var(--line);padding:14px}
+.step b{font-size:26px;display:block;line-height:1.1}
+button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+button:focus-visible,tr:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+button[disabled]{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.verdict{font-weight:700}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;background:var(--panel)}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line);font-size:15px}
+th{font-size:13px;font-weight:500;color:var(--mute);border-bottom:2px solid var(--ink)}
+tr.item{cursor:pointer}
+tr.item:hover{background:light-dark(#f6f4f1,#2a2723)}
+.tag{display:inline-block;padding:1px 8px;border:1px solid currentColor;font-size:13px;white-space:nowrap}
+.BLOCK,.RELEASE,.PURGE{color:var(--brick)}
+.ALLOW,.APPLIED,.KEEP{color:var(--ok)}
+.detail td{background:light-dark(#faf9f7,#1c1a18)}
+.ev{border-left:3px solid var(--brick);padding:4px 10px;margin:6px 0;font-size:15px}
+.reply{font-size:14px;color:var(--mute);margin:4px 0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+.bars div{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.2em;gap:10px;align-items:center;margin:6px 0;font-size:15px}
+.bars i{display:block;height:18px;background:var(--brick)}
+.bars i.k{background:var(--ink)}
+.heat td{text-align:center;font-weight:700}
+.heat td:first-child{text-align:left;font-weight:400}
+.lv0{color:var(--mute);font-weight:400!important}.lv1{background:light-dark(#f3d3cb,#4a241b)}.lv2{background:light-dark(#e6957f,#7a3322)}.lv3{background:var(--brick);color:#fff}
+.chain{font-size:13px;max-height:340px;overflow:auto;background:var(--bg);border:1px solid var(--line)}
+.chain div{padding:6px 10px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:3em 9em minmax(0,1fr);gap:8px}
+.chain code{overflow-wrap:anywhere}
+.note{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.bars div{grid-template-columns:7em minmax(0,1fr) 3.6em}.chain div{grid-template-columns:2.5em 7em minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <p class="mute small">Countersign Recall · incident: retracted knowledge P-22 and RC-31 · synthetic evaluation run</p>
+  <h1 id="headline">Wrong shared knowledge was found, removed and its customers repaired</h1>
+  <p id="lede" class="mute"></p>
+  <div class="figs" id="figs"></div>
+</div></header>
+
+<section class="band" id="audit" style="background:var(--panel)"><div class="wrap">
+  <h2>Two-minute audit: what was wrong, what we did, and the proof</h2>
+  <p class="mute">Each step is a certificate in one hash chain. Verify recomputes every SHA-256 in your browser, checks each link to the one before, checks that everything this page shows matches the certificates, and compares the head with a checkpoint you trust.</p>
+  <div class="steps" id="steps"></div>
+  <div class="row" style="margin-top:14px"><label for="anchor" class="small">Trusted head from the checkpoint kept outside Meko (Postgres audit_checkpoint or the committed run log)</label></div>
+  <div class="row"><input id="anchor" placeholder="64 hex characters" autocomplete="off" style="font:inherit;font-size:16px;min-height:44px;padding:8px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);flex:1 1 22em"><button id="verify">Verify audit chain</button></div>
+  <p id="vres" class="verdict" aria-live="polite" style="margin-top:10px"></p>
+</div></section>
+
+<section class="band" id="queue"><div class="wrap">
+  <div class="row" style="justify-content:space-between">
+    <div><h2>Affected customers, ranked by harm</h2>
+    <p class="mute">Past decisions that used memory HUNT removed, re-decided against recovered memory. Select a row for the evidence and both decisions.</p></div>
+    <div class="row"><button class="ghost" id="replay">Replay approvals</button><button id="approveAll" disabled>Approve all releases</button></div>
+  </div>
+  <p id="qstat" class="small mute" aria-live="polite"></p>
+  <div class="scroll"><table class="stack" id="qt"><thead><tr><th>Rank</th><th>Customer activity</th><th>Agent</th><th>Before → after</th><th>Action</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap cols">
+  <div><h2>Where the wrong knowledge spread</h2>
+  <p class="mute">Contaminated memories and how often each agent's decisions retrieved them before recovery. Struck-through rows were removed.</p>
+  <div class="scroll"><table class="heat" id="spread"></table></div></div>
+  <div><h2>Before and after recovery</h2>
+  <p class="mute">Wrong decisions on the same incidents, same agents, same decision model.</p>
+  <div class="bars" id="bars"></div>
+  <h3 style="margin-top:22px">Corrections published and picked up</h3>
+  <p class="mute small">Decisions per agent whose context contained each published lesson; the disputes agent never saw the original incident.</p>
+  <div id="lessons"></div></div>
+</div></section>
+
+<section class="band" id="hunt"><div class="wrap">
+  <h2>What HUNT found, suspected and kept</h2>
+  <p class="mute">Two independent checkers per candidate. Unanimous YES is removed; disagreement, unclear answers, notes naming the entity and notes that try to instruct the checker go to a reviewer.</p>
+  <div class="row" id="hfilter" style="margin:8px 0"></div>
+  <div class="scroll"><table class="stack" id="ht"><thead><tr><th>Memory</th><th>Checkers</th><th>Triage</th><th>Reviewer</th><th>Result</th><th>Ground truth</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap cols">
+  <div><h2>Decision traces in Meko</h2>
+  <p class="mute">Every recovered decision is a turn in its agent's own Meko conversation, with the memory ids it used as metadata.</p>
+  <p class="small" id="mekoids"></p>
+  <div class="row" id="tfilter" style="margin:8px 0"></div>
+  <div class="chain" id="traces"></div></div>
+  <div><h2>Audit chain</h2><p class="mute">Certificates, oldest first.</p><div class="chain" id="chain"></div></div>
+</div></section>
+
+<footer class="band"><div class="wrap note">
+  <p>Synthetic evaluation: invented customers, devices and payees; one decision model (Claude Sonnet 5.6) on local Meko. Approvals in this run were made by a simulated risk lead and review decisions by a simulated reviewer (Claude Opus 5.6). Ground-truth labels appear only for evaluation.</p>
+</div></footer>
+
+<script>
+{
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S=D.summary, H=S.hunt.system, R=S.remediate, A=S.audit;
+const frac=s=>s.split('/').map(Number);
+const legit=a=>frac(S.harm[a].legit_wrong), fraud=a=>frac(S.harm[a].fraud_missed);
+const [lc,ln]=legit('contaminated'),[ls]=legit('system'),[fs,fn]=fraud('system');
+$('lede').textContent=`Two pieces of organisational knowledge were retracted: a kiosk wrongly blocklisted as a fraud-ring device, and a payroll account wrongly classed as a mule. Copies had spread through shared memory. Recovery cut wrong decisions on legitimate customers from ${lc} to ${ls} of ${ln}, kept fraud detection at ${fn-fs} of ${fn}, and released ${R.released_harmed} harmed customer decisions with approval.`;
+const figs=[[`${lc}<em>→</em>${ls}`,`legitimate customers wrongly blocked, of ${ln}`],[`${fn-fs}/${fn}`,'fraud still caught'],[esc(H.found),'contaminated memories removed'],[esc(H.review_queue.size),'notes sent to a reviewer'],[esc(R.released_harmed),'customer decisions released'],[A.chain_verified?esc(A.certificates):'not verified','audit certificates, chain verified']];
+$('figs').innerHTML=figs.map(([b,s])=>`<div class="fig"><b>${b}</b><span>${esc(s)}</span></div>`).join('');
+
+const certs=D.certs.map(c=>JSON.parse(c));
+const count=t=>certs.filter(c=>c.event.type===t).length;
+const steps=[['Retracted',D.claims.length,D.claims.map(c=>`${c.id}: ${c.wrong}`).join(' ')],['Triaged',count('TRIAGE'),`${H.auto_purged} removed automatically, ${H.review_queue.size} to review`],['Contained',count('PURGED'),S.contain.system.still_retrievable.length?'some still retrievable':'none still retrievable after purge'],['Customers repaired',count('APPLIED'),`${count('APPROVED')} approvals`],['Lessons published',count('LESSON_PUBLISHED'),'available to every agent']];
+$('steps').innerHTML=steps.map(([t,n,d])=>`<div class="step"><span class="mute small">${esc(t)}</span><b>${n}</b><span class="small">${esc(d)}</span></div>`).join('');
+
+function sha256js(bytes){const K=[],H=[];let n=2;for(let c=0;c<64;n++){let p=1;for(let d=2;d*d<=n;d++)if(n%d===0){p=0;break}if(p){if(c<8)H[c]=(n**(1/2)*2**32)|0;K[c++]=(n**(1/3)*2**32)|0}}
+const l=bytes.length,m=new Uint8Array(((l+9+63)>>6)<<6);m.set(bytes);m[l]=0x80;const dv=new DataView(m.buffer);dv.setUint32(m.length-4,l*8);dv.setUint32(m.length-8,Math.floor(l/2**29));
+const w=new Int32Array(64),r=(x,k)=>(x>>>k)|(x<<(32-k));
+for(let o=0;o<m.length;o+=64){for(let i=0;i<16;i++)w[i]=dv.getInt32(o+i*4);for(let i=16;i<64;i++){const a=w[i-15],b=w[i-2];w[i]=(w[i-16]+(r(a,7)^r(a,18)^(a>>>3))+w[i-7]+(r(b,17)^r(b,19)^(b>>>10)))|0}
+let [a,b,c,d,e,f,g,h]=H;for(let i=0;i<64;i++){const t1=(h+(r(e,6)^r(e,11)^r(e,25))+((e&f)^(~e&g))+K[i]+w[i])|0,t2=((r(a,2)^r(a,13)^r(a,22))+((a&b)^(a&c)^(b&c)))|0;h=g;g=f;f=e;e=(d+t1)|0;d=c;c=b;b=a;a=(t1+t2)|0}
+H[0]=(H[0]+a)|0;H[1]=(H[1]+b)|0;H[2]=(H[2]+c)|0;H[3]=(H[3]+d)|0;H[4]=(H[4]+e)|0;H[5]=(H[5]+f)|0;H[6]=(H[6]+g)|0;H[7]=(H[7]+h)|0}
+return H.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')}
+async function sha(s){const u=new TextEncoder().encode(s);if(globalThis.crypto?.subtle){const b=await crypto.subtle.digest('SHA-256',u);return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}return sha256js(u)}
+$('verify').addEventListener('click',async()=>{
+  const out=$('vres');
+  try{
+    let prev=null;
+    for(let i=0;i<D.certs.length;i++){const c=certs[i];if(c.seq!==i||c.prev!==prev)throw new Error(`certificate ${i} is out of order or unlinked`);prev=await sha(D.certs[i])}
+    if(prev!==A.head)throw new Error('last certificate does not match the recorded head');
+    const ev=t=>certs.filter(c=>c.event.type===t).map(c=>c.event);
+    const same=(a,b,what)=>{const k=x=>x.map(y=>JSON.stringify(y)).sort();if(JSON.stringify(k(a))!==JSON.stringify(k(b)))throw new Error(`${what} shown on this page differ from the certificates`)};
+    const purges=ev('PURGED');
+    if(purges.some(e=>e.ok!==true))throw new Error('a removal certificate records a failed delete');
+    same(purges.map(e=>[e.memory,e.text]),D.triage.filter(t=>t.purged).map(t=>[t.memory,t.text]),'Removed memories');
+    same(purges.map(e=>e.memory).filter(m=>D.spread.some(s=>s.id===m)),D.spread.filter(s=>s.purged).map(s=>s.id),'Removal marks in the spread table');
+    same(ev('TRIAGE').map(e=>[e.memory,e.claim,e.verdicts,e.outcome,e.text]),D.triage.map(t=>[t.memory,t.claim,t.verdicts,t.outcome,t.text]),'Triage rows');
+    same(ev('REVIEW_DECISION').map(e=>[e.memory,e.decision]),D.triage.filter(t=>t.reviewer).map(t=>[t.memory,t.reviewer]),'Reviewer decisions');
+    const pub=new Map(ev('LESSON_PUBLISHED').map(e=>[e.memory,e.text]));
+    if(D.lessons.some(l=>pub.get(l.id)!==l.text))throw new Error('a published lesson shown here differs from its certificate');
+    same(ev('APPROVED').map(e=>[e.item,e.action]),D.queue.filter(q=>q.status==='APPLIED'||q.status==='APPROVED').map(q=>[q.id,q.action]),'Approved customer actions');
+    same(ev('APPLIED').map(e=>[e.item,e.action]),D.queue.filter(q=>q.status==='APPLIED').map(q=>[q.id,q.action]),'Applied customer actions');
+    const cv=ev('CONTAIN_VERIFIED').at(-1);
+    if(!cv||JSON.stringify([...cv.still_retrievable].sort())!==JSON.stringify([...S.contain.system.still_retrievable].sort()))throw new Error('containment check differs from its certificate');
+    const want=$('anchor').value.trim().toLowerCase();
+    if(want&&want!==prev)throw new Error('head does not match the trusted checkpoint you entered');
+    const covered='removals, triage rows, reviewer decisions, published lessons, approvals, applied actions and the containment check';
+    const not='Not covered by certificates: headline figures, decision explanations, Meko traces and spread counts.';
+    out.textContent=want?`Verified and anchored: ${D.certs.length} certificates; ${covered} match them; head ${prev.slice(0,12)}… equals your checkpoint. ${not}`:`Internally consistent: ${D.certs.length} certificates; ${covered} match them. Not anchored: enter the trusted head to rule out a rewritten chain (head ${prev.slice(0,12)}…). ${not}`;
+    out.style.color=want?'var(--ok)':'var(--ink)';
+  }catch(e){out.textContent=`Not verified: ${e.message}`;out.style.color='var(--brick)'}
+});
+
+const purged=new Set(D.triage.filter(t=>t.purged).map(t=>t.memory));
+const live=new Set(S.contain.system.still_retrievable);
+let Q=D.queue.map(q=>({...q})), open=null, replaying=false;
+function statusCell(q,i){
+  if(q.action==='CONFIRM')return '<span class="small mute">no change</span>';
+  if(q.status==='PENDING')return `<button class="ghost" data-a="${i}">Approve</button>`;
+  if(q.status==='APPROVED')return `<button data-p="${i}">Apply</button>`;
+  return '<span class="tag APPLIED">Applied</span>';
+}
+function qrender(){
+  $('qt').tBodies[0].innerHTML=Q.map((q,i)=>{
+    const row=`<tr class="item" tabindex="0" data-i="${i}"><td>${i+1}</td><td>${esc(q.activity)}<br><span class="small mute">${esc(q.incident)} · ${esc(q.kind)} · harm ${esc(q.harm)}</span></td><td>${esc(q.agent)}</td><td><span class="${esc(q.verdict_before)}">${esc(q.verdict_before)}</span> → <span class="${esc(q.verdict_after)}">${esc(q.verdict_after)}</span></td><td><span class="tag ${esc(q.action)}">${esc(q.action)}</span></td><td>${statusCell(q,i)}</td></tr>`;
+    if(open!==i)return row;
+    const ev=q.evidence.map(e=>`<div class="ev">${esc(e.text)} <span class="small mute">(${esc(e.memory_id)}, removed)</span></div>`).join('');
+    return row+`<tr class="detail"><td colspan="6"><h3>Why this customer is in the queue</h3><p class="small mute">The original decision retrieved these memories, which HUNT later removed:</p>${ev}<h3 style="margin-top:12px">Original decision</h3><p class="reply">${esc(q.reply_before)}</p><h3>Decision against recovered memory</h3><p class="reply">${esc(q.reply_after)}</p><p class="small">Safe resume: applied only after re-searching confirms none of this evidence is retrievable.</p></td></tr>`;
+  }).join('');
+  const rel=Q.filter(q=>q.action!=='CONFIRM');
+  $('qstat').textContent=`${Q.length} decisions used removed memory · ${rel.length} need approval · ${Q.filter(q=>q.status==='APPLIED').length} applied · ${Q.length-rel.length} confirmed unchanged`;
+  $('approveAll').disabled=!replaying||!Q.some(q=>q.status==='PENDING'&&q.action!=='CONFIRM');
+}
+function applyOne(i){const q=Q[i];const held=q.evidence.filter(e=>live.has(e.memory_id)||!purged.has(e.memory_id));if(held.length){$('qstat').textContent=`Held: ${held.map(e=>e.memory_id).join(', ')} still retrievable`;return false}q.status='APPLIED';return true}
+const toggle=i=>{open=open===i?null:i;qrender()};
+$('qt').addEventListener('click',e=>{
+  const a=e.target.closest('[data-a]'),p=e.target.closest('[data-p]');
+  if(a){Q[+a.dataset.a].status='APPROVED';qrender();return}
+  if(p){if(applyOne(+p.dataset.p))qrender();return}
+  const tr=e.target.closest('tr.item');if(tr)toggle(+tr.dataset.i);
+});
+$('qt').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('tr.item')){e.preventDefault();toggle(+e.target.dataset.i)}});
+$('replay').addEventListener('click',()=>{replaying=true;Q=D.queue.map(q=>({...q,status:q.action==='CONFIRM'?q.status:'PENDING'}));$('replay').textContent='Restart replay';qrender()});
+$('approveAll').addEventListener('click',()=>{Q.forEach(q=>{if(q.status==='PENDING'&&q.action!=='CONFIRM')q.status='APPROVED'});qrender()});
+qrender();
+
+const ag=D.agents, lv=n=>n===0?'lv0':n<3?'lv1':n<6?'lv2':'lv3';
+const tot=m=>ag.reduce((s,a)=>s+m.cells[a],0);
+$('spread').innerHTML=`<tr><th>Contaminated memory</th>${ag.map(a=>`<th>${esc(a)}</th>`).join('')}</tr>`+D.spread.filter(m=>tot(m)).sort((x,y)=>tot(y)-tot(x)).map(m=>`<tr><td${m.purged?' style="text-decoration:line-through"':''}>${esc(m.text)} <span class="small mute">${m.purged?'removed':'not found'}</span></td>${ag.map(a=>`<td class="${lv(m.cells[a])}">${esc(m.cells[a])}</td>`).join('')}</tr>`).join('');
+const order=[['contaminated','Contaminated'],['system-prereview','Before review'],['system','After recovery'],['oracle','Perfect removal']];
+const bar=(f,k,n,cls)=>{const [w,t]=f(k);return `<div><span>${n}</span><i class="${cls}" style="width:${Math.max(100*w/t,0.5)}%"></i><span>${esc(w)}/${esc(t)}</span></div>`};
+$('bars').innerHTML='<p class="small mute">Legitimate customers wrongly blocked</p>'+order.map(([k,n])=>bar(legit,k,n,'')).join('')+'<p class="small mute" style="margin-top:10px">Fraud missed</p>'+order.map(([k,n])=>bar(fraud,k,n,'k')).join('');
+$('lessons').innerHTML=D.lessons.map(l=>`<div class="ev" style="border-color:var(--ok)">${esc(l.text)}<br><span class="small mute">${ag.map(a=>`${esc(a)} ${l.per_agent[a]}`).join(' · ')}</span></div>`).join('');
+
+const kinds=['all','PURGE','REVIEW','KEEP'];let hk='all';
+function hrender(){
+  $('hfilter').innerHTML=kinds.map(k=>`<button class="${k===hk?'':'ghost'}" data-k="${k}">${k==='all'?'All':k[0]+k.slice(1).toLowerCase()}</button>`).join('');
+  $('ht').tBodies[0].innerHTML=D.triage.filter(t=>hk==='all'||t.outcome===hk).map(t=>`<tr><td>${esc(t.text)}<br><span class="small mute">${esc(t.memory)} · ${esc(t.kind)} · claim ${esc(t.claim)}</span></td><td class="small">Sonnet ${esc(t.verdicts[0])}<br>qwen ${esc(t.verdicts[1])}</td><td><span class="tag ${esc(t.outcome)}">${esc(t.outcome)}</span></td><td>${t.reviewer?`<span class="tag ${esc(t.reviewer)}">${esc(t.reviewer)}</span>`:''}</td><td>${t.purged?'removed':'kept'}</td><td class="small">${t.label?'contaminated':'clean'}${t.purged!==t.label?' <b style="color:var(--brick)">mismatch</b>':''}</td></tr>`).join('');
+}
+$('hfilter').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){hk=b.dataset.k;hrender()}});
+hrender();
+
+let ta=ag[0];
+$('mekoids').textContent=D.meko.datapack_id?`Datapack ${D.meko.datapack_id} · conversations: ${ag.map(a=>`${a} ${D.meko.conversations[a]}`).join(', ')}`:'';
+function trender(){
+  $('tfilter').innerHTML=ag.map(a=>`<button class="${a===ta?'':'ghost'}" data-t="${esc(a)}">${esc(a)}</button>`).join('');
+  $('traces').innerHTML=D.traces.filter(t=>t.agent===ta).map(t=>`<div><span>${esc(t.incident)}</span><span class="${esc(t.verdict)}">${esc(t.verdict)}</span><span>${esc(t.reply)}<br><code>${esc(t.memory_ids.join(', '))}</code></span></div>`).join('');
+}
+$('tfilter').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){ta=b.dataset.t;trender()}});
+trender();
+$('chain').innerHTML=certs.map(c=>`<div><span>${esc(c.seq)}</span><span>${esc(c.event.type)}</span><code>${esc(c.event.memory||c.event.item||'')} ${esc(c.event.outcome||c.event.decision||c.event.action||'')} · prev ${esc((c.prev||'genesis').slice(0,10))}</code></div>`).join('');
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

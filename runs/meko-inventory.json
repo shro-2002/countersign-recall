@@ -1,0 +1,26 @@
+{
+ "datapack": "00000000-0000-4000-8000-000000000001",
+ "memories_total": 172,
+ "countersign_owned": {
+  "cs2-ops-knowledge": 111,
+  "cs4-disputes": 18,
+  "cs4-login": 18,
+  "cs4-payments": 18,
+  "cs4-shift-notes": 2,
+  "countersign": 5
+ },
+ "datapack_describe": {
+  "datapack_id": "00000000-0000-4000-8000-000000000001",
+  "datapack_name": "meko_default_datapack",
+  "grant": "owner",
+  "memory_count": 172,
+  "knowledge_count": 7,
+  "learnings_count": 172,
+  "collective_memory_count": 1,
+  "knowledge_chunk_count": 7,
+  "knowledge_base_file_count": 2,
+  "shared_knowledge_count": 3
+ },
+ "inventory_conversation": "022ab3fa6775499ca52fa5c9b4eab107",
+ "other_owners": {}
+}

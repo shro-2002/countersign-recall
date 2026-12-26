@@ -1,0 +1,34 @@
+{
+ "datapack": "00000000-0000-4000-8000-000000000001",
+ "memories_before": 180,
+ "memories_deleted": {
+  "countersign": 5,
+  "cs-trace-check": 1,
+  "cs2-ops-knowledge": 111,
+  "cs4-disputes": 18,
+  "cs4-login": 18,
+  "cs4-payments": 18,
+  "cs4-shift-notes": 2,
+  "cs5-sec-analyst": 7
+ },
+ "documents_deleted": {
+  "04fcc8cb-600d-4f86-9756-26a28a103d5d": "P-22 correction (Cloud v2)",
+  "da8b703c-d9de-4cbd-944f-69362cdd0ebc": "RC-31 correction (Cloud v2)",
+  "e4442805-00e6-42b5-ab43-d309f6ab274d": "Symbotic dated correction (SEC scenario)"
+ },
+ "documents_not_found_before": [],
+ "memories_after": 0,
+ "own_memories_left": [],
+ "still_retrievable": [],
+ "other_owners_before": {},
+ "other_owners_after": {},
+ "remaining_knowledge_hits": {
+  "acd77f3b-4750-4746-b727-f486edc20be0": "Countersign probe csp21798058716 (synthetic): payee account QX-58716 is Halden Payroll's v"
+ },
+ "counts_after": {
+  "memory_count": 0,
+  "knowledge_base_file_count": 0,
+  "collective_memory_count": 1
+ },
+ "clean": true
+}

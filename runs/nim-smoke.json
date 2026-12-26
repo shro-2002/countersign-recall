@@ -1,0 +1,49 @@
+{
+ "endpoint": "https://integrate.api.nvidia.com/v1/chat/completions",
+ "models": {
+  "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+   "probe": {
+    "status": 200,
+    "latency_s": 0.5,
+    "rate_headers": {}
+   },
+   "one_word": {
+    "reply": "YES",
+    "parsed": true,
+    "latency_s": 11.09
+   },
+   "json_schema": {
+    "valid": true,
+    "latency_s": 6.26
+   }
+  },
+  "nvidia/nemotron-3.5-lightning-30b-a3b": {
+   "probe": {
+    "status": 200,
+    "latency_s": 0.5,
+    "rate_headers": {}
+   },
+   "one_word": {
+    "reply": "YES",
+    "parsed": true,
+    "latency_s": 12.88
+   },
+   "json_schema": {
+    "valid": true,
+    "latency_s": 20.25
+   }
+  }
+ },
+ "unavailable": {
+  "nvidia/nemotron-3-ultra-550b-a55b": "HTTP 404 'function not found for account' (listed in /v1/models, not enabled for this key)",
+  "nvidia/nemotron-3.5-decision-8b": "HTTP 404 'page not found' at /v1/chat/completions",
+  "moonshotai/kimi-k3.1-pro": "no reply to a one-word prompt in 45 s and twice in 120 s (ReadTimeout), 2026-12-24 ~11:40 IST",
+  "z-ai/glm-5.3-flash": "no reply to a one-word prompt in 45 s and in 120 s (ReadTimeout), 2026-12-24 ~11:40 IST"
+ },
+ "rate_limit_headers": "none sent by any model; the ~40 requests/minute figure remains unconfirmed (secondary sources)",
+ "shortlist": [
+  "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "groq/openai/gpt-oss-120b"
+ ]
+}

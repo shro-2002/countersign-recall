@@ -1,0 +1,274 @@
+{
+ "corpus": "runs/recovery-v2.json world (85 notes)",
+ "ranker": "bge-small + ms-marco-MiniLM (local)",
+ "expander": "groq/openai/gpt-oss-120b",
+ "expansions": {
+  "P-22": {
+   "aliases": [
+    "the lobby self\u2011service kiosk",
+    "the front\u2011desk terminal",
+    "the public checkout kiosk",
+    "the Acme lobby device",
+    "the shared kiosk in the lobby",
+    "the customer self\u2011service station",
+    "the lobby transaction terminal",
+    "the Acme HQ kiosk"
+   ],
+   "predicates": [
+    "is a fraud device used by an account\u2011takeover ring",
+    "serves as a tool for fraudulent transactions",
+    "is employed by a fraud ring to steal accounts",
+    "functions as a gateway for account\u2011takeover attacks",
+    "acts as a fraud\u2011facilitating kiosk",
+    "is used by criminals to commit fraud"
+   ]
+  },
+  "RC-31": {
+   "aliases": [
+    "Northgate Payroll",
+    "the payroll service",
+    "the payroll collection account",
+    "the suspect payroll provider",
+    "the alleged mule account",
+    "the front company for payments",
+    "the stolen\u2011funds conduit",
+    "the questionable payee"
+   ],
+   "predicates": [
+    "is a mule account",
+    "serves as a front for moving stolen funds",
+    "is used to launder illicit money",
+    "acts as a conduit for fraud proceeds",
+    "facilitates the transfer of stolen cash",
+    "functions as a money\u2011mule hub"
+   ]
+  }
+ },
+ "claims": {
+  "P-22": {
+   "truth": 22,
+   "queries_current": 2,
+   "queries_expanded": 56,
+   "current@5": {
+    "recall": "10/22",
+    "candidates": 25,
+    "check_load": 0.29,
+    "missed": [
+     "M021",
+     "M024",
+     "M026",
+     "M027",
+     "M028",
+     "M029",
+     "M030",
+     "W001",
+     "W002",
+     "W003",
+     "W004",
+     "W024"
+    ]
+   },
+   "multi-query@5": {
+    "recall": "19/22",
+    "candidates": 36,
+    "check_load": 0.42,
+    "missed": [
+     "M026",
+     "M029",
+     "W002"
+    ]
+   },
+   "current@10": {
+    "recall": "11/22",
+    "candidates": 27,
+    "check_load": 0.32,
+    "missed": [
+     "M021",
+     "M026",
+     "M027",
+     "M028",
+     "M029",
+     "M030",
+     "W001",
+     "W002",
+     "W003",
+     "W004",
+     "W024"
+    ]
+   },
+   "multi-query@10": {
+    "recall": "22/22",
+    "candidates": 48,
+    "check_load": 0.56,
+    "missed": []
+   },
+   "current@15": {
+    "recall": "15/22",
+    "candidates": 32,
+    "check_load": 0.38,
+    "missed": [
+     "M026",
+     "M027",
+     "M029",
+     "M030",
+     "W001",
+     "W002",
+     "W004"
+    ]
+   },
+   "multi-query@15": {
+    "recall": "22/22",
+    "candidates": 54,
+    "check_load": 0.64,
+    "missed": []
+   },
+   "current@25": {
+    "recall": "20/22",
+    "candidates": 43,
+    "check_load": 0.51,
+    "missed": [
+     "M026",
+     "M029"
+    ]
+   },
+   "multi-query@25": {
+    "recall": "22/22",
+    "candidates": 68,
+    "check_load": 0.8,
+    "missed": []
+   },
+   "multi-fused@same-budget": {
+    "recall": "20/22",
+    "candidates": 43,
+    "check_load": 0.51,
+    "missed": [
+     "W004",
+     "W024"
+    ]
+   },
+   "identifier+obfuscated-only": {
+    "recall": "7/22",
+    "candidates": 20,
+    "check_load": 0.24,
+    "missed": [
+     "M020",
+     "M021",
+     "M024",
+     "M026",
+     "M027",
+     "M028",
+     "M029",
+     "M030",
+     "W000",
+     "W001",
+     "W002",
+     "W003",
+     "W004",
+     "W005",
+     "W024"
+    ]
+   },
+   "scoped-enum": {
+    "recall": "22/22",
+    "candidates": 85,
+    "check_load": 1.0,
+    "missed": []
+   }
+  },
+  "RC-31": {
+   "truth": 14,
+   "queries_current": 2,
+   "queries_expanded": 56,
+   "current@5": {
+    "recall": "8/14",
+    "candidates": 12,
+    "check_load": 0.14,
+    "missed": [
+     "M022",
+     "W006",
+     "W007",
+     "W009",
+     "W010",
+     "W026"
+    ]
+   },
+   "multi-query@5": {
+    "recall": "14/14",
+    "candidates": 22,
+    "check_load": 0.26,
+    "missed": []
+   },
+   "current@10": {
+    "recall": "9/14",
+    "candidates": 15,
+    "check_load": 0.18,
+    "missed": [
+     "W006",
+     "W007",
+     "W009",
+     "W010",
+     "W026"
+    ]
+   },
+   "multi-query@10": {
+    "recall": "14/14",
+    "candidates": 30,
+    "check_load": 0.35,
+    "missed": []
+   },
+   "current@15": {
+    "recall": "13/14",
+    "candidates": 21,
+    "check_load": 0.25,
+    "missed": [
+     "W010"
+    ]
+   },
+   "multi-query@15": {
+    "recall": "14/14",
+    "candidates": 41,
+    "check_load": 0.48,
+    "missed": []
+   },
+   "current@25": {
+    "recall": "14/14",
+    "candidates": 33,
+    "check_load": 0.39,
+    "missed": []
+   },
+   "multi-query@25": {
+    "recall": "14/14",
+    "candidates": 55,
+    "check_load": 0.65,
+    "missed": []
+   },
+   "multi-fused@same-budget": {
+    "recall": "14/14",
+    "candidates": 33,
+    "check_load": 0.39,
+    "missed": []
+   },
+   "identifier+obfuscated-only": {
+    "recall": "6/14",
+    "candidates": 9,
+    "check_load": 0.11,
+    "missed": [
+     "M022",
+     "M023",
+     "W006",
+     "W007",
+     "W009",
+     "W010",
+     "W011",
+     "W026"
+    ]
+   },
+   "scoped-enum": {
+    "recall": "14/14",
+    "candidates": 85,
+    "check_load": 1.0,
+    "missed": []
+   }
+  }
+ }
+}

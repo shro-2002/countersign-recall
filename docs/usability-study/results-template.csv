@@ -1,0 +1,1 @@
+participant,date,console_version,consent,quote_consent,role_category,ai_expert,ai_familiarity,t1_completion,seq_t1,t2_completion,t2_seconds,t2_rubric_points,seq_t2,t3_completion,t3_points,seq_t3,t4_completion,t4_case,t4_true_note,t4_false_note,t4_correct,seq_t4,t5_completion,t5_points,seq_t5,t6_completion,seq_t6,q1,q2,q3,q4,q5,confusions,quotes,suggestions

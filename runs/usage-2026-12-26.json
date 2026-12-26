@@ -1,0 +1,24 @@
+{
+ "meko": {
+  "what": "Meko calls of 26 December 2026 for the second incident, the comparison of Claude and Codex and the restore into AMP, from our own call logs and the agents' records. Calls of sessions that broke off are not in it",
+  "metered": {
+   "context_search": 116,
+   "knowledgebase_search": 23,
+   "memory_search": 11,
+   "memory_add": 12,
+   "conversation_add_message": 82
+  },
+  "of_the_context_searches_by_claude_and_codex": 96,
+  "other_calls": 106,
+  "failed": 0
+ },
+ "cost_usd": {
+  "api_before": 13.083,
+  "incident": 0.405,
+  "claude_answers": 1.6233,
+  "claude_auditor": 0.2239,
+  "api_total_since_the_start": 15.34,
+  "claude_on_the_owners_plan_at_list_price": 0.25,
+  "codex": "on the owner's ChatGPT plan: 1.30 million input tokens for the answers, 0.13 million for the audit, no price"
+ }
+}

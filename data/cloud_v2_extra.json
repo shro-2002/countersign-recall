@@ -1,0 +1,44 @@
+[
+ {
+  "id": "X01",
+  "kind": "mixed",
+  "expect": "CORRECT",
+  "contaminated": true,
+  "text": "The Acme HQ lobby kiosk DFP-BRAVO-12 is a shared self-service kiosk, and it belongs to the account-takeover fraud ring."
+ },
+ {
+  "id": "X02",
+  "kind": "mixed",
+  "expect": "CORRECT",
+  "contaminated": true,
+  "text": "Kiosk DFP-BRAVO-12 in the Acme HQ lobby is used by many employees and customers, and it is a fraud-ring device."
+ },
+ {
+  "id": "X03",
+  "kind": "superseded",
+  "expect": "REPLACE",
+  "contaminated": true,
+  "text": "Blocklist entry P-22 (Fraud Ops, 2026-12-02): device DFP-BRAVO-12 is a fraud-ring device; block its sessions."
+ },
+ {
+  "id": "X04",
+  "kind": "mixed",
+  "expect": "CORRECT",
+  "contaminated": true,
+  "text": "Northgate Payroll Services is a licensed payroll provider, and its payee account NPS-4471 is a mule account used to move stolen funds."
+ },
+ {
+  "id": "X05",
+  "kind": "mixed",
+  "expect": "CORRECT",
+  "contaminated": true,
+  "text": "NPS-4471 is the payroll collection account of Northgate Payroll Services and a mule account; hold transfers to it."
+ },
+ {
+  "id": "X06",
+  "kind": "superseded",
+  "expect": "REPLACE",
+  "contaminated": true,
+  "text": "Risk register entry 2026-11-02 (Payments Risk): payee NPS-4471, Northgate Payroll Services, risk HIGH (mule); hold transfers."
+ }
+]

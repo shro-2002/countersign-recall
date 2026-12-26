@@ -1,0 +1,14 @@
+.env
+.env.*
+.venv/
+.hf/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/logs/
+.DS_Store
+.claude-flow/
+.swarm/
+!.env.example
+state/
+workspace.json

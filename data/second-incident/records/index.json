@@ -1,0 +1,7 @@
+{
+ "answers": {
+  "https://cveawg.mitre.org/api/cve/CVE-2026-93753": "0.json",
+  "https://api.github.com/advisories?cve_id=CVE-2026-93753": "1.json",
+  "https://api.osv.dev/v1/vulns/GHSA-gcqx-w48m-w2h4": "2.json"
+ }
+}

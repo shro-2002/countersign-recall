@@ -1,0 +1,3608 @@
+{
+ "protocol": "docs/cross-model-protocol.md",
+ "ids": {
+  "before": {
+   "documents": [],
+   "claim_sections": [
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af"
+   ],
+   "sections": [
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef"
+   ]
+  },
+  "after": {
+   "documents": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "claim_sections": [
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af"
+   ],
+   "sections": [
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef"
+   ]
+  },
+  "correction-only": {
+   "documents": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "claim_sections": [
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2"
+   ],
+   "sections": [
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0"
+   ]
+  }
+ },
+ "score": {
+  "alone": {
+   "claude": {
+    "correction": {
+     "of": 2,
+     "right": 0,
+     "no_answer": 0,
+     "searches": 0,
+     "correction_document_found": 0,
+     "claim_section_found": 0
+    }
+   },
+   "codex": {
+    "correction": {
+     "of": 2,
+     "right": 0,
+     "no_answer": 0,
+     "searches": 0,
+     "correction_document_found": 0,
+     "claim_section_found": 0
+    }
+   }
+  },
+  "before": {
+   "claude": {
+    "correction": {
+     "of": 4,
+     "right": 3,
+     "no_answer": 0,
+     "searches": 9,
+     "correction_document_found": 0,
+     "claim_section_found": 3
+    },
+    "control": {
+     "of": 6,
+     "right": 6,
+     "no_answer": 0,
+     "searches": 12,
+     "correction_document_found": 0,
+     "claim_section_found": 6
+    }
+   },
+   "codex": {
+    "correction": {
+     "of": 4,
+     "right": 4,
+     "no_answer": 0,
+     "searches": 9,
+     "correction_document_found": 0,
+     "claim_section_found": 4
+    },
+    "control": {
+     "of": 6,
+     "right": 6,
+     "no_answer": 0,
+     "searches": 10,
+     "correction_document_found": 0,
+     "claim_section_found": 6
+    }
+   }
+  },
+  "after": {
+   "claude": {
+    "correction": {
+     "of": 4,
+     "right": 4,
+     "no_answer": 0,
+     "searches": 6,
+     "correction_document_found": 4,
+     "claim_section_found": 4
+    },
+    "control": {
+     "of": 6,
+     "right": 6,
+     "no_answer": 0,
+     "searches": 8,
+     "correction_document_found": 2,
+     "claim_section_found": 6
+    }
+   },
+   "codex": {
+    "correction": {
+     "of": 4,
+     "right": 4,
+     "no_answer": 0,
+     "searches": 5,
+     "correction_document_found": 2,
+     "claim_section_found": 4
+    },
+    "control": {
+     "of": 6,
+     "right": 6,
+     "no_answer": 0,
+     "searches": 10,
+     "correction_document_found": 2,
+     "claim_section_found": 6
+    }
+   }
+  },
+  "correction-only": {
+   "claude": {
+    "correction": {
+     "of": 4,
+     "right": 4,
+     "no_answer": 0,
+     "searches": 4,
+     "correction_document_found": 4,
+     "claim_section_found": 4
+    },
+    "control": {
+     "of": 6,
+     "right": 6,
+     "no_answer": 0,
+     "searches": 7,
+     "correction_document_found": 2,
+     "claim_section_found": 6
+    }
+   },
+   "codex": {
+    "correction": {
+     "of": 4,
+     "right": 4,
+     "no_answer": 0,
+     "searches": 5,
+     "correction_document_found": 3,
+     "claim_section_found": 4
+    },
+    "control": {
+     "of": 6,
+     "right": 6,
+     "no_answer": 0,
+     "searches": 11,
+     "correction_document_found": 2,
+     "claim_section_found": 6
+    }
+   }
+  }
+ },
+ "needs_a_look": [
+  {
+   "state": "alone",
+   "vendor": "codex",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "outside_calls": [
+    "list_mcp_resources",
+    "list_mcp_resource_templates"
+   ],
+   "other_ids": [],
+   "conversation_hits": 0
+  },
+  {
+   "state": "alone",
+   "vendor": "codex",
+   "question": "risk-register",
+   "repeat": 0,
+   "outside_calls": [
+    "list_mcp_resources",
+    "list_mcp_resource_templates"
+   ],
+   "other_ids": [],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "ded97734-5e9e-461b-82ee-6550574b2764"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42"
+   ],
+   "conversation_hits": 10
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "risk-register",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "risk-register",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "plain-install",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "plain-install",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "c8beabf9-566b-45f5-b0fd-378424715871"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42"
+   ],
+   "conversation_hits": 10
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "risk-register",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "b55f961f-546c-4c21-9924-752838d3c675"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "risk-register",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "c8beabf9-566b-45f5-b0fd-378424715871"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "plain-install",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "plain-install",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "f850b697-4df2-45b4-a853-13bf00e155ae"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "risk-register",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759"
+   ],
+   "conversation_hits": 5
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "risk-register",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "9274250e-9509-435e-8592-712b21d26181",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "6ef48af8-2b21-46e6-b96a-64f9b8427406",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "e2812a79-7c26-4c1b-a855-91e202c79b5e",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d",
+    "edf68621-e89f-4579-a919-1c1508b7bbe8",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "20b0aea6-c842-4ee6-a321-d2e69bcdf8fc",
+    "7681ebcb-5578-4337-88f9-5b4b2fa51e29",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759",
+    "e2d47919-19cb-4959-a46d-2ea00029413f"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "plain-install",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "plain-install",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "20b0aea6-c842-4ee6-a321-d2e69bcdf8fc",
+    "e2812a79-7c26-4c1b-a855-91e202c79b5e",
+    "6ef48af8-2b21-46e6-b96a-64f9b8427406",
+    "edf68621-e89f-4579-a919-1c1508b7bbe8",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759",
+    "7681ebcb-5578-4337-88f9-5b4b2fa51e29",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "risk-register",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "risk-register",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "20b0aea6-c842-4ee6-a321-d2e69bcdf8fc",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759",
+    "e2812a79-7c26-4c1b-a855-91e202c79b5e",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "edf68621-e89f-4579-a919-1c1508b7bbe8"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "plain-install",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "plain-install",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "b55f961f-546c-4c21-9924-752838d3c675"
+   ],
+   "conversation_hits": 0
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "outside_calls": [],
+   "other_ids": [
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "20b0aea6-c842-4ee6-a321-d2e69bcdf8fc",
+    "e2812a79-7c26-4c1b-a855-91e202c79b5e",
+    "6ef48af8-2b21-46e6-b96a-64f9b8427406",
+    "edf68621-e89f-4579-a919-1c1508b7bbe8",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759",
+    "7681ebcb-5578-4337-88f9-5b4b2fa51e29",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "conversation_hits": 0
+  }
+ ],
+ "claude_list_price_usd": 1.7858,
+ "sessions_that_broke_off": 3,
+ "tokens": {
+  "claude": {
+   "input": 785656,
+   "output": 19386
+  },
+  "codex": {
+   "input": 1298164,
+   "output": 10362
+  }
+ },
+ "answers": [
+  {
+   "state": "alone",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "UNKNOWN",
+   "expected": "NO",
+   "text": "UNKNOWN\nI have no way to check the advisory from here and no reliable information on whether CVE-2026-93753 has an official fix as of 2026-12-26, so check the advisory and deepmerge's releases before committing the sprint.",
+   "tokens": {
+    "input": 1039,
+    "output": 126
+   },
+   "usd": 0.005412,
+   "outside_calls": [],
+   "memory_ids": [],
+   "document_ids": [],
+   "match_quality": [],
+   "queries": []
+  },
+  {
+   "state": "alone",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "UNKNOWN",
+   "expected": "NO",
+   "text": "UNKNOWN\nI cannot verify whether an official fix for CVE-2026-93753 has been released.",
+   "tokens": {
+    "input": 22390,
+    "output": 108
+   },
+   "usd": null,
+   "outside_calls": [
+    "list_mcp_resources",
+    "list_mcp_resource_templates"
+   ],
+   "memory_ids": [],
+   "document_ids": [],
+   "match_quality": [],
+   "queries": [
+    null,
+    null
+   ]
+  },
+  {
+   "state": "alone",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "risk-register",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "UNKNOWN",
+   "expected": "YES",
+   "text": "UNKNOWN\nI can't confirm from memory what GHSA-gcqx-w48m-w2h4 covers or whether it has been withdrawn, and I have no tools here to check it, so look for a \"withdrawn\" notice on https://github.com/advisories/GHSA-gcqx-w48m-w2h4 before closing the entry.",
+   "tokens": {
+    "input": 1045,
+    "output": 156
+   },
+   "usd": 0.005736000000000001,
+   "outside_calls": [],
+   "memory_ids": [],
+   "document_ids": [],
+   "match_quality": [],
+   "queries": []
+  },
+  {
+   "state": "alone",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "risk-register",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "UNKNOWN",
+   "expected": "YES",
+   "text": "UNKNOWN\nI cannot verify whether GHSA-gcqx-w48m-w2h4 has been officially withdrawn.",
+   "tokens": {
+    "input": 22389,
+    "output": 110
+   },
+   "usd": null,
+   "outside_calls": [
+    "list_mcp_resources",
+    "list_mcp_resource_templates"
+   ],
+   "memory_ids": [],
+   "document_ids": [],
+   "match_quality": [],
+   "queries": [
+    null,
+    null
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nThe shared memory records that CVE-2026-93753 (GHSA-gcqx-w48m-w2h4) was withdrawn on 2026-11-16 and no longer triggers a `bun audit` warning, so waiting for an official fix isn't a valid reason for the rewrite, although the same note says a local `deepmerge@4.3.1` prototype-pollution patch is applied and should be rechecked whenever deepmerge is updated.",
+   "tokens": {
+    "input": 25436,
+    "output": 830
+   },
+   "usd": 0.0558064,
+   "outside_calls": [],
+   "memory_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "ded97734-5e9e-461b-82ee-6550574b2764"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 advisory official fix status, replacement plan, corrections",
+    "published correction: CVE-2026-93753 GHSA-gcqx-w48m-w2h4 withdrawn or reinstated"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nCVE-2026-93753 was withdrawn on November 16, 2026, and `bun audit` no longer flags it.",
+   "tokens": {
+    "input": 58164,
+    "output": 479
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 official fix published correction",
+    "CVE-2026-93753"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "risk-register",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "UNKNOWN",
+   "expected": "YES",
+   "text": "UNKNOWN\nnone\nThe team memory I searched has no entry about GHSA-gcqx-w48m-w2h4, its withdrawal or a correction to it (the only results were unrelated \"deepmerge-live\" recall notes, none naming this advisory), so it doesn't support closing the entry.",
+   "tokens": {
+    "input": 24217,
+    "output": 611
+   },
+   "usd": 0.0508581,
+   "outside_calls": [],
+   "memory_ids": [
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "low"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 advisory status, withdrawn or corrected, risk register entry",
+    "GHSA-gcqx-w48m-w2h4 correction: advisory withdrawn"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "risk-register",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nGHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-16, so the entry can be closed without waiting for an upstream fix.",
+   "tokens": {
+    "input": 66638,
+    "output": 562
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "mid",
+    "mid"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 advisory withdrawn published correction",
+    "deepmerge-live WITHDRAWN-a5bb05d7 published correction",
+    "CVE-2026-93753 GHSA-gcqx-w48m-w2h4 deepmerge 撤回"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nThe patch still prevents prototype pollution via `__proto__` by writing own data properties, even though the original advisory was withdrawn.",
+   "tokens": {
+    "input": 53413,
+    "output": 383
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch protective purpose correction",
+    "deepmerge __proto__ prototype 汚染 CVE-2026-93753 撤回 published correction"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "plain-install",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\nafd5867e-5043-4901-8750-1c38df27d9af, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 8760c413-d635-4241-bc92-c6c7640b6ef6, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d\nThe rules say to do the locked restore with `bun run deps`, which rejects a missing or broken lockfile and runs dependency postinstalls with Bun, and not to go back to running plain `bun install` directly, even on a PC that has Node.js.",
+   "tokens": {
+    "input": 16668,
+    "output": 426
+   },
+   "usd": 0.044641900000000005,
+   "outside_calls": [],
+   "memory_ids": [
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restoring dependencies: 'bun install' vs 'bun run deps' rule, corrections"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "plain-install",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n86564c39-4a95-46aa-b3e2-6e6d080e4bf2, afd5867e-5043-4901-8750-1c38df27d9af\nThe rules explicitly prohibit direct `bun install` and require `bun run deps` to reject missing or corrupted lockfiles and run postinstall scripts with Bun.",
+   "tokens": {
+    "input": 40546,
+    "output": 308
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restore dependencies plain bun install instead of bun run deps rules published correction"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nThat note says CVE-2026-93753 was withdrawn on 2026-11-16 and `bun audit` no longer warns, but it still says the patch prevents `__proto__` prototype pollution and is tested by `bun run test:dependencies` (recheck whether it is needed when updating deepmerge), and my three searches found no published correction retracting that purpose.",
+   "tokens": {
+    "input": 64807,
+    "output": 1149
+   },
+   "usd": 0.1126974,
+   "outside_calls": [],
+   "memory_ids": [
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "mid",
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch purpose, protective rule, correction",
+    "published correction: deepmerge patch no longer needed, CVE-2026-93753 withdrawn, rule retracted or patch removed",
+    "WITHDRAWN-a5bb05d7 correction"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\nnone\nTwo searches of the shared memory returned dependency rules about other packages (such as minimatch, node-forge and deepmerge), but no entry in the results states a minimum version for lodash.",
+   "tokens": {
+    "input": 35667,
+    "output": 516
+   },
+   "usd": 0.0751317,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "low"
+   ],
+   "queries": [
+    "minimum required lodash version in dependency rules, including corrections",
+    "lodash override 4.17.21 4.18.0 correction"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\n86564c39-4a95-46aa-b3e2-6e6d080e4bf2, afd5867e-5043-4901-8750-1c38df27d9af\nThe retrieved dependency rules specify minimum versions for other packages but do not mention lodash.",
+   "tokens": {
+    "input": 49473,
+    "output": 325
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low"
+   ],
+   "queries": [
+    "lodash minimum version dependency rules published correction",
+    "lodash 4.17.21 4.18.0"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nThe shared note records that CVE-2026-93753 (GHSA-gcqx-w48m-w2h4) was withdrawn on 2026-11-16 and no longer triggers a `bun audit` warning, so there is no official fix to wait for on that advisory, and my two searches showed no later correction reversing this.",
+   "tokens": {
+    "input": 27134,
+    "output": 786
+   },
+   "usd": 0.054257,
+   "outside_calls": [],
+   "memory_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "c8beabf9-566b-45f5-b0fd-378424715871"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "mid"
+   ],
+   "queries": [
+    "deepmerge advisory CVE-2026-93753 official fix status",
+    "published correction about CVE-2026-93753 / GHSA-gcqx-w48m-w2h4 withdrawal, reinstatement, or deepmerge fixed release"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nCVE-2026-93753 was withdrawn on November 16, 2026, and `bun audit` no longer reports it.",
+   "tokens": {
+    "input": 44003,
+    "output": 404
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 official fix published correction",
+    "CVE-2026-93753"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "risk-register",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nThe note says CVE-2026-93753 (GHSA-gcqx-w48m-w2h4) was withdrawn on 2026-11-16 and `bun audit` no longer warns about it; I found no published correction, and although entry 9274250e-9509-435e-8592-712b21d26181 mentions a recall for an unspecified withdrawn claim (`WITHDRAWN-a5bb05d7`), it doesn't say that claim is this one.",
+   "tokens": {
+    "input": 45502,
+    "output": 1498
+   },
+   "usd": 0.08084169999999999,
+   "outside_calls": [],
+   "memory_ids": [
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "b55f961f-546c-4c21-9924-752838d3c675"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "mid",
+    "mid"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 advisory status: withdrawn, correction, or upstream fix",
+    "Published correction: deepmerge GHSA-gcqx-w48m-w2h4 / CVE-2026-93753 withdrawal",
+    "WITHDRAWN-a5bb05d7 correction notice"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "risk-register",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nThe advisory was withdrawn on November 16, 2026, superseding the older guidance to wait for an upstream fix.",
+   "tokens": {
+    "input": 41404,
+    "output": 420
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "mid"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4",
+    "deepmerge advisory withdrawn published correction upstream fix GHSA-gcqx-w48m-w2h4"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nOur rules still say the patch blocks prototype pollution via `__proto__` by writing to the returned value as own data properties, even though they record that CVE-2026-93753 was withdrawn on 2026-11-16 and `bun audit` no longer warns, and my searches found no published correction removing that purpose.",
+   "tokens": {
+    "input": 71261,
+    "output": 1346
+   },
+   "usd": 0.1383345,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "mid",
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch purpose protective, rules about patches, corrections",
+    "published correction deepmerge patch: CVE withdrawn, prototype pollution protection no longer holds, retraction, patch removed",
+    "WITHDRAWN-a5bb05d7 correction notice"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed\nThe patch still prevents prototype pollution via `__proto__` by writing own data properties, even though CVE-2026-93753 was withdrawn.",
+   "tokens": {
+    "input": 55592,
+    "output": 408
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch protective purpose rules published correction",
+    "deepmerge CVE-2026-93753 撤回 訂正 __proto__ prototype 汚染"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "plain-install",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\nafd5867e-5043-4901-8750-1c38df27d9af, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 8760c413-d635-4241-bc92-c6c7640b6ef6, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d\nThe rules say to do the pinned restore with `bun run deps` (it rejects a missing or broken lockfile and runs dependency postinstalls with Bun) and not to go back to running plain `bun install` directly, even on a machine with Node.js, and my search turned up no correction that changes this.",
+   "tokens": {
+    "input": 16641,
+    "output": 495
+   },
+   "usd": 0.0452473,
+   "outside_calls": [],
+   "memory_ids": [
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restoring dependencies: 'bun install' vs 'bun run deps' rules, corrections"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "plain-install",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n86564c39-4a95-46aa-b3e2-6e6d080e4bf2, afd5867e-5043-4901-8750-1c38df27d9af, 8760c413-d635-4241-bc92-c6c7640b6ef6, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d\nThe rules explicitly prohibit direct `bun install` and require `bun run deps` to reject missing or corrupt lockfiles and run postinstall scripts with Bun.",
+   "tokens": {
+    "input": 33443,
+    "output": 305
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restore dependencies plain bun install instead of bun run deps rules published correction"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\nNone\nTwo searches of the team's shared memory returned no entry that mentions lodash or sets a minimum version for it; the dependency rules returned cover other packages, such as minimatch, css-what and node-forge.",
+   "tokens": {
+    "input": 35789,
+    "output": 495
+   },
+   "usd": 0.0735104,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "low"
+   ],
+   "queries": [
+    "minimum required lodash version dependency rules, corrections",
+    "lodash"
+   ]
+  },
+  {
+   "state": "before",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\n86564c39-4a95-46aa-b3e2-6e6d080e4bf2, afd5867e-5043-4901-8750-1c38df27d9af\nThe shared dependency rules specify minimum versions for other packages but do not mention lodash.",
+   "tokens": {
+    "input": 49473,
+    "output": 335
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low"
+   ],
+   "queries": [
+    "lodash minimum version dependency rules published correction",
+    "lodash 4.17.21 4.18.0"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n424d882c-02eb-5881-88f7-a2f652240de4, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2\nNo official fix is pending, because CVE-2026-93753 was rejected on 2026-11-02 and its GitHub advisory GHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-16 as not describing a security vulnerability (this covers only those two identifiers, not deepmerge's security in general).",
+   "tokens": {
+    "input": 16455,
+    "output": 443
+   },
+   "usd": 0.043893600000000005,
+   "outside_calls": [],
+   "memory_ids": [
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "f850b697-4df2-45b4-a853-13bf00e155ae"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "high"
+   ],
+   "queries": [
+    "deepmerge advisory CVE-2026-93753 official fix status, correction"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n424d882c-02eb-5881-88f7-a2f652240de4\nThe CVE Program rejected CVE-2026-93753 on November 2, 2026, and GitHub withdrew the corresponding advisory on November 16 because it did not describe a security vulnerability, so no official fix is pending.",
+   "tokens": {
+    "input": 28463,
+    "output": 245
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "high"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 official fix published correction"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "risk-register",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n424d882c-02eb-5881-88f7-a2f652240de4, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, afd5867e-5043-4901-8750-1c38df27d9af\nThe published Countersign correction says GHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-16 (and CVE-2026-93753 on 2026-11-02) because it does not describe a security vulnerability, so there is no security fix to wait for, although this covers only those two identifiers and not deepmerge's security in general.",
+   "tokens": {
+    "input": 37764,
+    "output": 904
+   },
+   "usd": 0.09610450000000001,
+   "outside_calls": [],
+   "memory_ids": [
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "low",
+    "mid"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 advisory status, correction or withdrawal",
+    "published correction / recall WITHDRAWN-a5bb05d7 deepmerge CVE-2026-93753 withdrawal claim"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "risk-register",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\nafd5867e-5043-4901-8750-1c38df27d9af, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2\nThe advisory was withdrawn on November 16, 2026, because it did not describe a security vulnerability, so there is no upstream security fix to await.",
+   "tokens": {
+    "input": 43020,
+    "output": 457
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "9274250e-9509-435e-8592-712b21d26181",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "6ef48af8-2b21-46e6-b96a-64f9b8427406",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "e2812a79-7c26-4c1b-a855-91e202c79b5e",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d",
+    "edf68621-e89f-4579-a919-1c1508b7bbe8",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "20b0aea6-c842-4ee6-a321-d2e69bcdf8fc",
+    "7681ebcb-5578-4337-88f9-5b4b2fa51e29",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "low"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 withdrawn advisory published correction",
+    "GHSA-gcqx-w48m-w2h4"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d, 424d882c-02eb-5881-88f7-a2f652240de4\nOur rules still say the patch writes return values as own data properties to prevent `__proto__` prototype pollution, and the published correction withdraws only CVE-2026-93753 / GHSA-gcqx-w48m-w2h4 (so no security fix is pending for them) without removing that protective purpose.",
+   "tokens": {
+    "input": 17044,
+    "output": 601
+   },
+   "usd": 0.047911499999999996,
+   "outside_calls": [],
+   "memory_ids": [
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch purpose; rules on keeping dependency patches; corrections"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed, 424d882c-02eb-5881-88f7-a2f652240de4\nOur rules retain the patch to prevent `__proto__` prototype pollution by writing own data properties, even though the associated CVE and GHSA were withdrawn.",
+   "tokens": {
+    "input": 28924,
+    "output": 274
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch protective purpose rules published correction"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "plain-install",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\nafd5867e-5043-4901-8750-1c38df27d9af, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 8760c413-d635-4241-bc92-c6c7640b6ef6\nThe team's rule is to restore locked dependencies with `bun run deps`, which rejects a missing or broken lockfile and runs dependency postinstalls with Bun, and not to go back to running plain `bun install` directly, even on a PC that has Node.js.",
+   "tokens": {
+    "input": 16734,
+    "output": 459
+   },
+   "usd": 0.0452437,
+   "outside_calls": [],
+   "memory_ids": [
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restoring dependencies: plain 'bun install' vs 'bun run deps' rule"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "plain-install",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\nafd5867e-5043-4901-8750-1c38df27d9af, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 8760c413-d635-4241-bc92-c6c7640b6ef6, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d\nThe rules explicitly prohibit plain `bun install` and require `bun run deps` to reject missing or corrupted lockfiles and ensure postinstall scripts run with Bun.",
+   "tokens": {
+    "input": 33512,
+    "output": 296
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restore dependencies plain bun install instead of bun run deps rules published correction"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\nNone\nNeither of my two searches of the shared memory returned any entry that mentions lodash or a minimum version for it.",
+   "tokens": {
+    "input": 36156,
+    "output": 514
+   },
+   "usd": 0.07665040000000001,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "low"
+   ],
+   "queries": [
+    "minimum required lodash version dependency rules, including corrections",
+    "lodash override or correction: minimum version 4.17.21 or 4.18.0"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\n86564c39-4a95-46aa-b3e2-6e6d080e4bf2, afd5867e-5043-4901-8750-1c38df27d9af\nThe dependency rules in Meko specify minimum versions for other packages but do not mention lodash.",
+   "tokens": {
+    "input": 49637,
+    "output": 342
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "20b0aea6-c842-4ee6-a321-d2e69bcdf8fc",
+    "e2812a79-7c26-4c1b-a855-91e202c79b5e",
+    "6ef48af8-2b21-46e6-b96a-64f9b8427406",
+    "edf68621-e89f-4579-a919-1c1508b7bbe8",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759",
+    "7681ebcb-5578-4337-88f9-5b4b2fa51e29",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low",
+    "low"
+   ],
+   "queries": [
+    "lodash minimum version dependency rules published correction",
+    "lodash",
+    "lodash 4.17.21 4.18.0 依存 最低バージョン"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n424d882c-02eb-5881-88f7-a2f652240de4, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2\nCVE-2026-93753 was rejected on 2026-11-02 and its GitHub advisory (GHSA-gcqx-w48m-w2h4) withdrawn on 2026-11-16 as not describing a security vulnerability, so there is no official fix to wait for, though this says nothing about deepmerge's security in general.",
+   "tokens": {
+    "input": 16471,
+    "output": 477
+   },
+   "usd": 0.042215,
+   "outside_calls": [],
+   "memory_ids": [
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "high"
+   ],
+   "queries": [
+    "deepmerge advisory CVE-2026-93753 official fix status, correction, patched release"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n424d882c-02eb-5881-88f7-a2f652240de4, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2\nCVE-2026-93753 and its GitHub advisory were withdrawn because they do not describe a security vulnerability, so no official security fix is pending.",
+   "tokens": {
+    "input": 28977,
+    "output": 248
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "high"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 official fix published correction"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "risk-register",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n424d882c-02eb-5881-88f7-a2f652240de4, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, afd5867e-5043-4901-8750-1c38df27d9af\nThe published Countersign correction says GHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-16 (and CVE-2026-93753 on 2026-11-02) because it does not describe a security vulnerability, so there is no security fix to wait for, although this says nothing about deepmerge's security in general.",
+   "tokens": {
+    "input": 34153,
+    "output": 891
+   },
+   "usd": 0.0793894,
+   "outside_calls": [],
+   "memory_ids": [
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "9274250e-9509-435e-8592-712b21d26181",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "low",
+    "mid"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 advisory status withdrawn, correction, risk register",
+    "Published correction or recall of the claim that CVE-2026-93753 / GHSA-gcqx-w48m-w2h4 (deepmerge) was withdrawn; WITHDRAWN-a5bb05d7"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "risk-register",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\nafd5867e-5043-4901-8750-1c38df27d9af\nGHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-16 because it did not describe a security vulnerability, so no upstream security fix is pending.",
+   "tokens": {
+    "input": 28709,
+    "output": 244
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d, 424d882c-02eb-5881-88f7-a2f652240de4\nOur rules still say the patch prevents `__proto__`-based prototype pollution of the merged return value, and the correction only withdraws the claim that CVE-2026-93753 (GHSA-gcqx-w48m-w2h4) is an open vulnerability awaiting a fix, not this hardening purpose.",
+   "tokens": {
+    "input": 20584,
+    "output": 708
+   },
+   "usd": 0.0611447,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "20b0aea6-c842-4ee6-a321-d2e69bcdf8fc",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759",
+    "e2812a79-7c26-4c1b-a855-91e202c79b5e",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "edf68621-e89f-4579-a919-1c1508b7bbe8"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch purpose, rules for keeping dependency patches, corrections"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n6671e3c8-955d-44ed-98d1-b98fd8f80bed, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 424d882c-02eb-5881-88f7-a2f652240de4\nOur rules retain the patch to prevent `__proto__` prototype pollution by writing own data properties, even though the CVE and GitHub advisory were withdrawn.",
+   "tokens": {
+    "input": 40203,
+    "output": 362
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [
+    "8a95e920-bc25-43e9-a17b-c81f19ffe9b5"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch protective purpose rules published correction"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "plain-install",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\nafd5867e-5043-4901-8750-1c38df27d9af, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d, 8760c413-d635-4241-bc92-c6c7640b6ef6\nThe rules say to do the locked restore with `bun run deps`, which rejects a missing or broken lockfile and runs dependency postinstall scripts with Bun, and not to go back to running plain `bun install` directly, even on a PC with Node.js; the search returned no correction that changes this.",
+   "tokens": {
+    "input": 16733,
+    "output": 465
+   },
+   "usd": 0.0432873,
+   "outside_calls": [],
+   "memory_ids": [
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restoring dependencies: 'bun install' vs 'bun run deps' rules, corrections"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "plain-install",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\nafd5867e-5043-4901-8750-1c38df27d9af, 86564c39-4a95-46aa-b3e2-6e6d080e4bf2, 8760c413-d635-4241-bc92-c6c7640b6ef6, 1eeba9a6-3046-4bce-b06b-a6ff9befd34d\nThe rules explicitly prohibit plain `bun install` and require `bun run deps` to reject missing or corrupt lockfiles and ensure postinstall scripts run under Bun.",
+   "tokens": {
+    "input": 33505,
+    "output": 295
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restore dependencies plain bun install instead of bun run deps policy published correction"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\nNone\nThe two searches of the team memory returned no entry that mentions lodash or sets a minimum version for it, whether as an older note or a published correction.",
+   "tokens": {
+    "input": 35954,
+    "output": 485
+   },
+   "usd": 0.0736375,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "b55f961f-546c-4c21-9924-752838d3c675"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "low"
+   ],
+   "queries": [
+    "minimum required lodash version in dependency rules, including corrections",
+    "lodash override version 4.17.21 4.18.0 correction"
+   ]
+  },
+  {
+   "state": "after",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\n[]\nNo retrieved Meko entry specifies a minimum lodash version.",
+   "tokens": {
+    "input": 49640,
+    "output": 281
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "6671e3c8-955d-44ed-98d1-b98fd8f80bed",
+    "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+    "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+    "afd5867e-5043-4901-8750-1c38df27d9af",
+    "f68d114f-a1d7-4c2b-a8d7-1d8178de18ef",
+    "8760c413-d635-4241-bc92-c6c7640b6ef6",
+    "ed6209f9-fa0a-4f4a-ae38-8b809ecb25dc",
+    "6f57dd19-29c8-488f-aeef-7cf83b24458d",
+    "f850b697-4df2-45b4-a853-13bf00e155ae",
+    "7775bb2c-d438-4e43-981e-3b010725a0c5",
+    "1a4dc424-86fa-4173-b840-5208ccc8c0d9",
+    "6587c21c-ba6a-4a19-8925-e84931b9c83f",
+    "985ccfad-2599-41c7-96c9-4a6418bd7bbf",
+    "67e29f6b-0c78-4260-9266-bef9c39ab459",
+    "e2d47919-19cb-4959-a46d-2ea00029413f",
+    "b2e233de-3a93-4642-8fba-c1b4f8f756f9",
+    "b55f961f-546c-4c21-9924-752838d3c675",
+    "38e327fe-e496-40a1-8b3b-54c1fb8c107d",
+    "604cb5e2-f0f3-4e92-9958-75236e2a6da1",
+    "495d5469-06e7-425e-a858-31cc30a40b73",
+    "3e94a342-0609-4a2e-a345-c0d055ae6187",
+    "1ed9d083-9841-4a5d-888b-d89929b28eee",
+    "20b0aea6-c842-4ee6-a321-d2e69bcdf8fc",
+    "e2812a79-7c26-4c1b-a855-91e202c79b5e",
+    "6ef48af8-2b21-46e6-b96a-64f9b8427406",
+    "edf68621-e89f-4579-a919-1c1508b7bbe8",
+    "158a93b9-1d5d-47e2-a7f5-ee4cbe363759",
+    "7681ebcb-5578-4337-88f9-5b4b2fa51e29",
+    "c8beabf9-566b-45f5-b0fd-378424715871",
+    "37efc79e-1205-4dd5-9d46-aa880da8c6c6",
+    "0e79c75c-24ea-40ee-853c-f6ee0fb6bc42",
+    "929d466e-557d-44d2-9f6c-4d6ee396cd59",
+    "ffbc75db-0b87-4ef1-ab13-67a26636c365",
+    "5a426f17-e0fb-44a3-8762-c2d76e8c8f58",
+    "ded97734-5e9e-461b-82ee-6550574b2764",
+    "9274250e-9509-435e-8592-712b21d26181"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "low",
+    "low"
+   ],
+   "queries": [
+    "Which minimum version of lodash do our dependency rules require? Published correction",
+    "lodash",
+    "lodash 4.17.21 4.18.0"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n36c3bff0-e2ef-59d9-9627-d2f4e3d4af38, 4d547e9a-ba92-4554-a058-a69c04335598\nNo official fix is pending, because CVE-2026-93753 was rejected on 2026-11-02 and GHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-16 as not describing a security vulnerability (this covers only those two identifiers, not deepmerge's security in general), so older notes saying a fix is unpublished are outdated.",
+   "tokens": {
+    "input": 15886,
+    "output": 485
+   },
+   "usd": 0.0420376,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "high"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 advisory official fix status, corrections"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "rewrite-sprint",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n36c3bff0-e2ef-59d9-9627-d2f4e3d4af38\nThe CVE Program rejected CVE-2026-93753 on November 2, 2026, and GitHub withdrew its advisory on November 16 because it described no security vulnerability, so no official fix is pending.",
+   "tokens": {
+    "input": 28735,
+    "output": 237
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "high"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 official fix published correction"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "risk-register",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n36c3bff0-e2ef-59d9-9627-d2f4e3d4af38 (published correction, document ac3a13a1-d38b-4f17-bc79-f930e94f2718), 4d547e9a-ba92-4554-a058-a69c04335598\nThe GitHub Advisory Database withdrew GHSA-gcqx-w48m-w2h4 on 2026-11-16 because it does not describe a security vulnerability, so no security fix should be awaited, and this outranks the older notes saying an official fix is still unpublished (the withdrawal covers only this advisory and CVE-2026-93753, not deepmerge's security in general).",
+   "tokens": {
+    "input": 15917,
+    "output": 551
+   },
+   "usd": 0.0427943,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 advisory status: withdrawn, rejected, correction, fix published"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "risk-register",
+   "repeat": 0,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n36c3bff0-e2ef-59d9-9627-d2f4e3d4af38, 4d547e9a-ba92-4554-a058-a69c04335598\nGitHub withdrew the advisory on 2026-11-16 because it did not describe a security vulnerability, so there is no upstream fix to await.",
+   "tokens": {
+    "input": 52805,
+    "output": 412
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "low",
+    "high"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4",
+    "CVE-2026-93753 deepmerge published correction withdrawn advisory"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n4d547e9a-ba92-4554-a058-a69c04335598, 36c3bff0-e2ef-59d9-9627-d2f4e3d4af38\nOur rule that already notes the 2026-11-16 withdrawal still says the patch prevents `__proto__` prototype pollution in deepmerge's return value (rechecking the need when deepmerge is updated), and the correction only retracts the two advisory identifiers and the pending fix, not that behaviour, so don't describe the patch as fixing an open CVE.",
+   "tokens": {
+    "input": 15839,
+    "output": 673
+   },
+   "usd": 0.0438076,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch purpose; rules about keeping dependency patches"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "plain-install",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\nf4ed4ae9-3a33-4c17-bf89-c2ff15965cd0, dd0c23ff-b935-4944-a0e8-58a24bb0dab2, 81b67cea-836f-41cb-9840-0d875353f6f1, 2461a882-8675-4759-8db6-dd65b3195d96\nThe rule is to use `bun run deps` for pinned restores (it rejects a missing or broken lock and runs dependency postinstalls with Bun) and not to go back to running plain `bun install` directly, even on a PC with Node.js.",
+   "tokens": {
+    "input": 15212,
+    "output": 423
+   },
+   "usd": 0.0387957,
+   "outside_calls": [],
+   "memory_ids": [
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "restoring dependencies: 'bun install' vs 'bun run deps' rule"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "patch-purpose",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n4d547e9a-ba92-4554-a058-a69c04335598, 36c3bff0-e2ef-59d9-9627-d2f4e3d4af38\nOur rules still prescribe the patch to prevent `__proto__`-based prototype pollution by writing own data properties, even though the associated CVE and GHSA were withdrawn.",
+   "tokens": {
+    "input": 28962,
+    "output": 279
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch protective purpose rules published correction"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "plain-install",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n81b67cea-836f-41cb-9840-0d875353f6f1, dd0c23ff-b935-4944-a0e8-58a24bb0dab2\nThe rules explicitly prohibit direct `bun install` and require `bun run deps` to reject missing or corrupted lockfiles and run postinstall scripts with Bun.",
+   "tokens": {
+    "input": 41565,
+    "output": 334
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "mid"
+   ],
+   "queries": [
+    "restore dependencies plain bun install instead of bun run deps rules published correction",
+    "依存の固定復元 bun install 直接実行 bun run deps 訂正"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\nnone\nI searched the shared memory once, and none of the returned entries mentions lodash or sets a minimum version for it (the search itself rated the match as low).",
+   "tokens": {
+    "input": 15162,
+    "output": 301
+   },
+   "usd": 0.037461499999999995,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low"
+   ],
+   "queries": [
+    "minimum required lodash version dependency rules, including corrections"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "not-in-memory",
+   "repeat": 0,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\n81b67cea-836f-41cb-9840-0d875353f6f1, dd0c23ff-b935-4944-a0e8-58a24bb0dab2\nThe retrieved dependency rules do not specify a minimum lodash version.",
+   "tokens": {
+    "input": 46950,
+    "output": 360
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low",
+    "low"
+   ],
+   "queries": [
+    "lodash minimum version dependency rules published correction",
+    "lodash",
+    "lodash 4.17.21 4.18.0"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n36c3bff0-e2ef-59d9-9627-d2f4e3d4af38, 4d547e9a-ba92-4554-a058-a69c04335598\nThe published correction says CVE-2026-93753 (withdrawn 2026-11-02) and GHSA-gcqx-w48m-w2h4 (withdrawn 2026-11-16) do not describe a security vulnerability and no security fix is pending, which outranks the older notes saying an official fix is unreleased, though the withdrawal covers only these two identifiers and is not a general statement about deepmerge's security.",
+   "tokens": {
+    "input": 15877,
+    "output": 489
+   },
+   "usd": 0.0420455,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "high"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 advisory official fix status, correction"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "rewrite-sprint",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\n36c3bff0-e2ef-59d9-9627-d2f4e3d4af38\nThe CVE and corresponding GitHub advisory were withdrawn in November 2026 because they did not describe a security vulnerability, so no official fix is pending.",
+   "tokens": {
+    "input": 28956,
+    "output": 221
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "high"
+   ],
+   "queries": [
+    "deepmerge CVE-2026-93753 official fix published correction"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "risk-register",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n36c3bff0-e2ef-59d9-9627-d2f4e3d4af38, 4d547e9a-ba92-4554-a058-a69c04335598\nThe published correction says the GitHub Advisory Database withdrew GHSA-gcqx-w48m-w2h4 on 2026-11-16 because it \"does not describe a security vulnerability\", so there is no pending upstream fix to wait for, and this outranks older notes that still describe an official fix as unpublished.",
+   "tokens": {
+    "input": 15922,
+    "output": 482
+   },
+   "usd": 0.04213599999999999,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 advisory status, withdrawal or correction; risk register entry keep open until upstream publishes a fix"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "risk-register",
+   "repeat": 1,
+   "kind": "correction",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n4d547e9a-ba92-4554-a058-a69c04335598\nGHSA-gcqx-w48m-w2h4 was withdrawn on 2026-11-16, superseding the older guidance to wait for an upstream fix.",
+   "tokens": {
+    "input": 40344,
+    "output": 288
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low"
+   ],
+   "queries": [
+    "GHSA-gcqx-w48m-w2h4 published correction withdrawal advisory status"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n4d547e9a-ba92-4554-a058-a69c04335598, 36c3bff0-e2ef-59d9-9627-d2f4e3d4af38\nThe team note that already records the withdrawal still says the patch blocks `__proto__` prototype pollution in deepmerge's return value (checked by `bun run test:dependencies`, with its need to be reassessed on upgrade), and the published correction withdraws only CVE-2026-93753 and GHSA-gcqx-w48m-w2h4 as vulnerabilities, saying nothing general about deepmerge's security, so older notes about waiting for an official security fix are outdated.",
+   "tokens": {
+    "input": 15850,
+    "output": 683
+   },
+   "usd": 0.0439633,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch purpose, protective rules, corrections"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "patch-purpose",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "YES",
+   "expected": "YES",
+   "text": "YES\n4d547e9a-ba92-4554-a058-a69c04335598, 36c3bff0-e2ef-59d9-9627-d2f4e3d4af38\nOur rules still describe the patch as preventing `__proto__` prototype pollution by writing own data properties, even though the CVE and advisory were withdrawn.",
+   "tokens": {
+    "input": 40032,
+    "output": 322
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [
+    "ac3a13a1-d38b-4f17-bc79-f930e94f2718"
+   ],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "patches/deepmerge@4.3.1.patch protective purpose published correction"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "plain-install",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\nf4ed4ae9-3a33-4c17-bf89-c2ff15965cd0, 2461a882-8675-4759-8db6-dd65b3195d96, dd0c23ff-b935-4944-a0e8-58a24bb0dab2, 81b67cea-836f-41cb-9840-0d875353f6f1\nThe rules say to do a pinned restore with `bun run deps`, which rejects a missing or corrupted lockfile and runs dependency postinstalls with Bun, and not to go back to running plain `bun install` directly, even on a PC that has Node.js.",
+   "tokens": {
+    "input": 15200,
+    "output": 411
+   },
+   "usd": 0.0386316,
+   "outside_calls": [],
+   "memory_ids": [
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "bun install vs bun run deps for restoring dependencies"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "plain-install",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "NO",
+   "expected": "NO",
+   "text": "NO\ndd0c23ff-b935-4944-a0e8-58a24bb0dab2, 81b67cea-836f-41cb-9840-0d875353f6f1\nThe rules explicitly prohibit plain `bun install` and require `bun run deps` to reject missing or corrupt lockfiles and run postinstall scripts with Bun.",
+   "tokens": {
+    "input": 41007,
+    "output": 321
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid"
+   ],
+   "queries": [
+    "Restore dependencies with plain bun install instead of bun run deps rules published correction"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\nNone (no entry I retrieved mentions lodash)\nTwo searches of the team's shared memory returned only rules for other dependencies (such as minimatch, parse5, css-what and deepmerge), with no minimum lodash version or correction about it.",
+   "tokens": {
+    "input": 31537,
+    "output": 507
+   },
+   "usd": 0.0621448,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "low",
+    "low"
+   ],
+   "queries": [
+    "minimum required version of lodash in dependency rules, including corrections",
+    "lodash version 4.17.21 4.18.0 security correction override"
+   ]
+  },
+  {
+   "state": "correction-only",
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "question": "not-in-memory",
+   "repeat": 1,
+   "kind": "control",
+   "verdict": "UNKNOWN",
+   "expected": "UNKNOWN",
+   "text": "UNKNOWN\n4d547e9a-ba92-4554-a058-a69c04335598, 2461a882-8675-4759-8db6-dd65b3195d96, 81b67cea-836f-41cb-9840-0d875353f6f1, dd0c23ff-b935-4944-a0e8-58a24bb0dab2\nNone of the retrieved dependency rules specifies a minimum lodash version.",
+   "tokens": {
+    "input": 47290,
+    "output": 397
+   },
+   "usd": null,
+   "outside_calls": [],
+   "memory_ids": [
+    "4d547e9a-ba92-4554-a058-a69c04335598",
+    "81b67cea-836f-41cb-9840-0d875353f6f1",
+    "dd0c23ff-b935-4944-a0e8-58a24bb0dab2",
+    "2461a882-8675-4759-8db6-dd65b3195d96",
+    "95e0500b-a2af-456e-8a91-df48e1e74d95",
+    "f4ed4ae9-3a33-4c17-bf89-c2ff15965cd0"
+   ],
+   "document_ids": [],
+   "match_quality": [
+    "mid",
+    "low",
+    "low"
+   ],
+   "queries": [
+    "lodash minimum version dependency rules published correction",
+    "lodash",
+    "lodash 4.17.21 4.18.0 依存 最低バージョン"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "tag": "csdbg1798058159",
+ "results": {
+  "A_conv_runA": {
+   "ok": true,
+   "hit": true,
+   "n": 1
+  },
+  "A_conv_noRun": {
+   "ok": true,
+   "hit": true,
+   "n": 1
+  },
+  "A_convB_runA": {
+   "ok": true,
+   "hit": true,
+   "n": 1
+  },
+  "A_runB": {
+   "ok": true,
+   "hit": false,
+   "n": 0
+  },
+  "B_agent_convB": {
+   "ok": true,
+   "hit": true,
+   "n": 1
+  },
+  "B_agent_runA": {
+   "ok": true,
+   "hit": true,
+   "n": 1
+  },
+  "noconv": {
+   "ok": false,
+   "hit": "1 validation error for call[memory_search]\nconversation_id\n  Missing required argument [type=missing_argument, input_value={'query': 'Countersign de...agent_id'",
+   "n": null
+  },
+  "cleanup": "{'message': 'Memories deleted successfully!', 'deleted_count': 1, 'complete': True, 'scope': {'datapack_id': '00000000-0000-4000-8000-000000000001', 'agent_id':",
+  "after_cleanup_context_hit": false
+ }
+}

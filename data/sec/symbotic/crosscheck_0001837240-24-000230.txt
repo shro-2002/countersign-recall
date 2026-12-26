@@ -1,0 +1,3 @@
+## RevenueFromContractWithCustomerExcludingAssessedTax 2024-03-31..2024-06-29 (https://www.sec.gov/Archives/edgar/data/1837240/000183724024000230/sym-20240629.htm)
+ements of Operations (in thousands, except per share information): For the Three Months Ended June 29, 2024 For the Nine Months Ended June 29, 2024 As Reported Adjustment As Restated As Reported Adjustment As Restated Revenue Systems $ 472,119 $ (21,524) $ 450,595 $ 1,229,993 $ (61,000) $ 1,168,993 Total revenue 491,862 (21,524) 470,338 1,284,613 (61,000) 1,223,613 Cost of revenue Systems 407,852 (9,091) 398,761 1,
+

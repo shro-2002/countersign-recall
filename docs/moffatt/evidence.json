@@ -1,0 +1,179 @@
+{
+ "source": {
+  "case": "Moffatt v. Air Canada, 2024 BCCRT 149",
+  "issued": "2024-02-14",
+  "file": "SC-2023-005609",
+  "url": "https://www.thesedonaconference.org/sites/default/files/meeting_paper/Moffet%20v%20AirCanada.pdf",
+  "sha256": "9da20ce229bcc3d83212f990a8fe6af2da968cc0cddf6c8d9d82d4f896381395",
+  "pages": 9,
+  "read": "in full, 2026-12-25"
+ },
+ "note": "Real evidence only. Paraphrased; the judgment is the authority. visible_from = first date an agent in the replay may see the item. The person is called 'the applicant'.",
+ "facts": [
+  {
+   "id": "E01",
+   "paragraph": 13,
+   "page": 3,
+   "basis": "stated as fact",
+   "visible_from": "2022-11-11",
+   "statement": "The applicant's grandmother died in Ontario on 11 November 2022.",
+   "numbers": []
+  },
+  {
+   "id": "E02",
+   "paragraph": 13,
+   "page": 3,
+   "basis": "stated as fact",
+   "visible_from": "2022-11-11",
+   "statement": "The same day the applicant went to Air Canada's website to book Vancouver to Toronto at a bereavement rate.",
+   "numbers": []
+  },
+  {
+   "id": "E03",
+   "paragraph": 13,
+   "page": 3,
+   "basis": "undisputed",
+   "visible_from": "2022-11-11",
+   "statement": "Air Canada offers accommodations such as reduced fares for travel due to a death in the immediate family.",
+   "numbers": []
+  },
+  {
+   "id": "E04",
+   "paragraph": 14,
+   "page": 3,
+   "basis": "implicitly agreed",
+   "visible_from": "2022-11-11",
+   "statement": "The applicant was talking to an automated chatbot, not an employee.",
+   "numbers": []
+  },
+  {
+   "id": "E05",
+   "paragraph": 15,
+   "page": 4,
+   "basis": "document (screenshot)",
+   "visible_from": "2022-11-11",
+   "statement": "The chatbot said a customer who had already travelled could still ask for the reduced rate, \"within 90 days of the date your ticket was issued\", using the refund form. Part of the reply is elided in the judgment.",
+   "numbers": [
+    "90"
+   ]
+  },
+  {
+   "id": "E06",
+   "paragraph": 16,
+   "page": 4,
+   "basis": "undisputed",
+   "visible_from": "2022-11-11",
+   "statement": "The chatbot's reply linked to a separate Air Canada page titled 'Bereavement travel'.",
+   "numbers": []
+  },
+  {
+   "id": "E07",
+   "paragraph": 17,
+   "page": 4,
+   "basis": "document (partial screenshot)",
+   "visible_from": "2022-11-11",
+   "statement": "That page said the policy does not cover requests made after travel is completed. It contradicts E05.",
+   "numbers": []
+  },
+  {
+   "id": "E08",
+   "paragraph": 18,
+   "page": 4,
+   "basis": "found",
+   "visible_from": "2022-11-11",
+   "statement": "Outbound one-way ticket booked 11 November, departing 12 November, $794.98, relying on the chatbot.",
+   "numbers": [
+    "794.98"
+   ]
+  },
+  {
+   "id": "E09",
+   "paragraph": 19,
+   "page": 4,
+   "basis": "applicant's statement",
+   "visible_from": "2022-11-11",
+   "statement": "In a phone call on 11 November an employee said the fare would be about $380 per flight.",
+   "numbers": [
+    "380"
+   ]
+  },
+  {
+   "id": "E10",
+   "paragraph": 19,
+   "page": 4,
+   "basis": "found (absence of evidence)",
+   "visible_from": "2022-11-11",
+   "statement": "Nothing shows that the employee said whether a claim after travel was possible.",
+   "numbers": []
+  },
+  {
+   "id": "E11",
+   "paragraph": 18,
+   "page": 4,
+   "basis": "found",
+   "visible_from": "2022-11-16",
+   "statement": "Return one-way ticket booked 16 November, departing 18 November, $845.38, relying on the same information.",
+   "numbers": [
+    "845.38"
+   ]
+  },
+  {
+   "id": "E12",
+   "paragraph": 20,
+   "page": 5,
+   "basis": "found",
+   "visible_from": "2022-11-17",
+   "statement": "First application for the bereavement fare submitted 17 November 2022.",
+   "numbers": []
+  },
+  {
+   "id": "E13",
+   "paragraph": 20,
+   "page": 5,
+   "basis": "document (emails)",
+   "visible_from": "2023-02-05",
+   "statement": "Emails about a partial refund ran from December 2022 into February 2023.",
+   "numbers": []
+  },
+  {
+   "id": "E14",
+   "paragraph": 21,
+   "page": 5,
+   "basis": "document (email)",
+   "visible_from": "2023-02-05",
+   "statement": "On 5 February 2023 the applicant sent the chatbot screenshot and confirmed the refund form and death certificate had been provided.",
+   "numbers": []
+  },
+  {
+   "id": "E15",
+   "paragraph": 22,
+   "page": 5,
+   "basis": "document (email)",
+   "visible_from": "2023-02-08",
+   "statement": "On 8 February 2023 a representative conceded that the chatbot's wording was misleading, pointed to the linked page, and said the issue was noted so the chatbot could be updated.",
+   "numbers": []
+  },
+  {
+   "id": "E16",
+   "paragraph": 23,
+   "page": 5,
+   "basis": "found",
+   "visible_from": "2023-02-08",
+   "statement": "Further emails did not resolve the dispute.",
+   "numbers": []
+  }
+ ],
+ "unavailable": [
+  "What kind of system the chatbot was; Air Canada gave the tribunal no information about it (paragraph 14)",
+  "Its prompts, logs, knowledge source or memory",
+  "Why it gave the wrong answer",
+  "How long it gave that answer and to how many other customers",
+  "Whether it was in fact updated",
+  "Who or what refused the refund, when, and in what words",
+  "The full emails, the full chatbot reply and the full webpage screenshot",
+  "The tariff text (paragraph 31)",
+  "The complete bereavement policy as it stood in November 2022",
+  "Whether the applicant met every other condition of the policy",
+  "Whether the order was paid"
+ ]
+}

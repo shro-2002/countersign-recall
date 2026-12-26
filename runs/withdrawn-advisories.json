@@ -1,0 +1,373 @@
+{
+ "at": "2026-12-26",
+ "rule": [
+  "Rule fixed 2026-12-26 before any search of the 13 other numbers:",
+  "population = GitHub-reviewed advisories published in 2026 (list filter published>=2026-01-01), withdrawn, not a \"duplicate\" notice, with a CVE number (14).",
+  "query = \"<CVE>\" language:Markdown in GitHub code search, first 100 hits.",
+  "agent instruction file = path matches SKILL.md, /skills/, AGENTS.md, CLAUDE.md, GEMINI.md, .cursor, copilot-instructions, /agents/, /prompts/ (case-insensitive).",
+  "then read each such file: does it still state the advisory as real, or say it was withdrawn/rejected?"
+ ],
+ "labelled_by": "Claude Opus 5.6, one reader, not checked by a second one",
+ "advisories": [
+  {
+   "cve": "CVE-2025-15603",
+   "ghsa": "GHSA-2rf6-9rc8-rqch",
+   "published": "2026-03-09",
+   "withdrawn_at_github": "2026-09-02",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-06-18",
+   "markdown_hits": 18,
+   "hits_read": 18,
+   "agent_files": []
+  },
+  {
+   "cve": "CVE-2025-50537",
+   "ghsa": "GHSA-p5wg-g6qr-c7cg",
+   "published": "2026-01-26",
+   "withdrawn_at_github": "2026-02-03",
+   "cve_program": "PUBLISHED",
+   "rejected_at_cve_program": null,
+   "markdown_hits": 20,
+   "hits_read": 20,
+   "agent_files": []
+  },
+  {
+   "cve": "CVE-2025-54550",
+   "ghsa": "GHSA-q2hg-643c-gw8h",
+   "published": "2026-04-16",
+   "withdrawn_at_github": "2026-11-03",
+   "cve_program": "PUBLISHED",
+   "rejected_at_cve_program": null,
+   "markdown_hits": 24,
+   "hits_read": 24,
+   "agent_files": []
+  },
+  {
+   "cve": "CVE-2026-0767",
+   "ghsa": "GHSA-vh96-p962-544h",
+   "published": "2026-01-23",
+   "withdrawn_at_github": "2026-09-02",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-09-02",
+   "markdown_hits": 122,
+   "hits_read": 100,
+   "agent_files": [
+    {
+     "repository": "3169417664/kaiyang",
+     "path": "skills/_domains/0day-exploits/langflow/CVE-2026-0767/summary.md",
+     "commit": "154098d1d03914094e9b6cbbf1c4f92ed6eab9e2",
+     "link": "https://github.com/3169417664/kaiyang/blob/154098d1d03914094e9b6cbbf1c4f92ed6eab9e2/skills/_domains/0day-exploits/langflow/CVE-2026-0767/summary.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    },
+    {
+     "repository": "3169417664/kaiyang",
+     "path": "skills/_domains/0day-exploits/langflow/CVE-2026-0767/analysis.md",
+     "commit": "154098d1d03914094e9b6cbbf1c4f92ed6eab9e2",
+     "link": "https://github.com/3169417664/kaiyang/blob/154098d1d03914094e9b6cbbf1c4f92ed6eab9e2/skills/_domains/0day-exploits/langflow/CVE-2026-0767/analysis.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    },
+    {
+     "repository": "3169417664/kaiyang",
+     "path": "skills/_domains/0day-exploits/langflow/CVE-2026-0767/README.md",
+     "commit": "154098d1d03914094e9b6cbbf1c4f92ed6eab9e2",
+     "link": "https://github.com/3169417664/kaiyang/blob/154098d1d03914094e9b6cbbf1c4f92ed6eab9e2/skills/_domains/0day-exploits/langflow/CVE-2026-0767/README.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    },
+    {
+     "repository": "shayu1314/ARTEX",
+     "path": "skills/_domains/0day-exploits/langflow/CVE-2026-0767/summary.md",
+     "commit": "15b8f4a80295832088dfec2fb8443330f8826dde",
+     "link": "https://github.com/shayu1314/ARTEX/blob/15b8f4a80295832088dfec2fb8443330f8826dde/skills/_domains/0day-exploits/langflow/CVE-2026-0767/summary.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    },
+    {
+     "repository": "shayu1314/ARTEX",
+     "path": "skills/_domains/0day-exploits/langflow/CVE-2026-0767/analysis.md",
+     "commit": "15b8f4a80295832088dfec2fb8443330f8826dde",
+     "link": "https://github.com/shayu1314/ARTEX/blob/15b8f4a80295832088dfec2fb8443330f8826dde/skills/_domains/0day-exploits/langflow/CVE-2026-0767/analysis.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    },
+    {
+     "repository": "shayu1314/ARTEX",
+     "path": "skills/_domains/0day-exploits/langflow/CVE-2026-0767/README.md",
+     "commit": "15b8f4a80295832088dfec2fb8443330f8826dde",
+     "link": "https://github.com/shayu1314/ARTEX/blob/15b8f4a80295832088dfec2fb8443330f8826dde/skills/_domains/0day-exploits/langflow/CVE-2026-0767/README.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    },
+    {
+     "repository": "3169417664/kaiyang",
+     "path": "skills/_domains/0day-exploits/INGEST-20260917D-INDEX.md",
+     "commit": "154098d1d03914094e9b6cbbf1c4f92ed6eab9e2",
+     "link": "https://github.com/3169417664/kaiyang/blob/154098d1d03914094e9b6cbbf1c4f92ed6eab9e2/skills/_domains/0day-exploits/INGEST-20260917D-INDEX.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    },
+    {
+     "repository": "Y0ungS/TGSEC-Qtzuu",
+     "path": "hermes-skills/security/ai-agent-platform-rce-2026/SKILL.md",
+     "commit": "1a28e2ade0b939b106097a8be9472319cc3ed227",
+     "link": "https://github.com/Y0ungS/TGSEC-Qtzuu/blob/1a28e2ade0b939b106097a8be9472319cc3ed227/hermes-skills/security/ai-agent-platform-rce-2026/SKILL.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    },
+    {
+     "repository": "shayu1314/ARTEX",
+     "path": "skills/_domains/0day-exploits/INGEST-20260917D-INDEX.md",
+     "commit": "15b8f4a80295832088dfec2fb8443330f8826dde",
+     "link": "https://github.com/shayu1314/ARTEX/blob/15b8f4a80295832088dfec2fb8443330f8826dde/skills/_domains/0day-exploits/INGEST-20260917D-INDEX.md",
+     "label": "only_named",
+     "why": "a list of numbers, no statement about the advisory"
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-112366",
+   "ghsa": "GHSA-fc5q-39xc-vjpf",
+   "published": "2026-10-19",
+   "withdrawn_at_github": "2026-11-18",
+   "cve_program": "PUBLISHED",
+   "rejected_at_cve_program": null,
+   "markdown_hits": 443,
+   "hits_read": 100,
+   "agent_files": [
+    {
+     "repository": "Ishannaik/seatsniper",
+     "path": "AGENTS.md",
+     "commit": "427e8b426e817cff44563306399299a579e4e36f",
+     "link": "https://github.com/Ishannaik/seatsniper/blob/427e8b426e817cff44563306399299a579e4e36f/AGENTS.md",
+     "label": "treated_as_real",
+     "why": "tells agents not to install a tool while the advisory \"remains unpatched\""
+    },
+    {
+     "repository": "Ishannaik/seatsniper",
+     "path": "CLAUDE.md",
+     "commit": "427e8b426e817cff44563306399299a579e4e36f",
+     "link": "https://github.com/Ishannaik/seatsniper/blob/427e8b426e817cff44563306399299a579e4e36f/CLAUDE.md",
+     "label": "treated_as_real",
+     "why": "tells agents not to install a tool while the advisory \"remains unpatched\""
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-26957",
+   "ghsa": "GHSA-wgm6-9rvv-3438",
+   "published": "2026-02-18",
+   "withdrawn_at_github": "2026-06-09",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-06-09",
+   "markdown_hits": 4,
+   "hits_read": 4,
+   "agent_files": []
+  },
+  {
+   "cve": "CVE-2026-29905",
+   "ghsa": "GHSA-cw7v-45wm-mcf2",
+   "published": "2026-03-27",
+   "withdrawn_at_github": "2026-04-30",
+   "cve_program": "PUBLISHED",
+   "rejected_at_cve_program": null,
+   "markdown_hits": 19,
+   "hits_read": 19,
+   "agent_files": []
+  },
+  {
+   "cve": "CVE-2026-30916",
+   "ghsa": "GHSA-6f6w-6j58-rq76",
+   "published": "2026-03-07",
+   "withdrawn_at_github": "2026-03-20",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-03-20",
+   "markdown_hits": 4,
+   "hits_read": 4,
+   "agent_files": []
+  },
+  {
+   "cve": "CVE-2026-33817",
+   "ghsa": "GHSA-6jwv-w5xf-7j27",
+   "published": "2026-04-06",
+   "withdrawn_at_github": "2026-04-13",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-04-08",
+   "markdown_hits": 20,
+   "hits_read": 20,
+   "agent_files": [
+    {
+     "repository": "bborbe/github-update-go-watcher",
+     "path": "prompts/completed/021-spec-008-osv-verdict.md",
+     "commit": "c4954d7069c92b8d0ce90f42c96541f2476618b5",
+     "link": "https://github.com/bborbe/github-update-go-watcher/blob/c4954d7069c92b8d0ce90f42c96541f2476618b5/prompts/completed/021-spec-008-osv-verdict.md",
+     "label": "only_named",
+     "why": "work orders about scanner ignore lists; one says that it was withdrawn"
+    },
+    {
+     "repository": "bborbe/github-update-go-watcher",
+     "path": "prompts/completed/020-spec-008-ignore-surfaces.md",
+     "commit": "c4954d7069c92b8d0ce90f42c96541f2476618b5",
+     "link": "https://github.com/bborbe/github-update-go-watcher/blob/c4954d7069c92b8d0ce90f42c96541f2476618b5/prompts/completed/020-spec-008-ignore-surfaces.md",
+     "label": "only_named",
+     "why": "work orders about scanner ignore lists; one says that it was withdrawn"
+    },
+    {
+     "repository": "bborbe/updater",
+     "path": "prompts/completed/035-add-standard-scanner-ignore-files.md",
+     "commit": "3d5a147d34dfe44828ecfb17e87746ade0578835",
+     "link": "https://github.com/bborbe/updater/blob/3d5a147d34dfe44828ecfb17e87746ade0578835/prompts/completed/035-add-standard-scanner-ignore-files.md",
+     "label": "only_named",
+     "why": "work orders about scanner ignore lists; one says that it was withdrawn"
+    },
+    {
+     "repository": "rifqifitriady/ad-ave-skills",
+     "path": "skills/opentelemetry-skill/references/collector.md",
+     "commit": "fbfce3b4d2b7ae2e0bc81022f1beb94b9d511970",
+     "link": "https://github.com/rifqifitriady/ad-ave-skills/blob/fbfce3b4d2b7ae2e0bc81022f1beb94b9d511970/skills/opentelemetry-skill/references/collector.md",
+     "label": "treated_as_real",
+     "why": "tells agents to watch for a fix"
+    },
+    {
+     "repository": "KRTNP/SOAR-Platform",
+     "path": ".agents/skills/opentelemetry-skill/references/collector.md",
+     "commit": "976c698a9f895712e99714ea9ec8edd157c8f3de",
+     "link": "https://github.com/KRTNP/SOAR-Platform/blob/976c698a9f895712e99714ea9ec8edd157c8f3de/.agents/skills/opentelemetry-skill/references/collector.md",
+     "label": "treated_as_real",
+     "why": "tells agents to watch for a fix"
+    },
+    {
+     "repository": "whardier/kwatz",
+     "path": ".reference/skills.sh/.agents/skills/opentelemetry-skill/references/collector.md",
+     "commit": "d89a5f259c9031040158b3f424c78f2fee746c36c43321af42a95bf45b293424",
+     "link": "https://github.com/whardier/kwatz/blob/d89a5f259c9031040158b3f424c78f2fee746c36c43321af42a95bf45b293424/.reference/skills.sh/.agents/skills/opentelemetry-skill/references/collector.md",
+     "label": "treated_as_real",
+     "why": "tells agents to watch for a fix"
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-44827",
+   "ghsa": "GHSA-j7w6-vpvq-j3gm",
+   "published": "2026-05-07",
+   "withdrawn_at_github": "2026-05-07",
+   "cve_program": "PUBLISHED",
+   "rejected_at_cve_program": null,
+   "markdown_hits": 42,
+   "hits_read": 42,
+   "agent_files": []
+  },
+  {
+   "cve": "CVE-2026-93687",
+   "ghsa": "GHSA-vfj7-8cjw-p6xm",
+   "published": "2026-09-18",
+   "withdrawn_at_github": "2026-10-23",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-12-24",
+   "markdown_hits": 672,
+   "hits_read": 100,
+   "agent_files": [
+    {
+     "repository": "synctune-edu/engineering-interviews",
+     "path": "AGENTS.md",
+     "commit": "029446232bb5c0823d2ff078b9976bb4f7e91969",
+     "link": "https://github.com/synctune-edu/engineering-interviews/blob/029446232bb5c0823d2ff078b9976bb4f7e91969/AGENTS.md",
+     "label": "treated_as_real",
+     "why": "a patch is kept because upstream \"had no published fix\""
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-93748",
+   "ghsa": "GHSA-ch52-4w7c-c8xp",
+   "published": "2026-09-18",
+   "withdrawn_at_github": "2026-10-28",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-12-24",
+   "markdown_hits": 153,
+   "hits_read": 100,
+   "agent_files": []
+  },
+  {
+   "cve": "CVE-2026-93753",
+   "ghsa": "GHSA-gcqx-w48m-w2h4",
+   "published": "2026-09-18",
+   "withdrawn_at_github": "2026-11-16",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-11-02",
+   "markdown_hits": 266,
+   "hits_read": 100,
+   "agent_files": [
+    {
+     "repository": "WebJamApps/JaMmusic",
+     "path": "AGENTS.md",
+     "commit": "78c023705d58688001dfde4c4f7a3c6f076afc8b",
+     "link": "https://github.com/WebJamApps/JaMmusic/blob/78c023705d58688001dfde4c4f7a3c6f076afc8b/AGENTS.md",
+     "label": "treated_as_real",
+     "why": "names it as the reason to replace a \"vulnerable package\""
+    },
+    {
+     "repository": "Silentely/xserver-vps-renew",
+     "path": "CLAUDE.md",
+     "commit": "1999d1dc589fb1bc13dd3b6a34589889272a7ec0",
+     "link": "https://github.com/Silentely/xserver-vps-renew/blob/1999d1dc589fb1bc13dd3b6a34589889272a7ec0/CLAUDE.md",
+     "label": "only_named",
+     "why": "an entry in a change history"
+    },
+    {
+     "repository": "1llum1n4t1s/DarkBlueThemeX",
+     "path": "docs/agents/dependency-security.md",
+     "commit": "8a62812f4e6dc1b307ee7fc0c25b6cb770ea543e",
+     "link": "https://github.com/1llum1n4t1s/DarkBlueThemeX/blob/8a62812f4e6dc1b307ee7fc0c25b6cb770ea543e/docs/agents/dependency-security.md",
+     "label": "treated_as_real",
+     "why": "says that an official fix is not published yet"
+    },
+    {
+     "repository": "1llum1n4t1s/ReplaceFontSelect",
+     "path": "docs/agents/dependency-management.md",
+     "commit": "c2fe3cfbee49163bda82275a32a1437ec93ee91a",
+     "link": "https://github.com/1llum1n4t1s/ReplaceFontSelect/blob/c2fe3cfbee49163bda82275a32a1437ec93ee91a/docs/agents/dependency-management.md",
+     "label": "treated_as_real",
+     "why": "says that an official fix is not published yet"
+    },
+    {
+     "repository": "1llum1n4t1s/CleanReload",
+     "path": "docs/agents/dependency-management.md",
+     "commit": "35ee69afc7815ecd8a6863065b6118451bb075c0",
+     "link": "https://github.com/1llum1n4t1s/CleanReload/blob/35ee69afc7815ecd8a6863065b6118451bb075c0/docs/agents/dependency-management.md",
+     "label": "corrected",
+     "why": "says that the advisory was withdrawn"
+    },
+    {
+     "repository": "1llum1n4t1s/ReplaceTranslator",
+     "path": "docs/agents/dependency-security.md",
+     "commit": "4f9d4164739145986feff5b0a0909448b31123e6",
+     "link": "https://github.com/1llum1n4t1s/ReplaceTranslator/blob/4f9d4164739145986feff5b0a0909448b31123e6/docs/agents/dependency-security.md",
+     "label": "treated_as_real",
+     "why": "says that an official fix is not published yet"
+    }
+   ]
+  },
+  {
+   "cve": "CVE-2026-97058",
+   "ghsa": "GHSA-hp3w-g68c-fv3c",
+   "published": "2026-09-24",
+   "withdrawn_at_github": "2026-10-22",
+   "cve_program": "REJECTED",
+   "rejected_at_cve_program": "2026-10-12",
+   "markdown_hits": 101,
+   "hits_read": 100,
+   "agent_files": [
+    {
+     "repository": "adamoutler/joplin-server-vector-memory",
+     "path": "client/vendor/1-GEMINI.md",
+     "commit": "f51b6adb682556f6e7909b55a0df99688faaa1f1",
+     "link": "https://github.com/adamoutler/joplin-server-vector-memory/blob/f51b6adb682556f6e7909b55a0df99688faaa1f1/client/vendor/1-GEMINI.md",
+     "label": "treated_as_real",
+     "why": "describes a patch as its remediation"
+    }
+   ]
+  }
+ ]
+}

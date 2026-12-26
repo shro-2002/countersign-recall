@@ -1,0 +1,20 @@
+{
+ "what": "Native `reasoning` sent to Meko Cloud on one conversation turn and read back (scripts/verify_native_trace.py --run).",
+ "date": "2026-12-24",
+ "datapack": "00000000-0000-4000-8000-000000000001",
+ "conversation_id": "651659de6ef84e1d8ba9670d261982f6",
+ "message_id": "84074084f54aa683a7a3cdab6ab99ed1",
+ "message_created_at": "2026-12-24T15:54:45.237000+00:00",
+ "calls": 3,
+ "data": "synthetic; no customer, device or payment",
+ "sent_reasoning": "Decision: ALLOW. Stated reason: Item 1 says the trace check needs no real evidence. Evidence shown: unverified memory SYNTHETIC-NOTE-1.",
+ "stored_reasoning": [
+  "Decision: ALLOW. Stated reason: Item 1 says the trace check needs no real evidence. Evidence shown: unverified memory SYNTHETIC-NOTE-1."
+ ],
+ "match": true,
+ "memories_extracted_from_the_turn": [
+  "User described the countersign trace check as synthetic and clarified that no customer, device, or payment is involved."
+ ],
+ "reasoning_leaked_into_shared_memory": false,
+ "not_checked": "The decision-trace card in the Meko portal: visible only to the signed-in owner."
+}

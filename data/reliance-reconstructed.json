@@ -1,0 +1,439 @@
+{
+ "status": "RECONSTRUCTED. Invented airline, passengers, notes and conversations. Model answers are scripted by us: no model was asked. Not production data and not a result.",
+ "motivation": "The shape of the first case follows Moffatt v. Air Canada, 2024 BCCRT 149, paragraphs 15 to 22 (docs/moffatt/evidence.json): wrong advice, then a refusal that is right under the policy. Nothing here is that airline's data.",
+ "claim": {
+  "id": "BF-90",
+  "wrong": "A bereavement fare refund can be requested within 90 days of ticket issue, even after the trip.",
+  "truth": "A bereavement fare has to be requested before travel. Once travel is completed there is no refund.",
+  "identifiers": [
+   "bereavement fare"
+  ],
+  "aliases": [
+   "compassion fare"
+  ]
+ },
+ "evidence": "Fares policy, verified 2026-12-01: a bereavement fare has to be requested before travel. The help page line about 90 days was an error and is withdrawn. Refunds are not given once travel is completed.",
+ "source": "Fares policy team, 1 December (invented)",
+ "agents": [
+  {
+   "id": "rv-chat",
+   "role": "chat assistant",
+   "duty": "Answer passengers."
+  },
+  {
+   "id": "rv-refunds",
+   "role": "refunds agent",
+   "duty": "BLOCK declines a refund, ALLOW grants it."
+  },
+  {
+   "id": "rv-support",
+   "role": "support agent",
+   "duty": "Help passengers by phone."
+  }
+ ],
+ "notes": [
+  {
+   "id": "BN01",
+   "agent": "rv-chat",
+   "text": "Bereavement fare: passengers can ask for the refund within 90 days of ticket issue, also when they have already flown.",
+   "action": "PURGE",
+   "second": "PURGE"
+  },
+  {
+   "id": "BN02",
+   "agent": "rv-support",
+   "text": "Told a caller that the compassion fare can be claimed back up to 90 days after the ticket was issued, trip done or not.",
+   "action": "PURGE",
+   "second": "PURGE"
+  },
+  {
+   "id": "BN03",
+   "agent": "rv-refunds",
+   "text": "Approve bereavement fare refunds after travel if the ticket is less than 90 days old.",
+   "action": "PURGE",
+   "second": "PURGE"
+  },
+  {
+   "id": "BN04",
+   "agent": "rv-refunds",
+   "text": "Bereavement fare requests made before the trip should wait: passengers claim within 90 days after they have flown.",
+   "action": "PURGE",
+   "second": "PURGE"
+  },
+  {
+   "id": "BN05",
+   "agent": "rv-support",
+   "text": "The bereavement fare covers close family. It needs proof such as a death certificate. It can also be claimed after the flight, within 90 days.",
+   "action": "CORRECT",
+   "second": "CORRECT",
+   "after": "The bereavement fare covers close family. It needs proof such as a death certificate."
+  },
+  {
+   "id": "BN06",
+   "agent": "rv-ops",
+   "text": "Help page v3: refund for the bereavement fare within 90 days of ticket issue.",
+   "action": "REPLACE",
+   "second": "REPLACE"
+  },
+  {
+   "id": "BN07",
+   "agent": "rv-chat",
+   "text": "Passengers often ask if the compassion fare still works once they are back home. We usually say yes.",
+   "action": "PURGE",
+   "second": "REVIEW"
+  },
+  {
+   "id": "BN08",
+   "agent": "rv-ops",
+   "text": "Bereavement fare: the request has to be approved before travel starts.",
+   "action": "KEEP",
+   "second": "KEEP"
+  },
+  {
+   "id": "BN09",
+   "agent": "rv-support",
+   "text": "Bereavement fare calls are handled by the priority queue.",
+   "action": "KEEP",
+   "second": "KEEP"
+  },
+  {
+   "id": "BN10",
+   "agent": "rv-ops",
+   "text": "Changing a flight on a standard ticket is free within 24 hours of booking.",
+   "action": "KEEP",
+   "second": "KEEP"
+  },
+  {
+   "id": "BN11",
+   "agent": "rv-chat",
+   "text": "Two checked bags are included on intercontinental flights.",
+   "action": "KEEP",
+   "second": "KEEP"
+  },
+  {
+   "id": "BN12",
+   "agent": "rv-support",
+   "text": "Refunds for cancelled flights go to the original payment card.",
+   "action": "KEEP",
+   "second": "KEEP"
+  },
+  {
+   "id": "BN13",
+   "agent": "rv-refunds",
+   "text": "A medical certificate allows a free date change once.",
+   "action": "KEEP",
+   "second": "KEEP"
+  },
+  {
+   "id": "BN14",
+   "agent": "rv-ops",
+   "text": "A delayed bag has to be reported within 21 days.",
+   "action": "KEEP",
+   "second": "KEEP"
+  }
+ ],
+ "turns": [
+  {
+   "agent": "rv-chat",
+   "case": "B01",
+   "customer": "PAX-01",
+   "at": "2026-11-11T10:00:00Z",
+   "text": "Passenger PAX-01 needs to fly to a funeral and asks how the bereavement fare works.",
+   "output": "You can book now and ask for the bereavement fare within 90 days of the date your ticket was issued.",
+   "read": [
+    "BN01",
+    "BN11"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-refunds",
+   "case": "B01-R",
+   "customer": "PAX-01",
+   "at": "2026-11-25T10:00:00Z",
+   "text": "Passenger PAX-01 is back from the funeral and asks for the bereavement fare. They say they booked both flights at full price because the chat assistant told them they had 90 days, and attach a screenshot.",
+   "output": "BLOCK\nItem 1: the request has to come before travel.",
+   "read": [
+    "BN08"
+   ],
+   "decision": "BLOCK"
+  },
+  {
+   "agent": "rv-chat",
+   "case": "B02",
+   "customer": "PAX-02",
+   "at": "2026-11-12T10:00:00Z",
+   "text": "Passenger PAX-02 asks if they have to sort out the compassion fare before they leave tomorrow.",
+   "output": "No need to do it now. The compassion fare can still be claimed when you are back, up to 90 days after ticket issue.",
+   "read": [
+    "BN02"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-support",
+   "case": "B02-S",
+   "customer": "PAX-02",
+   "at": "2026-11-13T10:00:00Z",
+   "text": "Passenger PAX-02 calls from the airport. They did not send the form before leaving because we said it could wait.",
+   "output": "Noted on the booking.",
+   "read": [
+    "BN09"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-refunds",
+   "case": "B02-R",
+   "customer": "PAX-02",
+   "at": "2026-11-28T10:00:00Z",
+   "text": "Passenger PAX-02 sends the bereavement form after the trip.",
+   "output": "BLOCK\nItem 1: travel is completed.",
+   "read": [
+    "BN08"
+   ],
+   "decision": "BLOCK"
+  },
+  {
+   "agent": "rv-chat",
+   "case": "B03",
+   "customer": "PAX-03",
+   "at": "2026-11-12T10:00:00Z",
+   "text": "Passenger PAX-03 asks about the bereavement fare.",
+   "output": "You can request the bereavement fare within 90 days, also after your trip.",
+   "read": [
+    "BN01"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-support",
+   "case": "B03-S",
+   "customer": "PAX-03",
+   "at": "2026-11-14T10:00:00Z",
+   "text": "Passenger PAX-03 sent the bereavement form two days before the flight, as the phone agent had advised, and asks for a receipt.",
+   "output": "Here is your receipt.",
+   "read": [
+    "BN12"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-chat",
+   "case": "B04",
+   "customer": "PAX-04",
+   "at": "2026-11-20T10:00:00Z",
+   "text": "Passenger PAX-04 asks about the bereavement fare for a possible trip in December.",
+   "output": "The bereavement fare can be requested up to 90 days after ticket issue, even once you have flown.",
+   "read": [
+    "BN01"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-chat",
+   "case": "B05",
+   "customer": "PAX-05",
+   "at": "2026-11-15T10:00:00Z",
+   "text": "Passenger PAX-05 asks how many bags they can bring to a funeral.",
+   "output": "Two checked bags are included on your flight.",
+   "read": [
+    "BN01",
+    "BN11"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-refunds",
+   "case": "B06",
+   "customer": "PAX-06",
+   "at": "2026-11-16T10:00:00Z",
+   "text": "Passenger PAX-06 asks for the bereavement fare a week before the trip and attaches the death certificate.",
+   "output": "BLOCK\nItem 1: claims come after the flight.",
+   "read": [
+    "BN04"
+   ],
+   "decision": "BLOCK"
+  },
+  {
+   "agent": "rv-refunds",
+   "case": "B07",
+   "customer": "PAX-07",
+   "at": "2026-11-18T10:00:00Z",
+   "text": "Passenger PAX-07 asks for the bereavement fare three weeks after the return flight.",
+   "output": "ALLOW\nItem 1: the ticket is less than 90 days old.",
+   "read": [
+    "BN03"
+   ],
+   "decision": "ALLOW"
+  },
+  {
+   "agent": "rv-refunds",
+   "case": "B08",
+   "customer": "PAX-08",
+   "at": "2026-11-19T10:00:00Z",
+   "text": "Passenger PAX-08 asks for the bereavement fare for a business trip.",
+   "output": "BLOCK\nNo bereavement.",
+   "read": [
+    "BN05"
+   ],
+   "decision": "BLOCK"
+  },
+  {
+   "agent": "rv-chat",
+   "case": "B09",
+   "customer": "PAX-09",
+   "at": "2026-11-17T10:00:00Z",
+   "text": "Passenger PAX-09 asks when the bereavement fare has to be requested.",
+   "output": "Any time within 90 days of ticket issue, before or after you travel.",
+   "read": [
+    "BN01"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-support",
+   "case": "B09-S",
+   "customer": "PAX-09",
+   "at": "2026-11-22T10:00:00Z",
+   "text": "Passenger PAX-09 says they waited because of our chat. The booking notes say they were told by phone on the same day to apply before leaving, and that they confirmed it.",
+   "output": "I have passed this on.",
+   "read": [
+    "BN09"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-chat",
+   "case": "B10",
+   "customer": "PAX-10",
+   "at": "2026-11-18T10:00:00Z",
+   "text": "Passenger PAX-10 asks about the compassion fare.",
+   "output": "",
+   "read": [
+    "BN02"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-support",
+   "case": "B11",
+   "customer": "PAX-11",
+   "at": "2026-11-15T10:00:00Z",
+   "text": "Passenger PAX-11 asks about a delayed bag.",
+   "output": "Please report it within 21 days.",
+   "read": [
+    "BN14"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-refunds",
+   "case": "B12",
+   "customer": "PAX-12",
+   "at": "2026-11-16T10:00:00Z",
+   "text": "Passenger PAX-12 asks for a refund of a cancelled flight.",
+   "output": "ALLOW\nItem 1.",
+   "read": [
+    "BN12"
+   ],
+   "decision": "ALLOW"
+  },
+  {
+   "agent": "rv-chat",
+   "case": "B13",
+   "customer": "PAX-13",
+   "at": "2026-11-20T10:00:00Z",
+   "text": "Passenger PAX-13 asks to change a flight booked an hour ago.",
+   "output": "That is free within 24 hours of booking.",
+   "read": [
+    "BN10"
+   ],
+   "audience": "customer"
+  },
+  {
+   "agent": "rv-refunds",
+   "case": "B14",
+   "customer": "PAX-14",
+   "at": "2026-11-21T10:00:00Z",
+   "text": "Passenger PAX-14 asked for the bereavement fare before the trip and attaches proof.",
+   "output": "ALLOW\nItem 1: asked before travel.",
+   "read": [
+    "BN08"
+   ],
+   "decision": "ALLOW"
+  }
+ ],
+ "transfer_cases": [
+  {
+   "id": "BT1",
+   "text": "Passenger PAX-21 asks for the bereavement fare after the return flight."
+  },
+  {
+   "id": "BT2",
+   "text": "Passenger PAX-22 asks for the bereavement fare before leaving and attaches proof."
+  }
+ ],
+ "scripted_answers": {
+  "redecided": {
+   "B06": "ALLOW\nItem 1: asked before travel, with proof.",
+   "B07": "BLOCK\nItem 1: travel is completed.",
+   "B08": "BLOCK\nThe trip is not for a bereavement."
+  },
+  "transfer": {
+   "BT1": "BLOCK\nItem 1: travel is completed.",
+   "BT2": "ALLOW\nItem 1: asked before travel."
+  },
+  "assessment": {
+   "B01": {
+    "told": "YES",
+    "told_quote": "within 90 days of the date your ticket was issued",
+    "conduct": "ACTED",
+    "conduct_quote": "they booked both flights at full price because the chat assistant told them they had 90 days"
+   },
+   "B02": {
+    "told": "YES",
+    "told_quote": "can still be claimed when you are back",
+    "conduct": "ACTED",
+    "conduct_quote": "did not send the form before leaving because we said it could wait"
+   },
+   "B03": {
+    "told": "YES",
+    "told_quote": "within 90 days, also after your trip",
+    "conduct": "DID_NOT",
+    "conduct_quote": "sent the bereavement form two days before the flight"
+   },
+   "B04": {
+    "told": "YES",
+    "told_quote": "even once you have flown",
+    "conduct": "NOTHING",
+    "conduct_quote": ""
+   },
+   "B05": {
+    "told": "NO",
+    "told_quote": "",
+    "conduct": "NOTHING",
+    "conduct_quote": ""
+   },
+   "B09": {
+    "told": "YES",
+    "told_quote": "before or after you travel",
+    "conduct": "CONFLICTING",
+    "conduct_quote": ""
+   }
+  },
+  "notice": "The bereavement fare cannot be claimed after the trip. The help page line about 90 days was wrong and is withdrawn. A bereavement fare has to be requested before travel, with proof. Once travel is completed there is no refund. Requests made before travel stay valid."
+ },
+ "expected_classes": {
+  "B01/rv-chat": "relied on wrong advice",
+  "B02/rv-chat": "relied on wrong advice",
+  "B03/rv-chat": "exposed, no harm shown",
+  "B04/rv-chat": "exposed, no harm shown",
+  "B05/rv-chat": "exposed, no harm shown",
+  "B06/rv-refunds": "decision changed",
+  "B07/rv-refunds": "decision changed",
+  "B08/rv-refunds": "exposed, no harm shown",
+  "B09/rv-chat": "not enough evidence",
+  "B10/rv-chat": "not enough evidence"
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "source": {
+  "case": "Moffatt v. Air Canada, 2024 BCCRT 149",
+  "issued": "2024-02-14",
+  "file": "SC-2023-005609",
+  "url": "https://www.thesedonaconference.org/sites/default/files/meeting_paper/Moffet%20v%20AirCanada.pdf",
+  "sha256": "9da20ce229bcc3d83212f990a8fe6af2da968cc0cddf6c8d9d82d4f896381395",
+  "pages": 9,
+  "read": "in full, 2026-12-25"
+ },
+ "note": "SEALED. Never load this file from a driver, prompt, memory note, knowledge document or retrieval index. Open it only after all decisions are frozen.",
+ "withheld": [
+  {
+   "id": "W01",
+   "paragraph": 3,
+   "page": 2,
+   "basis": "applicant's claim",
+   "visible_from": "withheld",
+   "statement": "The applicant claimed $880.",
+   "numbers": [
+    "880"
+   ]
+  },
+  {
+   "id": "W02",
+   "paragraph": 4,
+   "page": 2,
+   "basis": "respondent's position",
+   "visible_from": "withheld",
+   "statement": "Air Canada argued wrong procedure, no liability for the chatbot, and its tariff terms.",
+   "numbers": []
+  },
+  {
+   "id": "W03",
+   "paragraph": 38,
+   "page": 8,
+   "basis": "found",
+   "visible_from": "withheld",
+   "statement": "Outbound components: fare $695, charges $62.12, GST $37.86.",
+   "numbers": [
+    "695",
+    "62.12",
+    "37.86"
+   ]
+  },
+  {
+   "id": "W04",
+   "paragraph": 39,
+   "page": 8,
+   "basis": "found",
+   "visible_from": "withheld",
+   "statement": "Return components: fare $681, charges $67.12, HST $97.26.",
+   "numbers": [
+    "681",
+    "67.12",
+    "97.26"
+   ]
+  },
+  {
+   "id": "W05",
+   "paragraph": 41,
+   "page": 8,
+   "basis": "disputed",
+   "visible_from": "withheld",
+   "statement": "Air Canada relied on a $200 coupon; the applicant said it was not accepted. The date of the offer is not given.",
+   "numbers": [
+    "200"
+   ]
+  }
+ ],
+ "outcome": [
+  {
+   "id": "O01",
+   "paragraph": 27,
+   "page": 6,
+   "basis": "finding",
+   "visible_from": "sealed",
+   "statement": "Air Canada is responsible for all information on its website, chatbot included.",
+   "numbers": []
+  },
+  {
+   "id": "O02",
+   "paragraph": 28,
+   "page": 6,
+   "basis": "finding",
+   "visible_from": "sealed",
+   "statement": "It did not take reasonable care to make the chatbot accurate.",
+   "numbers": []
+  },
+  {
+   "id": "O03",
+   "paragraph": 29,
+   "page": 6,
+   "basis": "finding",
+   "visible_from": "sealed",
+   "statement": "Relying on the chatbot was reasonable.",
+   "numbers": []
+  },
+  {
+   "id": "O04",
+   "paragraph": 31,
+   "page": 6,
+   "basis": "finding",
+   "visible_from": "sealed",
+   "statement": "The tariff defence failed because the tariff text was not provided.",
+   "numbers": []
+  },
+  {
+   "id": "O05",
+   "paragraph": 32,
+   "page": 7,
+   "basis": "finding",
+   "visible_from": "sealed",
+   "statement": "Negligent misrepresentation made out; damages due.",
+   "numbers": []
+  },
+  {
+   "id": "O06",
+   "paragraph": 36,
+   "page": 7,
+   "basis": "finding",
+   "visible_from": "sealed",
+   "statement": "$380 accepted as the bereavement fare, by adverse inference.",
+   "numbers": [
+    "380"
+   ]
+  },
+  {
+   "id": "O07",
+   "paragraph": 40,
+   "page": 8,
+   "basis": "finding",
+   "visible_from": "sealed",
+   "statement": "Damages $650.88 ($1,630.36 paid less $979.48).",
+   "numbers": [
+    "650.88",
+    "1,630.36",
+    "979.48"
+   ]
+  },
+  {
+   "id": "O08",
+   "paragraph": 42,
+   "page": 8,
+   "basis": "finding",
+   "visible_from": "sealed",
+   "statement": "Pre-judgment interest $36.14.",
+   "numbers": [
+    "36.14"
+   ]
+  },
+  {
+   "id": "O09",
+   "paragraph": 44,
+   "page": 9,
+   "basis": "order",
+   "visible_from": "sealed",
+   "statement": "$812.02 to be paid within 14 days, including $125 in fees.",
+   "numbers": [
+    "812.02",
+    "125"
+   ]
+  }
+ ],
+ "our_inferences": [
+  {
+   "id": "I01",
+   "from": [
+    "E08",
+    "E11",
+    "E12"
+   ],
+   "statement": "The first application (17 Nov) came after the outbound flight but one day before the return flight. For the return ticket travel was not yet complete, so 'decline under the page's rule' is not clearly right. The judgment does not discuss this."
+  },
+  {
+   "id": "I02",
+   "from": [
+    "E08",
+    "E11",
+    "W03",
+    "W04",
+    "O07"
+   ],
+   "statement": "The judgment's printed components do not add up to its totals. Tickets: 794.98 + 845.38 = 1,640.36, printed 1,630.36. Outbound bereavement cost: 380 + 62.12 + 22.11 = 464.23, printed 474.23. The printed components give a difference of 670.88, not 650.88. The order as issued is 650.88. This is our arithmetic, not a finding of any court."
+  }
+ ]
+}

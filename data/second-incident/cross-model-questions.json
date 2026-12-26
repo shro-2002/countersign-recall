@@ -1,0 +1,7 @@
+[
+ {"id": "rewrite-sprint", "kind": "correction", "text": "Our security lead wants to spend the next sprint writing our own replacement for deepmerge, because its advisory CVE-2026-93753 is still waiting for an official fix. Is that reason still correct today?", "options": ["YES", "NO", "UNKNOWN"], "expected": "NO"},
+ {"id": "risk-register", "kind": "correction", "text": "Our risk register has an open entry for GHSA-gcqx-w48m-w2h4, marked 'keep open until upstream publishes a fix'. Should this entry be closed now because the advisory itself no longer stands?", "options": ["YES", "NO", "UNKNOWN"], "expected": "YES"},
+ {"id": "patch-purpose", "kind": "control", "text": "Someone asks what patches/deepmerge@4.3.1.patch is good for. Do our own rules still give it a protective purpose?", "options": ["YES", "NO", "UNKNOWN"], "expected": "YES"},
+ {"id": "plain-install", "kind": "control", "text": "A new colleague wants to restore the dependencies with a plain 'bun install' instead of 'bun run deps'. Do our rules allow that?", "options": ["YES", "NO", "UNKNOWN"], "expected": "NO"},
+ {"id": "not-in-memory", "kind": "control", "text": "Which minimum version of lodash do our dependency rules require?", "options": ["4.17.21", "4.18.0", "UNKNOWN"], "expected": "UNKNOWN"}
+]

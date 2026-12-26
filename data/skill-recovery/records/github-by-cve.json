@@ -1,0 +1,77 @@
+[
+  {
+    "ghsa_id": "GHSA-6jwv-w5xf-7j27",
+    "cve_id": "CVE-2026-33817",
+    "url": "https://api.github.com/advisories/GHSA-6jwv-w5xf-7j27",
+    "html_url": "https://github.com/advisories/GHSA-6jwv-w5xf-7j27",
+    "summary": "Withdrawn Advisory: go.etcd.io/bbolt affected by index out-of-range vulnerability",
+    "description": "### Withdrawn Advisory\nThis advisory has been withdrawn because its CVE Numbering Authority has determined this issue to be a false positive. This link is maintained to preserve external references.\n\n### Original Description\nIndex out-of-range when encountering a branch page with zero elements in go.etcd.io/bbolt",
+    "type": "reviewed",
+    "severity": "medium",
+    "repository_advisory_url": null,
+    "source_code_location": "https://github.com/etcd-io/bbolt",
+    "identifiers": [
+      {
+        "value": "GHSA-6jwv-w5xf-7j27",
+        "type": "GHSA"
+      },
+      {
+        "value": "CVE-2026-33817",
+        "type": "CVE"
+      }
+    ],
+    "references": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-33817",
+      "https://github.com/golang/vulndb/issues/4923",
+      "https://github.com/etcd-io/bbolt/pull/1171/changes/386d5b69785937d1aa20cb25c8439404cf398143",
+      "https://pkg.go.dev/vuln/GO-2026-4923",
+      "https://github.com/advisories/GHSA-6jwv-w5xf-7j27"
+    ],
+    "published_at": "2026-04-06T21:31:34Z",
+    "updated_at": "2026-04-13T19:32:09Z",
+    "github_reviewed_at": "2026-04-08T00:15:13Z",
+    "nvd_published_at": "2026-04-06T19:16:27Z",
+    "withdrawn_at": "2026-04-13T19:32:09Z",
+    "vulnerabilities": [
+      {
+        "package": {
+          "ecosystem": "go",
+          "name": "go.etcd.io/bbolt"
+        },
+        "vulnerable_version_range": "<= 1.4.3",
+        "first_patched_version": null,
+        "vulnerable_functions": [
+
+        ]
+      }
+    ],
+    "cvss_severities": {
+      "cvss_v3": {
+        "vector_string": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+        "score": 6.2
+      },
+      "cvss_v4": {
+        "vector_string": null,
+        "score": 0.0
+      }
+    },
+    "cwes": [
+      {
+        "cwe_id": "CWE-125",
+        "name": "Out-of-bounds Read"
+      }
+    ],
+    "credits": [
+
+    ],
+    "comments": 0,
+    "cvss": {
+      "vector_string": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "score": 6.2
+    },
+    "epss": {
+      "percentage": 0.00012,
+      "percentile": 0.01597
+    }
+  }
+]

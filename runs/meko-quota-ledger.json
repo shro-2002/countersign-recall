@@ -1,0 +1,33 @@
+{
+  "as_of": "2026-12-23",
+  "source": "client-side call log (feasibility/meko/logs/cloud-calls.jsonl); server counters unreliable (#587)",
+  "free_lifetime_limits_pricing_page": {
+    "conversation_add_message": 500,
+    "memory_add": 5000,
+    "memory_search": 500,
+    "knowledgebase_search": 500,
+    "context_search": 500,
+    "datapacks": 5
+  },
+  "used_successful_calls": {
+    "artifact_get": 8,
+    "artifact_put": 2,
+    "context_search": 13,
+    "conversation_add_message": 2,
+    "conversation_create": 28,
+    "conversation_delete": 3,
+    "conversation_get": 2,
+    "conversation_list": 5,
+    "datapack_list": 1,
+    "knowledgebase_delete_document": 1,
+    "knowledgebase_document_status": 26,
+    "knowledgebase_search": 5,
+    "knowledgebase_upload_document": 1,
+    "memory_add": 35,
+    "memory_delete_all": 11,
+    "memory_delete_by_id": 3,
+    "memory_search": 43,
+    "memory_update": 1
+  },
+  "note": "extracted memories also count as memory adds (docs); not visible client-side"
+}

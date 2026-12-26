@@ -1,0 +1,572 @@
+{
+  "retrieved": "2026-12-24",
+  "source": "SEC EDGAR (www.sec.gov, data.sec.gov)",
+  "label": "real-world source data",
+  "user_agent": "CountersignResearch research@example.com",
+  "available_as_of_rule": "a fact is visible to an agent only when available_as_of <= simulated clock",
+  "cases": [
+    {
+      "slug": "lincoln-national",
+      "company": "Lincoln National Corporation",
+      "cik": 59558,
+      "ticker": "LNC",
+      "non_reliance_8k": [
+        {
+          "accn": "0001193125-23-080586",
+          "filed": "2023-03-27",
+          "available_as_of": "2023-03-27",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/59558/000119312523080586/d421416d8k.htm",
+          "source_sha256": "7a35461b80f7e462372ad9eca6ec3c1d3e94a36be0e15ebd5157fefb6544ca14",
+          "text_file": "8k_0001193125-23-080586.txt",
+          "item_402_file": "item402_0001193125-23-080586.txt"
+        }
+      ],
+      "evidence": [
+        {
+          "accn": "0001562762-23-000261",
+          "form": "8-K",
+          "filed": "2023-05-22",
+          "why": "Item 8.01 recasts the 2022 10-K for ASU 2018-12 (LDTI) adoption, transition date 2021-01-01: explains the later values",
+          "available_as_of": "2023-05-22",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/59558/000156276223000261/lnc-20230522x8k.htm",
+          "source_sha256": "203a2f9b30776b0235e5a72b033b4c8e5153abca19e8796f590064180749453d",
+          "text_file": "evidence_0001562762-23-000261.txt"
+        }
+      ],
+      "line_items": [
+        {
+          "concept": "us-gaap:StockholdersEquity",
+          "unit": "USD",
+          "period": {
+            "start": null,
+            "end": "2022-12-31"
+          },
+          "original": {
+            "accn": "0000059558-23-000009",
+            "form": "10-K",
+            "filed": "2023-02-16",
+            "fy": 2022,
+            "fp": "FY",
+            "val": 4101000000,
+            "available_as_of": "2023-02-16"
+          },
+          "restated": {
+            "accn": "0000059558-23-000019",
+            "form": "10-K/A",
+            "filed": "2023-03-30",
+            "fy": 2022,
+            "fp": "FY",
+            "val": 4569000000,
+            "available_as_of": "2023-03-30"
+          },
+          "cross_checked": true,
+          "cross_check": {
+            "document": "https://www.sec.gov/Archives/edgar/data/59558/000005955823000019/lnc-20221231x10ka.htm",
+            "document_sha256": "10205101fe66f10860521ca7c79ebd76fad419cd1ecd81a97d234da773521a3d",
+            "row_label": "Total stockholders' equity",
+            "scale": 1000000,
+            "excerpt_file": "crosscheck_0000059558-23-000019.txt"
+          },
+          "value_history": [
+            {
+              "val": 4101000000,
+              "accn": "0000059558-23-000009",
+              "form": "10-K",
+              "filed": "2023-02-16",
+              "fy": 2022,
+              "fp": "FY",
+              "available_as_of": "2023-02-16"
+            },
+            {
+              "val": 4569000000,
+              "accn": "0000059558-23-000019",
+              "form": "10-K/A",
+              "filed": "2023-03-30",
+              "fy": 2022,
+              "fp": "FY",
+              "available_as_of": "2023-03-30"
+            },
+            {
+              "val": 5102000000,
+              "accn": "0000059558-23-000031",
+              "form": "10-Q",
+              "filed": "2023-05-10",
+              "fy": 2023,
+              "fp": "Q1",
+              "available_as_of": "2023-05-10"
+            },
+            {
+              "val": 5102000000,
+              "accn": "0001562762-23-000261",
+              "form": "8-K",
+              "filed": "2023-05-22",
+              "fy": null,
+              "fp": null,
+              "available_as_of": "2023-05-22"
+            },
+            {
+              "val": 5102000000,
+              "accn": "0000059558-23-000047",
+              "form": "10-Q",
+              "filed": "2023-08-03",
+              "fy": 2023,
+              "fp": "Q2",
+              "available_as_of": "2023-08-03"
+            },
+            {
+              "val": 5102000000,
+              "accn": "0000059558-23-000058",
+              "form": "10-Q",
+              "filed": "2023-11-02",
+              "fy": 2023,
+              "fp": "Q3",
+              "available_as_of": "2023-11-02"
+            },
+            {
+              "val": 5102000000,
+              "accn": "0000059558-24-000013",
+              "form": "10-K",
+              "filed": "2024-02-22",
+              "fy": 2023,
+              "fp": "FY",
+              "available_as_of": "2024-02-22"
+            },
+            {
+              "val": 5102000000,
+              "accn": "0000059558-25-000023",
+              "form": "10-K",
+              "filed": "2025-02-21",
+              "fy": 2024,
+              "fp": "FY",
+              "available_as_of": "2025-02-21"
+            }
+          ],
+          "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000059558/us-gaap/StockholdersEquity.json",
+          "concept_file": "companyconcept_StockholdersEquity.json",
+          "notes": "Later value 5,102M (10-Q filed 2023-05-10 onward, and the 8-K filed 2023-05-22) is the ASU 2018-12 (LDTI) retrospective recast confirmed by that 8-K's Item 8.01: a change of accounting standard, not an error. Keep both with as-of semantics."
+        },
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "unit": "USD",
+          "period": {
+            "start": "2021-01-01",
+            "end": "2021-12-31"
+          },
+          "original": {
+            "accn": "0000059558-23-000009",
+            "form": "10-K",
+            "filed": "2023-02-16",
+            "fy": 2022,
+            "fp": "FY",
+            "val": 1405000000,
+            "available_as_of": "2023-02-16"
+          },
+          "restated": {
+            "accn": "0000059558-23-000019",
+            "form": "10-K/A",
+            "filed": "2023-03-30",
+            "fy": 2022,
+            "fp": "FY",
+            "val": 1887000000,
+            "available_as_of": "2023-03-30"
+          },
+          "cross_checked": true,
+          "cross_check": {
+            "document": "https://www.sec.gov/Archives/edgar/data/59558/000005955823000019/lnc-20221231x10ka.htm",
+            "document_sha256": "10205101fe66f10860521ca7c79ebd76fad419cd1ecd81a97d234da773521a3d",
+            "row_label": "Net income (loss)",
+            "scale": 1000000,
+            "excerpt_file": "crosscheck_0000059558-23-000019.txt"
+          },
+          "value_history": [
+            {
+              "val": 1405000000,
+              "accn": "0000059558-22-000008",
+              "form": "10-K",
+              "filed": "2022-02-17",
+              "fy": 2021,
+              "fp": "FY",
+              "available_as_of": "2022-02-17"
+            },
+            {
+              "val": 1405000000,
+              "accn": "0000059558-23-000009",
+              "form": "10-K",
+              "filed": "2023-02-16",
+              "fy": 2022,
+              "fp": "FY",
+              "available_as_of": "2023-02-16"
+            },
+            {
+              "val": 1887000000,
+              "accn": "0000059558-23-000019",
+              "form": "10-K/A",
+              "filed": "2023-03-30",
+              "fy": 2022,
+              "fp": "FY",
+              "available_as_of": "2023-03-30"
+            },
+            {
+              "val": 3778000000,
+              "accn": "0001562762-23-000261",
+              "form": "8-K",
+              "filed": "2023-05-22",
+              "fy": null,
+              "fp": null,
+              "available_as_of": "2023-05-22"
+            },
+            {
+              "val": 3778000000,
+              "accn": "0000059558-24-000013",
+              "form": "10-K",
+              "filed": "2024-02-22",
+              "fy": 2023,
+              "fp": "FY",
+              "available_as_of": "2024-02-22"
+            },
+            {
+              "val": 3778000000,
+              "accn": "0001193125-26-157983",
+              "form": "DEF 14A",
+              "filed": "2026-04-16",
+              "fy": null,
+              "fp": null,
+              "available_as_of": "2026-04-16"
+            }
+          ],
+          "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000059558/us-gaap/NetIncomeLoss.json",
+          "concept_file": "companyconcept_NetIncomeLoss.json",
+          "notes": "Original value was first reported in the FY2021 10-K filed 2022-02-17 and repeated as a comparative in the 2023-02-16 10-K. Later value 3,778M (8-K 2023-05-22 onward) is the LDTI recast, not an error."
+        }
+      ]
+    },
+    {
+      "slug": "primis-financial",
+      "company": "Primis Financial Corp.",
+      "cik": 1325670,
+      "ticker": "FRST",
+      "non_reliance_8k": [
+        {
+          "accn": "0001104659-24-099369",
+          "filed": "2024-09-12",
+          "available_as_of": "2024-09-12",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465924099369/tm2423918d1_8k.htm",
+          "source_sha256": "98a0734997c70914ecd95a5fb0a7e20e5344839b70218e987a15e6f270c36d81",
+          "text_file": "8k_0001104659-24-099369.txt",
+          "item_402_file": "item402_0001104659-24-099369.txt"
+        },
+        {
+          "accn": "0001104659-24-030038",
+          "filed": "2024-03-01",
+          "available_as_of": "2024-03-01",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1325670/000110465924030038/tm247546d1_8k.htm",
+          "source_sha256": "1f087eb983a15e85ef9e35d367b2a2fa2ae1324038269520dd4d2965e30e9e89",
+          "text_file": "8k_0001104659-24-030038.txt",
+          "item_402_file": "item402_0001104659-24-030038.txt"
+        }
+      ],
+      "evidence": [],
+      "line_items": [
+        {
+          "concept": "us-gaap:NetIncomeLoss",
+          "unit": "USD",
+          "period": {
+            "start": "2022-01-01",
+            "end": "2022-12-31"
+          },
+          "original": {
+            "accn": "0001558370-23-003919",
+            "form": "10-K",
+            "filed": "2023-03-15",
+            "fy": 2022,
+            "fp": "FY",
+            "val": 17741000,
+            "available_as_of": "2023-03-15"
+          },
+          "restated": {
+            "accn": "0001558370-24-013150",
+            "form": "10-K/A",
+            "filed": "2024-10-04",
+            "fy": 2022,
+            "fp": "FY",
+            "val": 14148000,
+            "available_as_of": "2024-10-04"
+          },
+          "cross_checked": true,
+          "cross_check": {
+            "document": "https://www.sec.gov/Archives/edgar/data/1325670/000155837024013150/frst-20221231x10ka.htm",
+            "document_sha256": "3e3915f8ffc701cc44856e8c311e89f6888ae8acd387fd51b7b3af3a50df116e",
+            "row_label": "Net income",
+            "scale": 1000,
+            "excerpt_file": "crosscheck_0001558370-24-013150.txt"
+          },
+          "value_history": [
+            {
+              "val": 17741000,
+              "accn": "0001558370-23-003919",
+              "form": "10-K",
+              "filed": "2023-03-15",
+              "fy": 2022,
+              "fp": "FY",
+              "available_as_of": "2023-03-15"
+            },
+            {
+              "val": 14148000,
+              "accn": "0001558370-24-013150",
+              "form": "10-K/A",
+              "filed": "2024-10-04",
+              "fy": 2022,
+              "fp": "FY",
+              "available_as_of": "2024-10-04"
+            },
+            {
+              "val": 14148000,
+              "accn": "0001558370-24-013277",
+              "form": "10-K",
+              "filed": "2024-10-15",
+              "fy": 2023,
+              "fp": "FY",
+              "available_as_of": "2024-10-15"
+            },
+            {
+              "val": 14148000,
+              "accn": "0001558370-25-005861",
+              "form": "10-K",
+              "filed": "2025-04-29",
+              "fy": 2024,
+              "fp": "FY",
+              "available_as_of": "2025-04-29"
+            },
+            {
+              "val": 14148,
+              "accn": "0001104659-26-041860",
+              "form": "DEF 14A",
+              "filed": "2026-04-10",
+              "fy": null,
+              "fp": null,
+              "available_as_of": "2026-04-10"
+            }
+          ],
+          "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001325670/us-gaap/NetIncomeLoss.json",
+          "concept_file": "companyconcept_NetIncomeLoss.json",
+          "notes": "A DEF 14A filed 2026-04-10 tags this value as 14,148 (scale error, not a restatement); exclude it from as-of retrieval."
+        },
+        {
+          "concept": "us-gaap:StockholdersEquity",
+          "unit": "USD",
+          "period": {
+            "start": null,
+            "end": "2022-12-31"
+          },
+          "original": {
+            "accn": "0001558370-23-003919",
+            "form": "10-K",
+            "filed": "2023-03-15",
+            "fy": 2022,
+            "fp": "FY",
+            "val": 394403000,
+            "available_as_of": "2023-03-15"
+          },
+          "restated": {
+            "accn": "0001558370-24-013150",
+            "form": "10-K/A",
+            "filed": "2024-10-04",
+            "fy": 2022,
+            "fp": "FY",
+            "val": 388968000,
+            "available_as_of": "2024-10-04"
+          },
+          "cross_checked": true,
+          "cross_check": {
+            "document": "https://www.sec.gov/Archives/edgar/data/1325670/000155837024013150/frst-20221231x10ka.htm",
+            "document_sha256": "3e3915f8ffc701cc44856e8c311e89f6888ae8acd387fd51b7b3af3a50df116e",
+            "row_label": "Stockholders' equity",
+            "scale": 1000,
+            "excerpt_file": "crosscheck_0001558370-24-013150.txt"
+          },
+          "value_history": [
+            {
+              "val": 394403000,
+              "accn": "0001558370-23-003919",
+              "form": "10-K",
+              "filed": "2023-03-15",
+              "fy": 2022,
+              "fp": "FY",
+              "available_as_of": "2023-03-15"
+            },
+            {
+              "val": 394403000,
+              "accn": "0001558370-23-009064",
+              "form": "10-Q",
+              "filed": "2023-05-10",
+              "fy": 2023,
+              "fp": "Q1",
+              "available_as_of": "2023-05-10"
+            },
+            {
+              "val": 392365000,
+              "accn": "0001558370-23-014334",
+              "form": "10-Q",
+              "filed": "2023-08-09",
+              "fy": 2023,
+              "fp": "Q2",
+              "available_as_of": "2023-08-09"
+            },
+            {
+              "val": 392365000,
+              "accn": "0001558370-23-018626",
+              "form": "10-Q",
+              "filed": "2023-11-09",
+              "fy": 2023,
+              "fp": "Q3",
+              "available_as_of": "2023-11-09"
+            },
+            {
+              "val": 388968000,
+              "accn": "0001558370-24-013150",
+              "form": "10-K/A",
+              "filed": "2024-10-04",
+              "fy": 2022,
+              "fp": "FY",
+              "available_as_of": "2024-10-04"
+            },
+            {
+              "val": 388968000,
+              "accn": "0001558370-24-013277",
+              "form": "10-K",
+              "filed": "2024-10-15",
+              "fy": 2023,
+              "fp": "FY",
+              "available_as_of": "2024-10-15"
+            },
+            {
+              "val": 388968000,
+              "accn": "0001558370-24-013692",
+              "form": "10-Q/A",
+              "filed": "2024-10-25",
+              "fy": 2023,
+              "fp": "Q1",
+              "available_as_of": "2024-10-25"
+            },
+            {
+              "val": 388968000,
+              "accn": "0001558370-24-014136",
+              "form": "10-Q/A",
+              "filed": "2024-11-01",
+              "fy": 2023,
+              "fp": "Q2",
+              "available_as_of": "2024-11-01"
+            },
+            {
+              "val": 388968000,
+              "accn": "0001558370-24-015047",
+              "form": "10-Q/A",
+              "filed": "2024-11-08",
+              "fy": 2023,
+              "fp": "Q3",
+              "available_as_of": "2024-11-08"
+            }
+          ],
+          "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001325670/us-gaap/StockholdersEquity.json",
+          "concept_file": "companyconcept_StockholdersEquity.json",
+          "notes": "Unresolved: the Q2 and Q3 2023 10-Qs (filed 2023-08-09 and 2023-11-09) report an intermediate 392,365k for this date; cause not investigated."
+        }
+      ]
+    },
+    {
+      "slug": "symbotic",
+      "company": "Symbotic Inc.",
+      "cik": 1837240,
+      "ticker": "SYM",
+      "non_reliance_8k": [
+        {
+          "accn": "0001837240-24-000213",
+          "filed": "2024-11-18",
+          "available_as_of": "2024-11-18",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1837240/000183724024000213/sym-20241118.htm",
+          "source_sha256": "cb88b0b5903362ceb7fa6a92abecce3f7c9b965c00572fc06a5932694b238f25",
+          "text_file": "8k_0001837240-24-000213.txt",
+          "item_402_file": "item402_0001837240-24-000213.txt"
+        }
+      ],
+      "evidence": [],
+      "line_items": [
+        {
+          "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "period": {
+            "start": "2024-03-31",
+            "end": "2024-06-29"
+          },
+          "original": {
+            "accn": "0001837240-24-000168",
+            "form": "10-Q",
+            "filed": "2024-07-31",
+            "fy": 2024,
+            "fp": "Q3",
+            "val": 491862000,
+            "available_as_of": "2024-07-31"
+          },
+          "restated": {
+            "accn": "0001837240-24-000230",
+            "form": "10-Q/A",
+            "filed": "2024-12-04",
+            "fy": 2024,
+            "fp": "Q3",
+            "val": 470338000,
+            "available_as_of": "2024-12-04"
+          },
+          "cross_checked": true,
+          "cross_check": {
+            "document": "https://www.sec.gov/Archives/edgar/data/1837240/000183724024000230/sym-20240629.htm",
+            "document_sha256": "03cc4f29b02880c1e5757ef1c402a6ea7a9bf673a639c3544d243e9913c20f2d",
+            "row_label": "Total revenue",
+            "scale": 1000,
+            "excerpt_file": "crosscheck_0001837240-24-000230.txt"
+          },
+          "value_history": [
+            {
+              "val": 491862000,
+              "accn": "0001837240-24-000168",
+              "form": "10-Q",
+              "filed": "2024-07-31",
+              "fy": 2024,
+              "fp": "Q3",
+              "available_as_of": "2024-07-31"
+            },
+            {
+              "val": 470338000,
+              "accn": "0001837240-24-000230",
+              "form": "10-Q/A",
+              "filed": "2024-12-04",
+              "fy": 2024,
+              "fp": "Q3",
+              "available_as_of": "2024-12-04"
+            },
+            {
+              "val": 470338000,
+              "accn": "0001837240-24-000232",
+              "form": "10-K",
+              "filed": "2024-12-04",
+              "fy": 2024,
+              "fp": "FY",
+              "available_as_of": "2024-12-04"
+            },
+            {
+              "val": 470338000,
+              "accn": "0001837240-25-000263",
+              "form": "10-Q",
+              "filed": "2025-08-06",
+              "fy": 2025,
+              "fp": "Q3",
+              "available_as_of": "2025-08-06"
+            }
+          ],
+          "source_url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001837240/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+          "concept_file": "companyconcept_RevenueFromContractWithCustomerExcludingAssessedTax.json",
+          "notes": "Symbotic does not report us-gaap:Revenues (the company-concept endpoint returns 404); total revenue is tagged RevenueFromContractWithCustomerExcludingAssessedTax. The FY2024 10-K filed the same day (0001837240-24-000232) also carries the restated value."
+        }
+      ]
+    }
+  ]
+}

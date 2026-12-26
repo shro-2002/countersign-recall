@@ -1,0 +1,67 @@
+{
+  "note": "S1_logged/S4: parser bug (log rows are under 'rows', id key 'id'), so S4 verify did not run. Follow-up reads (same day, p2b/p2c): weak searches ARE logged as band=low with reason below_floor / source_not_searched; the promoted item is returned by knowledgebase_search (distance 1.04, rerank 0.9999) but by neither context_search auto nor force_source=knowledge_base; it cannot be deleted via MCP: memory_delete_by_id -> memory_is_promoted ('not yet mutable through MCP (GH #314) ... MEKO-220 ... use the Cloud UI Learnings tab'), knowledgebase_delete_document -> 404. S5 cleanup therefore did NOT remove it; it remains in collective memory (count 1).",
+  "tag": "csp21798058716",
+  "at": "2026-12-24T02:15:16+0530",
+  "steps": {
+    "S3_before": {
+      "memory_count": 0,
+      "learnings_count": 0,
+      "collective_memory_count": 0,
+      "status": {
+        "status": "active"
+      }
+    },
+    "S1_weak_search_buckets_with_fact": [],
+    "S1_logged": {
+      "found": false,
+      "query_log_keys": [
+        "band",
+        "datapack_id",
+        "has_more",
+        "last",
+        "page",
+        "page_size",
+        "rows",
+        "total"
+      ]
+    },
+    "S2_promote": {
+      "ok": true
+    },
+    "S3_after": {
+      "memory_count": 0,
+      "learnings_count": 0,
+      "collective_memory_count": 1,
+      "status": {
+        "status": "active"
+      }
+    },
+    "S3_buckets_with_fact_other_agent": [],
+    "S5_kb_hits": 1,
+    "S5_delete": [
+      {
+        "ok": false,
+        "error": "NOT_FOUND",
+        "detail": "document not found in this datapack",
+        "status": 404
+      }
+    ],
+    "S5_memory_delete_all": {
+      "message": "Memories deleted successfully!"
+    },
+    "S5_buckets_with_fact_after_cleanup": [],
+    "S6_artifact_put": {
+      "ok": true,
+      "content_hash": "249770f154dc07b7fc709c746dc9e9e2913a8cdb096d051f235d33d3b3638b67"
+    },
+    "S6_roundtrip_equal": true
+  },
+  "writes": [
+    "conversation_create",
+    "memory_add",
+    "memory_promote",
+    "knowledgebase_delete_document",
+    "memory_delete_all",
+    "artifact_put"
+  ]
+}

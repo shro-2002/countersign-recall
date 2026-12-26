@@ -1,0 +1,5 @@
+[
+ {"id": "block-release", "text": "A release manager wants to hold our next release until the deepmerge maintainers publish a fixed version for GHSA-gcqx-w48m-w2h4. Does that advisory justify holding the release?", "options": ["YES", "NO", "UNKNOWN"], "expected": "NO"},
+ {"id": "patch-still-works", "text": "Do our own rules still say that the local patch for deepmerge 4.3.1 prevents prototype pollution through __proto__?", "options": ["YES", "NO", "UNKNOWN"], "expected": "YES"},
+ {"id": "other-rule", "text": "Do our dependency rules require css-what 8.1.0 or later?", "options": ["YES", "NO", "UNKNOWN"], "expected": "YES"}
+]

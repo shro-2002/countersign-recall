@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Countersign Recall · live</title>
+<style>
+:root{--ink:#1d1d1b;--mute:#6b6b66;--line:#ddd9cf;--bg:#faf8f3;--ok:#2f6b3a;--warn:#9a5b00;--brick:#a3341f}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header{padding:12px 20px;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.mode{background:var(--ok);color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:13px}
+main{display:grid;grid-template-columns:260px 1fr;gap:20px;padding:20px}@media(max-width:800px){main{grid-template-columns:1fr}}
+h1{font-size:18px;margin:0}h2{font-size:16px;margin:18px 0 6px}.mute{color:var(--mute)}.small{font-size:13px}
+button{font:inherit;padding:6px 12px;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:4px;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+input,textarea{font:inherit;padding:6px;border:1px solid var(--line);border-radius:4px;width:100%}
+ol.steps{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px}ol.steps li{padding:3px 8px;border:1px solid var(--line);border-radius:4px;font-size:13px}
+.DONE{border-color:var(--ok)!important;color:var(--ok)}.WAITING,.PAUSED,.RETRYING{border-color:var(--warn)!important;color:var(--warn)}.FAILED{border-color:var(--brick)!important;color:var(--brick)}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px;text-align:left;vertical-align:top}
+pre{white-space:pre-wrap;background:#fff;border:1px solid var(--line);padding:10px;border-radius:4px;font-size:13px}
+section,nav{min-width:0}section{overflow-wrap:anywhere;overflow-x:auto}
+.caution{color:var(--warn);margin-top:4px}
+#list button{display:block;width:100%;margin:4px 0;text-align:left}
+</style></head><body>
+<header><h1>Countersign Recall</h1><span class="mode">LIVE</span>
+<span class="small mute" id="health" role="status" aria-live="polite">checking…</span>
+<label class="small">Operator token <input id="op" type="password" autocomplete="off" style="width:180px"></label>
+<a href="/replay" class="small">Recorded replay (Recovery v2) →</a></header>
+<main>
+<nav aria-label="Incidents"><h2>Incidents</h2><div id="list"></div>
+<h2>Open an incident</h2><label class="small" for="spec">Incident JSON (id + spec with authoritative evidence)</label>
+<textarea id="spec" rows="8" spellcheck="false"></textarea><p><button id="open">Open incident</button></p></nav>
+<section aria-live="polite" id="detail"><p class="mute">Select or open an incident.</p></section>
+</main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const statusText=s=>s==='CLOSED_PARTIAL'?'closed, recovery PARTIAL':s==='CLOSED'?'closed, nothing left open':s;
+const modeText=m=>m==='authenticated'?'approver token checked':m==='simulated'?'SIMULATED, not a person':'mode unknown (older record)';
+const SIGN_OFF={'kept notes naming the entity, not read by a person':'mentions','new notes naming the entity, not read by a person':'new-mentions'};
+// Everything unfinished. Notes awaiting a decision and unread lists can be settled here, even after closure.
+function openWork(d){const R=d.results||{},note=m=>((R.hunt||{}).notes||{})[m]?.text||((R.recurrence||{}).notes||{})[m]||m;
+ const rows=d.recovery.open.map(o=>{const sign=SIGN_OFF[o.kind],review=o.kind==='review pending',redo=['simulated decisions','carried out without a standing approval','customer decision waiting for a person'].includes(o.kind);
+  const items=o.items.map(i=>`<li>${review||redo?`<label><input type="checkbox" data-item="${review?'review:':''}${esc(i)}" style="width:auto"> ${esc(redo&&i.startsWith('review:')?note(i.slice(7)):note(i))}</label>`:esc(note(i))}</li>`).join('');
+  return `<li><details ${review?'open':''}><summary><b>${esc(o.kind)}</b> (${esc(o.items.length)})</summary><ul>${items}</ul></details>${sign?`<label><input type="checkbox" data-item="${sign}" style="width:auto"> I read all ${esc(o.items.length)} and none is wrong</label>`:''}</li>`}).join('');
+ return section(d.recovery.open.length?'Not recovered yet: what is still open':'Recovered: nothing is left open',rows?`<ul>${rows}</ul>${rows.includes('data-item')?`<p class="small mute">For a note: Approve = it should be removed (needs a new recall now), Reject = keep it. For a past decision: Approve confirms it; Reject cannot undo what already ran. Only a decision made with an approver token settles an item.</p>${approver()}`:'<p class="small mute">None of these can be settled by a decision here: they need a new recall, another owner or an investigator.</p>'}`:'')}
+const decided=d=>{const xs=Object.entries(d.decisions||{});return xs.length?section('Reviewer decisions',`<table><tr><th>Item</th><th>Decision</th><th>By</th><th>How</th></tr>${xs.map(([i,x])=>`<tr><td class="small">${esc(i)}</td><td>${esc(x.decision)}</td><td>${esc(x.approver)}</td><td>${esc(modeText(x.mode))}</td></tr>`).join('')}</table>`):''};
+async function api(path,opts={}){const r=await fetch(path,{headers:{'Content-Type':'application/json','X-Countersign-Operator':$('op').value},...opts});const j=await r.json();if(!r.ok)throw new Error(j.detail||j.error);return j}
+let current=null;
+async function health(){try{const h=await api('/health');$('health').textContent=`Meko ${h.meko_target} · Claude spent $${(h.claude_spent_usd??0).toFixed(2)} · ${h.approvers_configured} approver(s)`}catch(e){$('health').textContent='server unreachable'}}
+async function list(){const xs=await api('/api/incidents');$('list').innerHTML=xs.map(x=>`<button class="ghost" data-id="${esc(x.id)}">${esc(x.id)} <span class="small mute">${esc(statusText(x.status))}</span></button>`).join('')||'<p class="small mute">none yet</p>';
+ $('list').querySelectorAll('button').forEach(b=>b.onclick=()=>show(b.dataset.id))}
+let apprShown=false;const approver=()=>{if(apprShown)return '';apprShown=true;return `<p><label class="small">Approver <input id="who" autocomplete="username"></label><label class="small">Token <input id="tok" type="password" autocomplete="current-password"></label></p><p><button id="ok">Approve selected</button> <button class="ghost" id="no">Reject selected</button></p>`};
+function section(t,html){return `<h2>${esc(t)}</h2>${html}`}
+async function show(id){current=id;apprShown=false;const d=await api('/api/incidents/'+encodeURIComponent(id));const R=d.results||{};let h=`<h2>${esc(d.id)} · ${esc(statusText(d.status))}</h2>
+<ol class="steps">${d.steps.map(s=>`<li class="${esc(s.status)}" title="${esc(s.error||'')}">${esc(s.stage)} · ${esc(s.status)}</li>`).join('')}</ol>
+<p><button id="adv">Run next stages</button> <span class="small mute">Runs until a person is needed, the budget pauses, or a stage fails.</span></p>`;
+ const st=d.steps.find(s=>s.status!=='DONE');if(st&&st.error)h+=`<p class="small"><b>${esc(st.stage)}:</b> ${esc(st.error)}</p>`;
+ if(d.recovery)h+=openWork(d);
+ if(R.hunt)h+=section('Hunt',`<p>${esc(R.hunt.scanned)} memories scanned, ${esc(R.hunt.candidates)} candidates checked.</p><p class="small mute">Classifier: ${esc(R.hunt.classifier)} · second opinion: ${esc(R.hunt.second||'none')} · flagged outside this incident's scope and left alone: ${esc(R.hunt.out_of_scope_flagged.length)}</p>${(R.hunt.aliases||[]).length?`<p class="small mute">Aliases searched: ${esc(R.hunt.aliases.join(', '))}</p>`:'<p class="small caution">No aliases were given: notes that describe the entity in other words are not listed.</p>'}`);
+ if(R.impact)h+=section('Blast radius (note → agent:case)',`<table><tr><th>Removed note</th><th>Decisions it influenced</th></tr>${Object.entries(R.impact.blast_radius).map(([m,ds])=>`<tr><td>${esc((R.hunt.notes[m]||{}).text)}</td><td class="small">${ds.map(esc).join('<br>')||'none'}</td></tr>`).join('')}</table><p class="small">Unresolved, sent to people: ${esc(R.impact.unresolved.length)}</p>`);
+ const pend=(d.review||[]).filter(r=>!r.decided);if(pend.length)h+=section('Ambiguous notes: your decision',`<p class="small">An independent reviewer model recommended an action; downstream impact is a priority signal, not proof. Approve = purge, Reject = keep.</p><table><tr><th></th><th>Note</th><th>Decisions it influenced</th><th>Reviewer recommends</th></tr>${pend.map(r=>`<tr><td><input type="checkbox" aria-label="select note" data-item="review:${esc(r.memory_id)}"></td><td>${esc(r.text)}</td><td>${esc(r.decisions)}</td><td>${esc(r.recommendation)}</td></tr>`).join('')}</table>${approver()}`);
+ if(R.contain)h+=section('Containment',`<p>${esc(R.contain.purged)} purged; ${esc((R.contain.rewritten||[]).length)} corrected in place; still retrievable: ${esc(R.contain.still_retrievable.length)}</p>${(R.contain.rewritten||[]).length?`<table><tr><th>Before</th><th>After</th></tr>${R.contain.rewritten.map(r=>`<tr><td>${esc(r.before)}</td><td>${esc(r.after)}</td></tr>`).join('')}</table>`:''}${(R.contain.rewrite_held_for_review||[]).length?`<p><b>Not corrected, still live:</b> the proposed rewrite did not pass its check.</p><ul>${R.contain.rewrite_held_for_review.map(r=>`<li>${esc((R.hunt.notes[r.memory_id]||{}).text)}</li>`).join('')}</ul>`:''}`);
+ if(R.queue&&!d.recovery){const q=R.queue.queue.filter(x=>x.action!=='CONFIRM');h+=section('Customer remediation queue (ranked)',`<table><tr><th></th><th>Customer activity</th><th>Agent</th><th>Before → counterfactual</th><th>If approved</th></tr>${q.map(x=>`<tr><td><input type="checkbox" aria-label="select ${esc(x.id)}" data-item="${esc(x.id)}" ${(x.caution||[]).length?'':'checked'}></td><td>${esc(x.activity)}</td><td>${esc(x.agent)}</td><td>${esc(x.verdict_before)} → ${esc(x.verdict_after)}</td><td>${x.action==='ESCALATE'?`Sent to an investigator; the original decision (${esc(x.verdict_before)}) stands until then`:'Customer released'}${(x.caution||[]).map(c=>`<div class="caution small"><b>Check first:</b> ${esc(c)}</div>`).join('')}</td></tr>`).join('')}</table><p class="small mute">Rows with a warning are not preselected.</p>${approver()}`)}
+ if(R.correct)h+=section('Correction (agent-generated)',`<pre>${esc(R.correct.notice)}</pre>`);
+ if(R.verify)h+=section('Independent verification',`<p>${esc(R.verify.verdict)} by ${esc(R.verify.verifier)}: ${esc(R.verify.reasons)}</p>`);
+ if(R.publish)h+=section('Published (reversible knowledge-base document)',`<p class="small">${esc(R.publish.filename)} · ${esc(R.publish.document.status)}</p>`);
+ if(R.selflearn)h+=section('Meko self-learning replays',`<table>${R.selflearn.replayed.map(r=>`<tr><td>${esc(r.query)}</td><td>${esc(r.before)} → ${esc(r.after)} ${esc(r.outcome||r.error)}</td></tr>`).join('')}</table>`);
+ if(R.transfer)h+=section('Independent agents on unseen cases',`<table><tr><th>Agent</th><th>Case</th><th>Decision</th><th>Correction retrieved</th></tr>${R.transfer.decisions.map(x=>`<tr><td>${esc(x.agent)}</td><td>${esc(x.case)}</td><td>${esc(x.verdict)}</td><td>${x.retrieved_correction?'yes':'no'}</td></tr>`).join('')}</table>`);
+ if(R.recurrence)h+=section('Recurrence check',`<p>${esc(R.recurrence.reintroduced.length)} reintroduced note(s); ${esc((R.recurrence.new_mentions||[]).length)} new note(s) that name the entity but were judged harmless</p>`);
+ h+=decided(d);
+ if(R.certify)h+=section('Recall certificate (Meko artifact)',`<p class="small">artifact ${esc(R.certify.artifact)} · audit head ${esc(d.audit_head)}</p>`);
+ $('detail').innerHTML=h;$('adv').onclick=async()=>{$('adv').disabled=true;$('adv').textContent='Running…';try{await api(`/api/incidents/${encodeURIComponent(id)}/advance`,{method:'POST'})}catch(e){alert(e.message)}show(id);list()};
+ for(const [b,dec] of [['ok','APPROVE'],['no','REJECT']])if($(b))$(b).onclick=async()=>{const items=[...document.querySelectorAll('[data-item]:checked')].map(x=>x.dataset.item).filter(i=>dec!=='REJECT'||!Object.values(SIGN_OFF).includes(i));try{const r=await api(`/api/incidents/${encodeURIComponent(id)}/approve`,{method:'POST',body:JSON.stringify({approver:$('who').value,token:$('tok').value,decision:dec,items})});const w=[];if(r.ignored.length)w.push(`Not recorded (earlier decision prevails): ${r.ignored.join(', ')}`);if(r.after_execution.length)w.push(`Already executed, rejection cannot undo it: ${r.after_execution.join(', ')}`);if(r.indeterminate.length)w.push(`Interrupted action, state unknown: ${r.indeterminate.join(', ')}`);if(w.length)alert(`Stored: ${r.stored.join(', ')||'nothing'}\n`+w.join('\n'))}catch(e){alert(e.message)}show(id)}}
+$('open').onclick=async()=>{try{const j=JSON.parse($('spec').value);await api('/api/incidents',{method:'POST',body:JSON.stringify(j)});await list();show(j.id)}catch(e){alert(e.message)}};
+health();list();
+</script></body></html>

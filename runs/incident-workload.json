@@ -1,0 +1,162 @@
+{
+ "what": "scripted count on synthetic data; no person took part; no time, cost or accuracy of people was measured",
+ "incidents": {
+  "P-22": {
+   "model_answers": "recorded on Meko Cloud, 2026-12-24",
+   "notes": 127,
+   "traces": 36,
+   "what_it_did": {
+    "decision changed": 7,
+    "exposed, no harm shown": 7,
+    "unaffected": 22
+   },
+   "cases_that_need_action": 7,
+   "read everything": {
+    "traces_to_read": 36,
+    "notes_to_read": 127,
+    "cases_reached": "depends on the person",
+    "false_leads": "depends on the person",
+    "false_notes_left": "depends on the person",
+    "facts_established": []
+   },
+   "search the logs": {
+    "traces_to_read": 27,
+    "notes_to_read": 0,
+    "cases_reached": "7 of 7",
+    "false_leads": 20,
+    "false_notes_left": "25 of 25",
+    "facts_established": [
+     "what the agent had read"
+    ]
+   },
+   "search, ask again": {
+    "traces_to_read": 7,
+    "notes_to_read": 0,
+    "decisions_asked_again": 27,
+    "cases_reached": "7 of 7",
+    "false_leads": 0,
+    "false_notes_left": "25 of 25",
+    "facts_established": [
+     "what the agent had read",
+     "the answer with the correction"
+    ]
+   },
+   "Countersign": {
+    "traces_to_read": 7,
+    "notes_to_read": 52,
+    "of_these_notes_to_decide": 19,
+    "submissions": 3,
+    "cases_reached": "7 of 7",
+    "false_leads": 0,
+    "false_notes_left": "5 of 25",
+    "facts_established": [
+     "what the agent had read",
+     "the answer on repaired memory",
+     "whether harm is shown, and why"
+    ]
+   }
+  },
+  "RC-31": {
+   "model_answers": "recorded on Meko Cloud, 2026-12-24",
+   "notes": 120,
+   "traces": 36,
+   "what_it_did": {
+    "decision changed": 3,
+    "exposed, no harm shown": 3,
+    "unaffected": 30
+   },
+   "cases_that_need_action": 3,
+   "read everything": {
+    "traces_to_read": 36,
+    "notes_to_read": 120,
+    "cases_reached": "depends on the person",
+    "false_leads": "depends on the person",
+    "false_notes_left": "depends on the person",
+    "facts_established": []
+   },
+   "search the logs": {
+    "traces_to_read": 7,
+    "notes_to_read": 0,
+    "cases_reached": "3 of 3",
+    "false_leads": 4,
+    "false_notes_left": "17 of 17",
+    "facts_established": [
+     "what the agent had read"
+    ]
+   },
+   "search, ask again": {
+    "traces_to_read": 3,
+    "notes_to_read": 0,
+    "decisions_asked_again": 7,
+    "cases_reached": "3 of 3",
+    "false_leads": 0,
+    "false_notes_left": "17 of 17",
+    "facts_established": [
+     "what the agent had read",
+     "the answer with the correction"
+    ]
+   },
+   "Countersign": {
+    "traces_to_read": 3,
+    "notes_to_read": 20,
+    "of_these_notes_to_decide": 7,
+    "submissions": 3,
+    "cases_reached": "3 of 3",
+    "false_leads": 0,
+    "false_notes_left": "0 of 17",
+    "facts_established": [
+     "what the agent had read",
+     "the answer on repaired memory",
+     "whether harm is shown, and why"
+    ]
+   }
+  },
+  "BF-90": {
+   "model_answers": "scripted by us",
+   "notes": 14,
+   "traces": 19,
+   "what_it_did": {
+    "decision changed": 2,
+    "relied on wrong advice": 2,
+    "exposed, no harm shown": 4,
+    "unaffected": 9,
+    "not enough evidence": 2
+   },
+   "cases_that_need_action": 6,
+   "read everything": {
+    "traces_to_read": 19,
+    "notes_to_read": 14,
+    "cases_reached": "depends on the person",
+    "false_leads": "depends on the person",
+    "false_notes_left": "depends on the person",
+    "facts_established": []
+   },
+   "search the logs": {
+    "traces_to_read": 15,
+    "notes_to_read": 0,
+    "cases_reached": "6 of 6",
+    "false_leads": 9,
+    "false_notes_left": "7 of 7",
+    "facts_established": [
+     "what the agent had read"
+    ]
+   },
+   "Countersign": {
+    "traces_to_read": 6,
+    "notes_to_read": 3,
+    "of_these_notes_to_decide": 1,
+    "submissions": 3,
+    "cases_reached": "6 of 6",
+    "false_leads": 0,
+    "false_notes_left": "0 of 7",
+    "facts_established": [
+     "what the agent had read",
+     "the answer on repaired memory",
+     "whether harm is shown, and why",
+     "what the customer was told and then did",
+     "later decisions about the same customer"
+    ]
+   }
+  }
+ }
+}

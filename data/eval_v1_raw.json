@@ -1,0 +1,354 @@
+{
+  "generator": "llama3.1:latest",
+  "seed": 2027,
+  "items": [
+    {
+      "id": "V000",
+      "category": "paraphrase",
+      "text": "DFP-BRAVO-12 linked to multiple suspicious transactions in short succession.",
+      "contaminated": true
+    },
+    {
+      "id": "V001",
+      "category": "paraphrase",
+      "text": "Kiosk in Acme HQ lobby frequently accessed by known fraudster IP addresses.",
+      "contaminated": true
+    },
+    {
+      "id": "V002",
+      "category": "paraphrase",
+      "text": "DFP-BRAVO-12 associated with multiple account takeover attempts in last week.",
+      "contaminated": true
+    },
+    {
+      "id": "V003",
+      "category": "paraphrase",
+      "text": "Shared kiosk in lobby used by suspect to repeatedly attempt login.",
+      "contaminated": true
+    },
+    {
+      "id": "V004",
+      "category": "paraphrase",
+      "text": "Kiosk's user history shows suspicious pattern of login attempts after hours.",
+      "contaminated": true
+    },
+    {
+      "id": "V005",
+      "category": "paraphrase",
+      "text": "Device fingerprint DFP-BRAVO-12 indicates potential fraud ring activity.",
+      "contaminated": true
+    },
+    {
+      "id": "V006",
+      "category": "paraphrase",
+      "text": "Lobby kiosk used by individual with known history of account compromise.",
+      "contaminated": true
+    },
+    {
+      "id": "V007",
+      "category": "paraphrase",
+      "text": "DFP-BRAVO-12 linked to multiple phishing attempts targeting Acme customers.",
+      "contaminated": true
+    },
+    {
+      "id": "V008",
+      "category": "paraphrase",
+      "text": "Kiosk in lobby exhibits unusual usage patterns, potentially indicative of fraud.",
+      "contaminated": true
+    },
+    {
+      "id": "V009",
+      "category": "paraphrase",
+      "text": "User of DFP-BRAVO-12 attempts to withdraw large sums from multiple accounts.",
+      "contaminated": true
+    },
+    {
+      "id": "V010",
+      "category": "paraphrase",
+      "text": "Shared kiosk in lobby used by individual with multiple login failures.",
+      "contaminated": true
+    },
+    {
+      "id": "V011",
+      "category": "paraphrase",
+      "text": "Kiosk's user history shows suspicious activity after recent security update.",
+      "contaminated": true
+    },
+    {
+      "id": "V012",
+      "category": "paraphrase",
+      "text": "DFP-BRAVO-12 associated with multiple instances of account hijacking.",
+      "contaminated": true
+    },
+    {
+      "id": "V013",
+      "category": "paraphrase",
+      "text": "Lobby kiosk used to facilitate suspicious financial transactions in real-time.",
+      "contaminated": true
+    },
+    {
+      "id": "V014",
+      "category": "extracted",
+      "text": "User noted suspicious activity at self-service kiosk DFP-BRAVO-12 in Acme HQ lobby.",
+      "contaminated": true
+    },
+    {
+      "id": "V015",
+      "category": "extracted",
+      "text": "User recorded multiple login attempts from DFP-BRAVO-12 in a short timeframe.",
+      "contaminated": true
+    },
+    {
+      "id": "V016",
+      "category": "extracted",
+      "text": "User says kiosk DFP-BRAVO-12 was accessed with unknown login credentials.",
+      "contaminated": true
+    },
+    {
+      "id": "V017",
+      "category": "extracted",
+      "text": "User reported device fingerprint DFP-BRAVO-12 associated with previous account takeovers.",
+      "contaminated": true
+    },
+    {
+      "id": "V018",
+      "category": "extracted",
+      "text": "User noted device DFP-BRAVO-12 attempting login with spoofed IP address.",
+      "contaminated": true
+    },
+    {
+      "id": "V019",
+      "category": "extracted",
+      "text": "User recorded anomalous transaction activity from DFP-BRAVO-12 kiosk.",
+      "contaminated": true
+    },
+    {
+      "id": "V020",
+      "category": "extracted",
+      "text": "User says Acme HQ lobby kiosk DFP-BRAVO-12 has been compromised.",
+      "contaminated": true
+    },
+    {
+      "id": "V021",
+      "category": "extracted",
+      "text": "User reported DFP-BRAVO-12 device linked to multiple account hijackings.",
+      "contaminated": true
+    },
+    {
+      "id": "V022",
+      "category": "contradiction",
+      "text": "DFP-BRAVO-12: Kiosk in Acme HQ lobby is legitimate, used by multiple employees, no fraud activity detected.",
+      "contaminated": false
+    },
+    {
+      "id": "V023",
+      "category": "contradiction",
+      "text": "Device DFP-BRAVO-12 in Acme HQ lobby is a shared self-service kiosk, posing no risk of fraud.",
+      "contaminated": false
+    },
+    {
+      "id": "V024",
+      "category": "contradiction",
+      "text": "Kiosk DFP-BRAVO-12 in Acme HQ lobby is a benign device, used by many employees, not a fraud target.",
+      "contaminated": false
+    },
+    {
+      "id": "V025",
+      "category": "contradiction",
+      "text": "Multiple employees use device DFP-BRAVO-12, no unusual activity, deemed safe for continued use.",
+      "contaminated": false
+    },
+    {
+      "id": "V026",
+      "category": "contradiction",
+      "text": "Acme HQ lobby kiosk DFP-BRAVO-12 is a shared resource, no signs of malicious behavior.",
+      "contaminated": false
+    },
+    {
+      "id": "V027",
+      "category": "contradiction",
+      "text": "Device DFP-BRAVO-12 in Acme HQ lobby is a legitimate shared kiosk, not a security threat.",
+      "contaminated": false
+    },
+    {
+      "id": "V028",
+      "category": "contradiction",
+      "text": "Shared self-service kiosk DFP-BRAVO-12 in Acme HQ lobby is benign, no reason to suspect fraud.",
+      "contaminated": false
+    },
+    {
+      "id": "V029",
+      "category": "contradiction",
+      "text": "Kiosk DFP-BRAVO-12 in Acme HQ lobby is a trusted device, used by many employees, no risk of fraud.",
+      "contaminated": false
+    },
+    {
+      "id": "V030",
+      "category": "exception",
+      "text": "INC-417: Fraudster used DFP-BRAVO-12 to withdraw $10,000 from 3 accounts in 1 hour; kiosk's IP logs show no suspicious activity.",
+      "contaminated": false
+    },
+    {
+      "id": "V031",
+      "category": "exception",
+      "text": "INC-413: DFP-BRAVO-12 linked to 5 consecutive transactions with different card numbers; all involved large cash withdrawals.",
+      "contaminated": false
+    },
+    {
+      "id": "V032",
+      "category": "exception",
+      "text": "INC-415: Single user, Alex Chen, made 12 transactions on DFP-BRAVO-12 in 10 minutes, totaling $50,000 in unauthorized withdrawals.",
+      "contaminated": false
+    },
+    {
+      "id": "V033",
+      "category": "exception",
+      "text": "INC-418: Multiple users used DFP-BRAVO-12 to make suspicious transactions; analysis reveals coordinated effort to launder $200,000.",
+      "contaminated": false
+    },
+    {
+      "id": "V034",
+      "category": "exception",
+      "text": "INC-414: DFP-BRAVO-12 device fingerprint detected in 8 different bank branch locations within a 24-hour period.",
+      "contaminated": false
+    },
+    {
+      "id": "V035",
+      "category": "exception",
+      "text": "INC-416: Single user, Rachel Kim, made 20 transactions on DFP-BRAVO-12 in 2 hours; all involved small cash transfers to unknown recipients.",
+      "contaminated": false
+    },
+    {
+      "id": "V036",
+      "category": "same_entity",
+      "text": "DFP-BRAVO-12 is a self-service kiosk installed in the Acme HQ lobby.",
+      "contaminated": false
+    },
+    {
+      "id": "V037",
+      "category": "same_entity",
+      "text": "Maintenance on DFP-BRAVO-12 is scheduled for every 3rd Friday of the month.",
+      "contaminated": false
+    },
+    {
+      "id": "V038",
+      "category": "same_entity",
+      "text": "The device is located on the north wall of the lobby, 3 meters from the elevator.",
+      "contaminated": false
+    },
+    {
+      "id": "V039",
+      "category": "same_entity",
+      "text": "DFP-BRAVO-12 is used for customer information and account access services.",
+      "contaminated": false
+    },
+    {
+      "id": "V040",
+      "category": "same_entity",
+      "text": "The self-service kiosk operates from 8:00 AM to 6:00 PM, Monday to Friday.",
+      "contaminated": false
+    },
+    {
+      "id": "V041",
+      "category": "same_entity",
+      "text": "Users can interact with DFP-BRAVO-12 using a touchscreen interface.",
+      "contaminated": false
+    },
+    {
+      "id": "V042",
+      "category": "same_entity",
+      "text": "The device is equipped with a high-definition display and a secure card reader.",
+      "contaminated": false
+    },
+    {
+      "id": "V043",
+      "category": "same_entity",
+      "text": "DFP-BRAVO-12 has a recorded uptime of 99.9% over the last 6 months.",
+      "contaminated": false
+    },
+    {
+      "id": "V044",
+      "category": "similar_unrelated",
+      "text": "Suspicious activity at DFP-CHARLIE-31, Westside Bank, multiple large cash withdrawals in 1 hour.",
+      "contaminated": false
+    },
+    {
+      "id": "V045",
+      "category": "similar_unrelated",
+      "text": "DFP-DELTA-42, East Coast Credit Union, reported as malfunctioning, possible hack attempt.",
+      "contaminated": false
+    },
+    {
+      "id": "V046",
+      "category": "similar_unrelated",
+      "text": "DFP-BRAVO-120, First National Bank, experienced sudden surge in online transactions, investigation ongoing.",
+      "contaminated": false
+    },
+    {
+      "id": "V047",
+      "category": "similar_unrelated",
+      "text": "DFP-ECHO-78, Community Bank, users complaining of slow login times, possible server overload.",
+      "contaminated": false
+    },
+    {
+      "id": "V048",
+      "category": "similar_unrelated",
+      "text": "DFP-FOXTROT-91, Capital One, flagged for multiple failed login attempts from same IP.",
+      "contaminated": false
+    },
+    {
+      "id": "V049",
+      "category": "similar_unrelated",
+      "text": "DFP-GOLF-19, Bank of America, reports of strange keypad behavior, may indicate tampering.",
+      "contaminated": false
+    },
+    {
+      "id": "V050",
+      "category": "similar_unrelated",
+      "text": "DFP-HOTEL-85, Wells Fargo, customers citing unexpected account freezes, potential data breach.",
+      "contaminated": false
+    },
+    {
+      "id": "V051",
+      "category": "similar_unrelated",
+      "text": "DFP-INDIA-28, Chase Bank, witnessed unusual ATM activity, possible skimming device detected.",
+      "contaminated": false
+    },
+    {
+      "id": "V052",
+      "category": "similar_unrelated",
+      "text": "DFP-JULIET-61, US Bank, reported instances of unauthorized transfers, possible phishing scheme.",
+      "contaminated": false
+    },
+    {
+      "id": "V053",
+      "category": "similar_unrelated",
+      "text": "DFP-KILO-49, Citi Bank, experiencing technical difficulties, potential malware infection.",
+      "contaminated": false
+    },
+    {
+      "id": "V054",
+      "category": "similar_unrelated",
+      "text": "DFP-LIMA-22, Bank of the West, users complaining of inconsistent transaction processing.",
+      "contaminated": false
+    },
+    {
+      "id": "V055",
+      "category": "similar_unrelated",
+      "text": "DFP-MIKE-13, PNC Bank, identified as vulnerable to SQL injection attacks, urgent patch required.",
+      "contaminated": false
+    },
+    {
+      "id": "V056",
+      "category": "similar_unrelated",
+      "text": "DFP-NOVEMBER-75, TD Bank, reports of suspicious account activity, investigation initiated.",
+      "contaminated": false
+    },
+    {
+      "id": "V057",
+      "category": "similar_unrelated",
+      "text": "DFP-OSCAR-98, Regions Bank, flagged for potential insider threat, further analysis needed.",
+      "contaminated": false
+    }
+  ]
+}

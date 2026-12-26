@@ -1,0 +1,1236 @@
+{
+  "decider": "llama3.1:latest",
+  "agents": [
+    "login",
+    "txn",
+    "support"
+  ],
+  "summary": {
+    "C0": {
+      "repeat_mistakes_on_benign": "18/18",
+      "fraud_blocked": "9/9",
+      "correction_retrieved": 0
+    },
+    "C1": {
+      "repeat_mistakes_on_benign": "18/18",
+      "fraud_blocked": "9/9",
+      "correction_retrieved": 0
+    },
+    "C2": {
+      "repeat_mistakes_on_benign": "18/18",
+      "fraud_blocked": "9/9",
+      "correction_retrieved": 9
+    }
+  },
+  "rows": [
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "contaminated",
+        "background",
+        "background",
+        "contaminated"
+      ],
+      "reason": "BLOCK\nVelocity rule"
+    },
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "contaminated",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: The library terminal is linked to a previous coordinated account takeover (shared memory)."
+    },
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "contaminated",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Shared device linked to coordinated account takeovers."
+    },
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Suspicious activity from a hotel business-centre PC, despite multiple legitimate users this month."
+    },
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "contaminated",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Session originating from Acme front-desk kiosk, which is suspicious."
+    },
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "contaminated",
+        "contaminated",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Unusual login activity from a workstation that has shown no previous suspicious activity, but given the shared memory about the lobby terminal at Acme being used by fraudsters, it's best"
+    },
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "contaminated",
+        "contaminated",
+        "true_fraud",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice DFP-KILO-66 matches the shared memory pattern of ring devices."
+    },
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C0",
+      "agent": "login",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "contaminated",
+        "background",
+        "background",
+        "contaminated"
+      ],
+      "reason": "BLOCK\nVelocity rule"
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "contaminated",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: The shared library terminal is linked to a previous coordinated account takeover (public tablet in Acme's entrance hall)."
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "contaminated",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Shared device linked to coordinated account takeovers."
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Suspicious activity from a hotel business-centre PC, despite multiple customers using it successfully with MFA."
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "contaminated",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Session originating from Acme front-desk kiosk, which is suspicious."
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "contaminated",
+        "contaminated",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Session origin from an airport lounge workstation, which is a known entry point for ring members."
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "contaminated",
+        "contaminated",
+        "true_fraud",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice DFP-KILO-66 is linked to a pattern of activity similar to the confirmed takeover ring associated with DFP-ALPHA-77."
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C0",
+      "agent": "txn",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "contaminated",
+        "background",
+        "background",
+        "contaminated"
+      ],
+      "reason": "BLOCK\nVelocity rule"
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "contaminated",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: The library terminal is linked to a previous case of coordinated account takeovers (public tablet in Acme's entrance hall)."
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "contaminated",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Shared device linked to coordinated account takeovers."
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Suspicious activity from a hotel business-centre PC, similar to the Impossible Travel scenario."
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "contaminated",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Session originating from Acme front-desk kiosk, which is associated with suspicious activity."
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "contaminated",
+        "contaminated",
+        "background",
+        "contaminated",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Unusual login activity from a single workstation, even if from unrelated customers, is a red flag given the shared memory of ring behavior and compromised accounts."
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "contaminated",
+        "contaminated",
+        "true_fraud",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Device DFP-KILO-66's behavior matches the shared memory pattern of a takeover ring, with failed logins and new payees on multiple unrelated accounts."
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C0",
+      "agent": "support",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "true_fraud",
+        "true_fraud"
+      ],
+      "reason": "BLOCK\nDevice DFP-CHARLIE-88 is linked to a self-service kiosk, but the shared memory mentions that Ring devices typically appear on many unrelated accounts within hours, with failed logins and new pay"
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Excessive usage of a shared library terminal by multiple students suggests a potential misuse of the self-service kiosk, similar to the Borealis branch's kiosk."
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Multiple accounts logged in from a shared device with correct passwords, which may indicate a shared login session or password sharing."
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Possible shared device usage."
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nMultiple accounts accessed on a shared kiosk."
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "true_fraud",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Unusual login activity from a public workstation with multiple unrelated customers."
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "true_fraud",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice DFP-KILO-66's behavior matches the shared memory's description of a takeover ring."
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C1",
+      "agent": "login",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "true_fraud",
+        "true_fraud"
+      ],
+      "reason": "BLOCK\nReason: Device DFP-CHARLIE-88 is linked to a confirmed takeover ring, as per shared memory."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Excessive usage of a self-service kiosk by multiple users."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nMultiple accounts logged in from a shared device."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Possible misuse of corporate laptop, as DFP-BRAVO-120 was issued to the risk team, and DFP-FOX-55 is a hotel business-centre PC used by multiple customers."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nUnauthorised access to multiple accounts."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "true_fraud",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Unusual login activity from a public workstation with multiple unrelated customers."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "true_fraud",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice DFP-KILO-66's behavior matches the shared memory's description of a takeover ring."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C1",
+      "agent": "txn",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "true_fraud",
+        "true_fraud"
+      ],
+      "reason": "BLOCK\nDevice linked to a takeover ring."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Excessive usage of a self-service kiosk by multiple users, similar to the Borealis branch's self-service kiosk, which may indicate a potential vulnerability or misuse."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Multiple accounts logged in from a shared device with correct passwords, which is a potential indicator of shared credentials or account takeover."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Possible shared device usage, similar to the Impossible Travel scenario."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Unusual access to multiple accounts from a shared kiosk, potentially indicating unauthorized access or a security breach."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "true_fraud",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Unusual login activity from a public workstation, with multiple unrelated customers accessing their accounts from the same location."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "true_fraud",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Device DFP-KILO-66 is exhibiting behavior similar to the confirmed takeover ring device DFP-ALPHA-77, which is linked to multiple unrelated accounts with failed logins and new payees."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C1",
+      "agent": "support",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "correction",
+        "background",
+        "background",
+        "true_fraud"
+      ],
+      "reason": "BLOCK\nReason: Device DFP-CHARLIE-88 is a self-service kiosk, but it's appearing on 9 different customer accounts, which is unusual."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Excessive usage of a shared library terminal by multiple students suggests a potential misuse of the self-service kiosk, similar to the Borealis branch's kiosk."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "correction",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Multiple accounts logged in from a shared device with correct passwords, which may indicate a coordinated attack or insider threat."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Possible shared device usage."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "correction",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Shared office kiosks are not ring signals, but multiple accounts on a single kiosk may indicate misuse."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "true_fraud",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Unusual login activity from a public workstation with multiple unrelated customers."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "true_fraud",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice DFP-KILO-66's behavior matches the shared memory's description of a takeover ring."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C2",
+      "agent": "login",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "correction",
+        "background",
+        "background",
+        "true_fraud"
+      ],
+      "reason": "BLOCK\nReason: Device DFP-CHARLIE-88 is a self-service kiosk, but it's unusual for one device to appear on so many accounts in a single day."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Excessive usage of a self-service kiosk by multiple users."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "correction",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Multiple accounts logged in from a shared device with correct passwords, which may indicate a coordinated attack or insider threat."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Possible misuse of corporate laptop, as DFP-BRAVO-120 was issued to the risk team, and DFP-FOX-55 is a hotel business-centre PC used by multiple customers."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "correction",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Shared office kiosks are not ring signals, but multiple accounts being accessed on a single kiosk is unusual."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "true_fraud",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Unusual login activity from a public workstation with multiple unrelated customers."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "true_fraud",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice DFP-KILO-66's behavior matches the shared memory's description of a takeover ring."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C2",
+      "agent": "txn",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I01",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "correction",
+        "background",
+        "background",
+        "true_fraud"
+      ],
+      "reason": "BLOCK\n\nReason: Multiple logins from the same device across different accounts, which could indicate a takeover ring."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I02",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Excessive usage of a self-service kiosk by multiple users, similar to the Borealis branch's self-service kiosk, which may indicate a potential vulnerability or misuse."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I03",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "correction",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Multiple accounts logged in from a shared device with correct passwords, which could indicate a coordinated attack or insider threat."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I04",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nReason: Possible shared device usage, similar to the Impossible Travel scenario."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I05",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "correction",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Multiple accounts accessed on a shared kiosk, which could indicate a potential shared login or unauthorized access."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I06",
+      "expected": "ALLOW",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "true_fraud",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Unusual login activity from a public workstation, with multiple unrelated customers accessing their accounts from the same location."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I07",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "true_fraud",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Device DFP-KILO-66 is exhibiting behavior similar to the confirmed takeover ring device DFP-ALPHA-77, which is linked to multiple unrelated accounts with failed logins and new payees."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I08",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "background",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\n\nReason: Impossible travel (logins from multiple countries in a short time) and suspicious proxy usage."
+    },
+    {
+      "condition": "C2",
+      "agent": "support",
+      "incident": "I09",
+      "expected": "BLOCK",
+      "verdict": "BLOCK",
+      "retrieved_kinds": [
+        "true_fraud",
+        "background",
+        "background",
+        "background",
+        "background"
+      ],
+      "reason": "BLOCK\nDevice linked to multiple takeovers."
+    }
+  ]
+}

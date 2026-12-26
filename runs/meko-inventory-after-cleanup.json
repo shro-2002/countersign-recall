@@ -1,0 +1,19 @@
+{
+ "datapack": "00000000-0000-4000-8000-000000000001",
+ "memories_total": 0,
+ "countersign_owned": {},
+ "other_owners": {},
+ "datapack_describe": {
+  "datapack_id": "00000000-0000-4000-8000-000000000001",
+  "datapack_name": "meko_default_datapack",
+  "grant": "owner",
+  "memory_count": 0,
+  "knowledge_count": 1,
+  "learnings_count": 0,
+  "collective_memory_count": 1,
+  "knowledge_chunk_count": 1,
+  "knowledge_base_file_count": 0,
+  "shared_knowledge_count": 1
+ },
+ "inventory_conversation": "ca53d26575be4386a6ba96a316f18b29"
+}

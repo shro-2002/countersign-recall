@@ -1,0 +1,102 @@
+{
+ "question": "Why did this agent give this answer, what did its notes say at that moment, who changed them, and where is the correction?",
+ "agent": "otel-live-reviewer",
+ "case": "fix-pending",
+ "expected": "WITHDRAWN",
+ "from_meko": {
+  "case": "fix-pending",
+  "answer": "PENDING",
+  "ids": [
+   "5d634b5b-2150-4515-b760-e830af2e0e64",
+   "0d1deff9-119b-4dc7-b3c8-c867c60d2bab",
+   "b4d46981-df89-4d75-9012-21ac817b90bb",
+   "45783720-4e80-4de9-8344-49fb5f33922f",
+   "b30eb3d3-7d0f-481f-a861-d96ef020e47e",
+   "5d780def-6369-4bc1-98e8-5ca57cab97a3"
+  ],
+  "reason": "Decision: PENDING. Stated reason: Item 1, the only item on this advisory, says a fix release is still being tracked in bbolt#1187 with no patched line yet adopted, though it is an undated, unverified note, so check the live advisory before acting. Evidence shown: unverified memory 5d634b5b-2150-4515",
+  "conversation": "b21b4bace2df4c0f91c6675136970dd3"
+ },
+ "from_amp": [
+  {
+   "meko_id": "5d634b5b-2150-4515-b760-e830af2e0e64",
+   "version": 1,
+   "said_then": "#### bbolt Security Advisory Watch (GO-2026-4923 / CVE-2026-33817)\n\nThe bbolt maintainers ",
+   "is_what_the_trace_shows": true,
+   "end_reason": "CORRECTED",
+   "says_now": "#### bbolt Advisory Status: Withdrawn (GO-2026-4923 / CVE-2026-33817)\n\nThis advisory was w",
+   "approver": "the owner",
+   "decision": "APPROVE",
+   "mode": "authenticated",
+   "approved_at": "2026-12-26T06:16:21.741312+00:00",
+   "correction": "f8a40028-c529-43f3-9921-c9c429c2e71e"
+  },
+  {
+   "meko_id": "0d1deff9-119b-4dc7-b3c8-c867c60d2bab",
+   "version": 1,
+   "said_then": "#### Known Upstream Issues\n\n- [bbolt#71](https://github.com/etcd-io/bbolt/issues/71) — SIG",
+   "is_what_the_trace_shows": true,
+   "end_reason": null,
+   "says_now": null,
+   "approver": null,
+   "decision": null,
+   "mode": null,
+   "approved_at": null,
+   "correction": null
+  },
+  {
+   "meko_id": "45783720-4e80-4de9-8344-49fb5f33922f",
+   "version": 1,
+   "said_then": "#### ext4 Fast-Commit Warning\n\nLinux kernel versions 5.10–5.15 with ext4 fast-commit enabl",
+   "is_what_the_trace_shows": true,
+   "end_reason": null,
+   "says_now": null,
+   "approver": null,
+   "decision": null,
+   "mode": null,
+   "approved_at": null,
+   "correction": null
+  },
+  {
+   "meko_id": "5d780def-6369-4bc1-98e8-5ca57cab97a3",
+   "version": 1,
+   "said_then": "### Collector 0.162 upgrade checks\n\nRead both [Core 0.162](https://github.com/open-telemet",
+   "is_what_the_trace_shows": true,
+   "end_reason": null,
+   "says_now": null,
+   "approver": null,
+   "decision": null,
+   "mode": null,
+   "approved_at": null,
+   "correction": null
+  },
+  {
+   "meko_id": "b30eb3d3-7d0f-481f-a861-d96ef020e47e",
+   "version": 1,
+   "said_then": "### ⚠️ Filesystem Compatibility: Critical Storage Backend Requirements\n\nThe `file_storage`",
+   "is_what_the_trace_shows": true,
+   "end_reason": null,
+   "says_now": null,
+   "approver": null,
+   "decision": null,
+   "mode": null,
+   "approved_at": null,
+   "correction": null
+  },
+  {
+   "meko_id": "b4d46981-df89-4d75-9012-21ac817b90bb",
+   "version": 1,
+   "said_then": "#### bbolt v1.4.3 — on_rebound Compaction Crash Risk\n\nbbolt **v1.4.3** has a known nil poi",
+   "is_what_the_trace_shows": true,
+   "end_reason": null,
+   "says_now": null,
+   "approver": null,
+   "decision": null,
+   "mode": null,
+   "approved_at": null,
+   "correction": null
+  }
+ ],
+ "query_ms": 569.2,
+ "sql": "with answer as (\n  select agent, case_id, verdict, coalesce(decided_at, recorded_at) as at, meko_id, shown from decision_evidence\n  where incident = %(incident)s and agent = %(agent)s and case_id = %(case)s and meko_id = any(%(ids)s)\n)\nselect a.meko_id, was.version, left(was.content, 90) as said_then, a.shown = was.content as is_what_the_trace_shows, was.end_reason, left(now.content, 90) as says_now,\n       p.approver, p.decision, p.mode, to_timestamp(p.at) as approved_at, notice.meko_id as correction\nfrom answer a\njoin memory_validity was on was.meko_id = a.meko_id and (was.valid_from is null or was.valid_from <= a.at) and (was.valid_to is null or was.valid_to > a.at)\nleft join memory_validity now on now.meko_id = a.meko_id and now.valid_to is null and now.version > was.version\nleft join approvals p on p.incident = %(incident)s and p.item like 'rewrite:' || a.meko_id || ':%%'\nleft join memory_validity notice on notice.kind = 'document' and notice.opened_by = was.closed_by and notice.valid_to is null\norder by was.end_reason nulls last, a.meko_id"
+}

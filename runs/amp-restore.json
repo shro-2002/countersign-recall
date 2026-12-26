@@ -1,0 +1,54 @@
+{
+ "what": "The finished recall otel-live, rebuilt from Meko Cloud in a PostgreSQL database of YugabyteDB AMP. A separate database, not the AMP inside a Meko datapack",
+ "at": "2026-12-26T13:43:00+00:00",
+ "server": {
+  "version": "PostgreSQL 19.0 () on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit",
+  "user_is_superuser": false,
+  "tls": {
+   "on": true,
+   "version": "TLSv1.3",
+   "cipher": "TLS_AES_256_GCM_SHA384"
+  },
+  "certificate_checked": true
+ },
+ "database_was_empty": true,
+ "seconds_with_schema": 139.1,
+ "restored": {
+  "checkpoint": 30,
+  "skipped": 0,
+  "approvals_to_give_again": [],
+  "next_stage": null
+ },
+ "compared_with_the_original": {
+  "stages_identical": "17 of 17",
+  "approvals_identical": true,
+  "approvals": 2,
+  "audit_chain": {
+   "entries": 31,
+   "unbroken": true,
+   "same_as_the_original_up_to_its_checkpoint": true
+  },
+  "decision_evidence": {
+   "rows": 52,
+   "text_equals_what_was_shown": 48,
+   "text_differs": 0
+  },
+  "versions_ended": 1,
+  "rows": {
+   "steps": 17,
+   "actions": 11,
+   "approvals": 2,
+   "audit": 31,
+   "memory_validity": 124,
+   "decision_evidence": 52
+  },
+  "database_refuses_a_change_to_the_audit_chain": true
+ },
+ "network": {
+  "median_round_trip_ms": 252,
+  "server_time_of_a_small_query_ms": 0.08,
+  "from": "a laptop in India",
+  "to": "AWS us-west-2 (Oregon)",
+  "note": "measured right after the restore; the restore is about 550 round trips, so nearly all of its time is the distance"
+ }
+}

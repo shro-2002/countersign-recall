@@ -1,0 +1,10 @@
+# Static-host security headers for the public read-only replay (Netlify and Cloudflare Pages read this file).
+# The page also carries a hash-pinned CSP <meta> tag, so hosts that ignore this file still block all network access.
+/*
+  Content-Security-Policy: frame-ancestors 'none'; base-uri 'none'; form-action 'none'; object-src 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cache-Control: public, max-age=300

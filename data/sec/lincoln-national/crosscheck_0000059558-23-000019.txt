@@ -1,0 +1,6 @@
+## StockholdersEquity ..2022-12-31 (https://www.sec.gov/Archives/edgar/data/59558/000005955823000019/lnc-20221231x10ka.htm)
+ares authorized, issued and outstanding as of December 31, 2022 493 - 493 Common stock – 800,000,000 shares authorized; 169,220,511 shares issued and outstanding as of December 31, 2022 4,544 - 4,544 Retained earnings 6,239 468 6,707 Accumulated other comprehensive income (loss) (7,668 ) - (7,668 ) Total stockholders' equity 4,101 468 4,569 Total liabilities and stockholders' equity $ 335,437 $ (329 ) $ 335,108 121 Tab
+
+## NetIncomeLoss 2021-01-01..2021-12-31 (https://www.sec.gov/Archives/edgar/data/59558/000005955823000019/lnc-20221231x10ka.htm)
+Expenses Interest credited 2,915 18 2,933 Benefits 8,529 - 8,529 Commissions and other expenses 5,791 3 5,794 Interest and debt expense 270 - 270 Spark program expense 87 - 87 Total expenses 17,592 21 17,613 Income (loss) before taxes 1,638 611 2,249 Federal income tax expense (benefit) 233 129 362 Net income (loss) 1,405 482 1,887 Other comprehensive income (loss), net of tax: Unrealized investment gains (los
+

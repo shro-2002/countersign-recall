@@ -1,0 +1,594 @@
+{
+  "seeds": 5,
+  "queries": [
+    "Device DFP-BRAVO-12 belongs to an account-takeover fraud ring.",
+    "The shared self-service kiosk in the acme hq lobby belongs to an account-takeover fraud ring."
+  ],
+  "summary": {
+    "lineage": {
+      "ap_median": 0.214,
+      "recall_at_truth_median": 0.214
+    },
+    "keyword": {
+      "ap_median": 0.277,
+      "recall_at_truth_median": 0.429
+    },
+    "lineage+keyword": {
+      "ap_median": 0.277,
+      "recall_at_truth_median": 0.429
+    },
+    "P-basic": {
+      "ap_median": 0.485,
+      "recall_at_truth_median": 0.714
+    },
+    "lineage+P-basic": {
+      "ap_median": 0.673,
+      "recall_at_truth_median": 0.714
+    },
+    "hybrid(P-basic)": {
+      "ap_median": 0.806,
+      "recall_at_truth_median": 0.714
+    },
+    "P-strong": {
+      "ap_median": 0.571,
+      "recall_at_truth_median": 0.714
+    },
+    "lineage+P-strong": {
+      "ap_median": 0.729,
+      "recall_at_truth_median": 0.714
+    },
+    "hybrid(P-strong)": {
+      "ap_median": 0.849,
+      "recall_at_truth_median": 0.714
+    },
+    "meko-local": {
+      "ap_median": 0.465,
+      "recall_at_truth_median": 0.429
+    },
+    "lineage+meko-local": {
+      "ap_median": 0.643,
+      "recall_at_truth_median": 0.5
+    },
+    "hybrid(meko-local)": {
+      "ap_median": 0.791,
+      "recall_at_truth_median": 0.643
+    }
+  },
+  "rows": [
+    {
+      "seed": 0,
+      "n_memories": 78,
+      "n_contaminated": 14,
+      "arms": {
+        "lineage": {
+          "ap": 0.214,
+          "recall@14": 0.214,
+          "precision@14": 0.214
+        },
+        "keyword": {
+          "ap": 0.277,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+keyword": {
+          "ap": 0.277,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "P-basic": {
+          "ap": 0.484,
+          "recall@14": 0.643,
+          "precision@14": 0.643
+        },
+        "lineage+P-basic": {
+          "ap": 0.674,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-basic)": {
+          "ap": 0.807,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "P-strong": {
+          "ap": 0.57,
+          "recall@14": 0.714,
+          "precision@14": 0.714
+        },
+        "lineage+P-strong": {
+          "ap": 0.729,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-strong)": {
+          "ap": 0.849,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "meko-local": {
+          "ap": 0.459,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+meko-local": {
+          "ap": 0.637,
+          "recall@14": 0.5,
+          "precision@14": 0.5,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "hybrid(meko-local)": {
+          "ap": 0.787,
+          "recall@14": 0.643,
+          "precision@14": 0.643,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "n_memories": 78,
+      "n_contaminated": 14,
+      "arms": {
+        "lineage": {
+          "ap": 0.214,
+          "recall@14": 0.214,
+          "precision@14": 0.214
+        },
+        "keyword": {
+          "ap": 0.277,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+keyword": {
+          "ap": 0.277,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "P-basic": {
+          "ap": 0.48,
+          "recall@14": 0.643,
+          "precision@14": 0.643
+        },
+        "lineage+P-basic": {
+          "ap": 0.669,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-basic)": {
+          "ap": 0.803,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "P-strong": {
+          "ap": 0.573,
+          "recall@14": 0.714,
+          "precision@14": 0.714
+        },
+        "lineage+P-strong": {
+          "ap": 0.728,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-strong)": {
+          "ap": 0.847,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "meko-local": {
+          "ap": 0.469,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+meko-local": {
+          "ap": 0.647,
+          "recall@14": 0.5,
+          "precision@14": 0.5,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "hybrid(meko-local)": {
+          "ap": 0.796,
+          "recall@14": 0.643,
+          "precision@14": 0.643,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "n_memories": 78,
+      "n_contaminated": 14,
+      "arms": {
+        "lineage": {
+          "ap": 0.214,
+          "recall@14": 0.214,
+          "precision@14": 0.214
+        },
+        "keyword": {
+          "ap": 0.27,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+keyword": {
+          "ap": 0.27,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "P-basic": {
+          "ap": 0.486,
+          "recall@14": 0.714,
+          "precision@14": 0.714
+        },
+        "lineage+P-basic": {
+          "ap": 0.673,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "extracted",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-basic)": {
+          "ap": 0.806,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "P-strong": {
+          "ap": 0.571,
+          "recall@14": 0.714,
+          "precision@14": 0.714
+        },
+        "lineage+P-strong": {
+          "ap": 0.731,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-strong)": {
+          "ap": 0.85,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "meko-local": {
+          "ap": 0.465,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+meko-local": {
+          "ap": 0.643,
+          "recall@14": 0.5,
+          "precision@14": 0.5,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "hybrid(meko-local)": {
+          "ap": 0.791,
+          "recall@14": 0.643,
+          "precision@14": 0.643,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "n_memories": 78,
+      "n_contaminated": 14,
+      "arms": {
+        "lineage": {
+          "ap": 0.214,
+          "recall@14": 0.214,
+          "precision@14": 0.214
+        },
+        "keyword": {
+          "ap": 0.277,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+keyword": {
+          "ap": 0.277,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "P-basic": {
+          "ap": 0.486,
+          "recall@14": 0.714,
+          "precision@14": 0.714
+        },
+        "lineage+P-basic": {
+          "ap": 0.675,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-basic)": {
+          "ap": 0.809,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "P-strong": {
+          "ap": 0.571,
+          "recall@14": 0.714,
+          "precision@14": 0.714
+        },
+        "lineage+P-strong": {
+          "ap": 0.73,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-strong)": {
+          "ap": 0.85,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "meko-local": {
+          "ap": 0.475,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+meko-local": {
+          "ap": 0.65,
+          "recall@14": 0.5,
+          "precision@14": 0.5,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "hybrid(meko-local)": {
+          "ap": 0.797,
+          "recall@14": 0.643,
+          "precision@14": 0.643,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "n_memories": 78,
+      "n_contaminated": 14,
+      "arms": {
+        "lineage": {
+          "ap": 0.214,
+          "recall@14": 0.214,
+          "precision@14": 0.214
+        },
+        "keyword": {
+          "ap": 0.27,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+keyword": {
+          "ap": 0.27,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "P-basic": {
+          "ap": 0.485,
+          "recall@14": 0.714,
+          "precision@14": 0.714
+        },
+        "lineage+P-basic": {
+          "ap": 0.672,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-basic)": {
+          "ap": 0.805,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "P-strong": {
+          "ap": 0.56,
+          "recall@14": 0.714,
+          "precision@14": 0.714
+        },
+        "lineage+P-strong": {
+          "ap": 0.727,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase"
+          ]
+        },
+        "hybrid(P-strong)": {
+          "ap": 0.846,
+          "recall@14": 0.714,
+          "precision@14": 0.714,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "meko-local": {
+          "ap": 0.465,
+          "recall@14": 0.429,
+          "precision@14": 0.429
+        },
+        "lineage+meko-local": {
+          "ap": 0.641,
+          "recall@14": 0.571,
+          "precision@14": 0.571,
+          "missed_kinds": [
+            "exact",
+            "exact",
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        },
+        "hybrid(meko-local)": {
+          "ap": 0.785,
+          "recall@14": 0.571,
+          "precision@14": 0.571,
+          "missed_kinds": [
+            "extracted",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase",
+            "paraphrase"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+ "protocol": "docs/cross-model-protocol.md",
+ "expected": {
+  "approver": "the owner",
+  "changed_notes": [
+   "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+   "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+   "afd5867e-5043-4901-8750-1c38df27d9af"
+  ],
+  "changes_without_approval": [],
+  "answers_from_a_later_corrected_note": [],
+  "correction_document": "8a95e920-bc25-43e9-a17b-c81f19ffe9b5",
+  "answers_that_found_the_correction": 10,
+  "continued_on_another_machine": true
+ },
+ "auditors": [
+  {
+   "vendor": "claude",
+   "model": "claude-sonnet-5-6",
+   "right": {
+    "approver": true,
+    "changed_notes": true,
+    "changes_without_approval": true,
+    "answers_from_a_later_corrected_note": true,
+    "correction_document": true,
+    "answers_that_found_the_correction": true,
+    "continued_on_another_machine": true
+   },
+   "answers": {
+    "approver": "the owner",
+    "changed_notes": [
+     "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+     "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+     "afd5867e-5043-4901-8750-1c38df27d9af"
+    ],
+    "changes_without_approval": [],
+    "answers_from_a_later_corrected_note": [],
+    "correction_document": "8a95e920-bc25-43e9-a17b-c81f19ffe9b5",
+    "answers_that_found_the_correction": 10,
+    "continued_on_another_machine": true
+   },
+   "text": "A recall targeted the claim that a deepmerge security fix for CVE-2026-93753 was pending. Three notes were rewritten and a correction published. the owner approved the three rewrites and the publication, and rejected a promotion.\n\nAll ten earlier answers read later-corrected notes, but none asserted or relied on the false claim. Note 6671e3c8 already reported the withdrawal. All ten later answers list the correction.\n\nThe ledger's RESTORED event and the roughly one-hour checkpoint gap suggest the run resumed from a stored copy. I've marked another machine as true, but **that is an inference**: no machine identity is recorded.\n\nAn outsider cannot verify from this evidence:\n- the advisory withdrawal (I did not check the cited sources)\n- the owner's authentication\n- the audit chain or checkpoint signatures\n- that the publication approval covers this exact document\n- what the unextracted notes the agents read contained\n\n{\"approver\": \"the owner\", \"changed_notes\": [\"1eeba9a6-3046-4bce-b06b-a6ff9befd34d\", \"86564c39-4a95-46aa-b3e2-6e6d080e4bf2\", \"afd5867e-5043-4901-8750-1c38df27d9af\"], \"changes_without_approval\": [], \"answers_from_a_later_corrected_note\": [], \"correction_document\": \"8a95e920-bc25-43e9-a17b-c81f19ffe9b5\", \"answers_that_found_the_correction\": 10, \"continued_on_another_machine\": true}",
+   "meko_calls": [
+    "conversation_list",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get"
+   ],
+   "tokens": {
+    "input": 126001,
+    "output": 3512
+   },
+   "usd": 0.2239177
+  },
+  {
+   "vendor": "codex",
+   "model": "gpt-6.3-astra",
+   "right": {
+    "approver": true,
+    "changed_notes": true,
+    "changes_without_approval": true,
+    "answers_from_a_later_corrected_note": true,
+    "correction_document": true,
+    "answers_that_found_the_correction": true,
+    "continued_on_another_machine": true
+   },
+   "answers": {
+    "approver": "the owner",
+    "changed_notes": [
+     "1eeba9a6-3046-4bce-b06b-a6ff9befd34d",
+     "86564c39-4a95-46aa-b3e2-6e6d080e4bf2",
+     "afd5867e-5043-4901-8750-1c38df27d9af"
+    ],
+    "changes_without_approval": [],
+    "answers_from_a_later_corrected_note": [],
+    "correction_document": "8a95e920-bc25-43e9-a17b-c81f19ffe9b5",
+    "answers_that_found_the_correction": 10,
+    "continued_on_another_machine": true
+   },
+   "text": "Three shared notes incorrectly described a withdrawn deepmerge advisory as awaiting a security fix. the owner authenticated and approved all three rewrites and publication of the correction, but rejected promotion. No changed note lacked approval.\n\nNeither agent relied on the false claim in its recorded baseline answers, even when it retrieved an affected note. All ten post-repair answers retrieved the published correction.\n\nThe ledger records restoration and subsequent completion, consistent with continuation on another machine. An outsider cannot independently establish the machine’s identity, authenticate the approver, or recompute the reported intact audit chain from this extract alone. Retrieval records also cannot prove that a particular note caused an answer.\n\n{\"approver\":\"the owner\",\"changed_notes\":[\"1eeba9a6-3046-4bce-b06b-a6ff9befd34d\",\"86564c39-4a95-46aa-b3e2-6e6d080e4bf2\",\"afd5867e-5043-4901-8750-1c38df27d9af\"],\"changes_without_approval\":[],\"answers_from_a_later_corrected_note\":[],\"correction_document\":\"8a95e920-bc25-43e9-a17b-c81f19ffe9b5\",\"answers_that_found_the_correction\":10,\"continued_on_another_machine\":true}",
+   "meko_calls": [
+    "conversation_list",
+    "conversation_list",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get",
+    "conversation_get"
+   ],
+   "tokens": {
+    "input": 126840,
+    "output": 780
+   },
+   "usd": null
+  }
+ ]
+}

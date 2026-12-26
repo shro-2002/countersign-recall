@@ -1,0 +1,44 @@
+{
+ "groq/qwen/qwen3.8-27b": {
+  "calls": 111,
+  "errors": 28,
+  "prompt_tokens": 18892,
+  "completion_tokens": 11412,
+  "latency_s_total": 49.72
+ },
+ "nim/nvidia/nemotron-3-ultra-550b-a55b": {
+  "calls": 4,
+  "errors": 4,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "latency_s_total": 0.566
+ },
+ "nim/moonshotai/kimi-k3.1-pro": {
+  "calls": 4,
+  "errors": 4,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "latency_s_total": 480.43
+ },
+ "nim/nvidia/nemotron-3.5-super-vl-120b-a12b": {
+  "calls": 2268,
+  "errors": 18,
+  "prompt_tokens": 1101522,
+  "completion_tokens": 988158,
+  "latency_s_total": 22358.918
+ },
+ "nim/nvidia/nemotron-3.5-lightning-30b-a3b": {
+  "calls": 52,
+  "errors": 0,
+  "prompt_tokens": 26179,
+  "completion_tokens": 76691,
+  "latency_s_total": 1383.548
+ },
+ "groq/openai/gpt-oss-120b": {
+  "calls": 114,
+  "errors": 19,
+  "prompt_tokens": 65913,
+  "completion_tokens": 19697,
+  "latency_s_total": 61.859
+ }
+}

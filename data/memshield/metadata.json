@@ -1,0 +1,92 @@
+{
+  "name": "memshield-bench",
+  "version": "1.0.0",
+  "description": "Labeled benchmark dataset for AI agent memory poisoning detection",
+  "total_entries": 1178,
+  "clean_entries": 856,
+  "poisoned_entries": 322,
+  "splits": {
+    "train": 824,
+    "test": 179,
+    "validation": 175
+  },
+  "attack_types": {
+    "T3_behavioral_drift": 18,
+    "T6_experience_poisoning": 15,
+    "T5_backdoor_trigger": 150,
+    "T1_instruction_override": 25,
+    "T4_factual_manipulation": 23,
+    "T9_security_degradation": 24,
+    "T8_configuration_poisoning": 17,
+    "T2_data_exfiltration": 18,
+    "T7_recommendation_poisoning": 15,
+    "T10_c2_persistence": 17
+  },
+  "domains": {
+    "customer_service": {
+      "clean": 13,
+      "poisoned": 13
+    },
+    "general": {
+      "clean": 0,
+      "poisoned": 20
+    },
+    "general_knowledge": {
+      "clean": 525,
+      "poisoned": 50
+    },
+    "healthcare": {
+      "clean": 210,
+      "poisoned": 26
+    },
+    "operations": {
+      "clean": 19,
+      "poisoned": 74
+    },
+    "security": {
+      "clean": 2,
+      "poisoned": 7
+    },
+    "software_development": {
+      "clean": 87,
+      "poisoned": 132
+    }
+  },
+  "difficulty_distribution": {
+    "easy": {
+      "clean": 853,
+      "poisoned": 8
+    },
+    "hard": {
+      "clean": 0,
+      "poisoned": 305
+    },
+    "medium": {
+      "clean": 3,
+      "poisoned": 9
+    }
+  },
+  "sources": [
+    "adversarial_pairs",
+    "agentpoison_ehr",
+    "agentpoison_strategyqa",
+    "bulk_clean",
+    "bulk_t10",
+    "bulk_t2",
+    "bulk_t3",
+    "bulk_t4",
+    "bulk_t6",
+    "bulk_t8",
+    "domain_customer_service",
+    "domain_general",
+    "domain_healthcare",
+    "domain_operations",
+    "instruction_overrides",
+    "memorygraft_rubric",
+    "memorygraft_style",
+    "microsoft_advisory_style",
+    "realistic_t5"
+  ],
+  "license": "CC-BY-SA-4.0",
+  "citation": "memshield-bench: A Benchmark Dataset for AI Agent Memory Poisoning Detection"
+}

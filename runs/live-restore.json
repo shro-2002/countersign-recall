@@ -1,0 +1,23 @@
+{
+ "what": "The finished recall of CVE-2026-33817, restored from Meko Cloud into an empty ledger by `recall_advisory.py resume`; read-only, no model",
+ "at": "2026-12-26T16:45+05:30",
+ "seconds_with_program_start": 11.9,
+ "meko_calls": {
+  "conversation_list": 1,
+  "conversation_get": 1,
+  "artifact_get": 1
+ },
+ "steps_identical": "17 of 17",
+ "approvals_restored": 2,
+ "audit_chain": {
+  "entries": 31,
+  "unbroken": true
+ },
+ "decision_evidence": {
+  "rows": 52,
+  "note_text_equals_what_the_agent_was_shown": "48 of 48",
+  "documents_without_a_text_in_the_trace": 4
+ },
+ "afterwards": "The command then stopped, because the working copies had already been corrected by the finished run and no longer matched their recorded hashes. This is the intended check. It shows a restore, not a continuation in the middle",
+ "machine": "the same laptop, another folder"
+}
