@@ -1,49 +1,36 @@
-# Recording storyboard, four minutes
+# What the film says and shows
 
-One question carries the film: **why did the agent say that?** It is the question of Challenge 07. The limit is five minutes; stop at 4:00.
+**The film:** [Demo film, 4:49](https://youtu.be/v3hfkzR-OqY). Finished on 27 December 2026. Every claim in it is in the [evidence index](evidence-index.md).
 
-| | Open before you start | How |
-|---|---|---|
-| **A** | Meko portal: agent `otel-live-reviewer`, conversation "otel-live baseline" | [Steps](../meko-portal-demo.md#to-show-it-live-for-the-owner). Crop the address bar and the account name |
-| **B** | The public page, *Audit and evidence*, *Incident 1* | [shro-2002.github.io/countersign-recall/#/audit/advisory](https://shro-2002.github.io/countersign-recall/#/audit/advisory), window 1280 pixels wide |
-| **C** | The public page, *Integrity* | [shro-2002.github.io/countersign-recall/#/audit/integrity](https://shro-2002.github.io/countersign-recall/#/audit/integrity) |
+- **What is real.** The screens are recordings of the published page, of files in this repository, of public pages and of pictures from Meko's portal. The moving map is an illustration of the recorded runs. Nothing was run again for the film, and it shows no live production system.
+- **One small difference from today's page.** The page was changed once more after the film: its button says **Next step →**, in the film it still says *Next*. What the steps say is the same.
+- **The voice** is synthetic, a stock voice of ElevenLabs. Nobody's voice was cloned.
 
-Everything on the page is a recording, and the page says so. No run is repeated for the film. If a number on the screen differs from this page, the screen is right.
-
-| Time | Screen | Do | Say |
+| Time | Part | On the screen | Spoken |
 |---|---|---|---|
-| **0:00** | A | Rest on the answer PENDING | "We asked an AI agent about a security advisory. It said: pending, a fix is still to come. That was wrong. The advisory had been withdrawn months before. So why did the agent say that?" |
-| **0:16** | A | Open *Decision trace*, then *Plan* | "Meko recorded it. The agent had read six notes from the memory it shares with other agents, and it relied on the first. That note comes from a public instruction file for coding agents. An AI-written change put it there nine days after the advisory was withdrawn. Three more repositories have copies." |
-| **0:42** | B, *The note, and who approved the change* | Point left, then right | "Countersign read all one hundred and twenty-two sections of those files and found this one. I had already written the correction for the original project. It put those words in and kept the three good security practices. I approved the exact result. Only then was the note changed, in Meko and in four working copies." |
-| **1:08** | B, *Do other agents learn from it?* | Point at *Before*, then *After* | "Before the correction, two fresh agents gave no right answer: zero of four. After it, in new conversations, four of four. They are told to trust a verified correction, but nobody told them that there was one. And to be exact: I approved the repair, but not the notice that was published with it. The model checked that. Today the program asks me about both." |
-| **1:37** | B, *One answer, explained from two systems* | Go down the rows | "Now the auditor's question. What did that note say at that moment, and who allowed the change? Meko has the answer and what the agent read. Our ledger has every version and every approval. We rebuilt it from Meko in a separate YugabyteDB AMP cluster, and one query explains the answer, starting from the ids in Meko." |
-| **2:01** | B, *The second incident* | Rest on the line about the killed program | "A second real incident, in Japanese files. I killed the program while it waited for me, and then approved in the window that was still open. Nothing was running to receive that. A new copy, in an empty folder, rebuilt the case from Meko in fourteen seconds. It had no approval, so it asked me again. Nothing was done twice." |
-| **2:29** | B, same box, the table | Point at Claude, Codex, then *Published correction only* | "Claude and Codex know nothing about this case on their own. From one memory in Meko they gave seven of eight right answers, and all seven cite the same note. Did our repair teach them? No. One file already told the truth, and a published correction alone did just as well." |
-| **2:52** | B, same box, the list | Point at *partially recovered* | "So why repair at all? Because a correction leaves the false text where it is, and does not show who approved what. And this repair was not perfect. One file lost a useful detail, and our own messages cluttered the memory. It closed as partially recovered, and the report says so." |
-| **3:17** | C | Press **Change one record and check** | "Can somebody change such a record later? This one is from our larger test, with invented customers. I change one entry. The check finds it." |
-| **3:30** | B, top | Rest on both answers | "The public files are not repaired yet; I sent the correction to the first project. Nobody outside has tested this. Two incidents show that it works, not how often." |
-| **3:44** | B, top | Stop | "When something your agents rely on turns out to be false, can you show what they read, what was changed, and who approved it? With Countersign Recall and Meko, you can." |
+| **0:00** | Hook | A stale note sends its claim outwards | What happens when AI remembers something wrong? |
+| **0:05** | Real stale knowledge | The CVE record; a public instruction file and its three copies; two agents answer PENDING | This security advisory was withdrawn in April 2026: a false positive. But a public instruction file for coding agents still says a fix is coming. Three more repositories carry copies. Load files like these into shared memory, and the claim travels with them. Into what agents read. And into what they decide. We asked one about the advisory. It answered: pending. That was wrong. |
+| **0:35** | Why a correction is not a recovery | A correction lands in the knowledge base; the false note stays | Publishing a correction helps the next answer. It does not remove the false text, show who relied on it, or record who approved the change. |
+| **0:46** | The product | Logo | Meet Countersign Recall. Incident recovery, for AI memory. |
+| **0:52** | The architecture | The architecture, part by part | At the center is Meko, the memory your agents share. It holds their notes, their decision traces, published knowledge, and artifacts. Around it, Countersign works in four phases. It hunts down the false claim. It repairs. It teaches the correction. And it tests the result. In these incidents, no note was rewritten before a person approved. And a ledger, outside Meko, keeps every version and every approval. |
+| **1:26** | One decision, end to end | The page, by clicks; Meko's trace; the note and the approved text; the approval record; pull request 132 | Now, follow one recorded decision. The agent said: pending. Meko's trace shows why. It had read six notes, and named the first as its reason. Countersign checked all one hundred and twenty-two sections, and found the one that was wrong. This is the note, as the agent read it. And this is the correction: prepared by the owner with AI assistance, approved by the owner, and bound to this exact text by its fingerprint. Only then did Meko, and four working copies, change. The public files have not. That fix is offered, and still open. |
+| **2:12** | Verification | The table of answers; the same question in Meko's portal; who approved what | New conversations. Same questions. Before: zero of four right. After: four of four. To be exact: a person approved the repair, but only the model checked the published notice. Today, Countersign asks a person about both. |
+| **2:33** | Shared retrieval across vendors | Claude and Codex without Meko, then with it | Next: two vendors, one memory. In a second real incident, without Meko, Claude and Codex got nothing right. With Meko, and before any repair, they got seven of eight, each right answer citing the same note. That is shared retrieval. It is not proof that our recall taught them. |
+| **2:56** | Incident reconstruction | The process is killed; a new one fills up from the checkpoints in Meko | And if the process dies? We killed it, while it waited for approval. Its checkpoints were already in Meko. A fresh process, in an empty folder on the same machine, rebuilt the incident in thirteen point seven seconds. It found no approval, so it asked again. Nothing was done twice. |
+| **3:18** | Why did the agent say that? | The trace in Meko, joined with versions and approval in the ledger; the standalone AMP cluster | So, why did the agent say that? Meko knows what it read, and what it answered. The ledger knows what that note said at that moment, who approved the change, and what it says now. One query joins them. We rebuilt this ledger from Meko in a standalone YugabyteDB AMP cluster, in one hundred and thirty-nine seconds, and it matched. That is a separate cluster, not AMP inside a Meko datapack. |
+| **3:51** | The audit report | The real recovery report; two AI auditors; the test run | Every recall ends in a report, written by code. Each step, each approval, and what is still open. |
+| **4:02** | What did not work | The two recorded reasons; apart from them, the lost advice; equal bars | We publish what did not work, too. The second incident closed as partially recovered. Four notes, learned from our own status messages, were still flagged. And no person had confirmed the file that was already right. Separately, one repair lost a useful piece of advice. And for the next answer, a trusted correction alone did just as well. But it leaves the false text behind, and no record of who approved what. |
+| **4:31** | Close | The whole system, then both links | When your agents get something wrong, you should be able to say why, fix it, and show your work. Countersign Recall. Built on Meko. |
 
-## Before recording
+## What it leaves out on purpose
 
-- [ ] The person who speaks "I" is the person who did it
-- [ ] At 3:30 say what the [pull request](https://github.com/o11y-dev/opentelemetry-skill/pull/132) shows on that day, and change `upstream` in `data/skill-recovery/case.json`
-- [ ] No account name, address bar or token is visible in A
-- [ ] In A the question reads "Transfer check fix-pending". That is on purpose: Meko learns from questions and must not learn the withdrawn claim again. The full question is on the page
-- [ ] `uv run python scripts/validate_claims.py` and `uv run python scripts/reconcile_approvals.py` pass
-- [ ] Read it aloud once with a clock
-
-**Do not say:** that a person approved everything the agents read (the first notice was checked by the model only), that the repair taught Claude or Codex, that the second recall improved answers, "native AMP" or "AMP inside Meko", "another computer" (it was another folder), "the first" or "the only", "saves time", "we fixed the public files",
+It does not say: that a person approved everything the agents read (the first notice was checked by the model only), that the repair taught Claude or Codex, that the second recall improved answers, "native AMP" or "AMP inside Meko", "another computer" (it was another folder), "the first" or "the only", "saves time", "we fixed the public files",
 "a second person" (one person with two accounts), or that agents always learn.
 
 ## If somebody asks
 
 - **Two of the four answers before were UNKNOWN,** the other two repeated the false claim. The agent of the second account is not told to trust a correction.
 - **Claude and Codex, seven of eight:** in two of the seven the search also returned earlier test answers, so an influence cannot be excluded.
-- **Who wrote the new text?** In the first incident the owner, beforehand. In the second the program.
+- **Who wrote the new text?** In the first incident the owner prepared it beforehand, with AI assistance, and approved the exact text. In the second the program.
 - **When was the program killed?** While the approval window was open. The approvals were typed in 53 minutes later, into the abandoned copy, and no program used them. So the film shows that a new copy does not act without an approval, not that a crash loses one. [Times and hashes](../approval-record.md)
-- **A larger test?** Two false claims at an invented bank, 42 false notes, ten wrong decisions about four customers. A trusted correction did as well on new decisions there too. [README](../../README.md#the-larger-test-two-incidents-at-an-invented-bank)
-
-## If the portal cannot be shown
-
-Start with B, *Why did the agent say that?* It shows the same words, read back from Meko. There is a [picture of Meko's trace after the correction](../meko-portal-demo.md#3-did-another-conversation-get-the-correction).
+- **A larger test?** Two false claims at an invented bank, 42 false notes, ten wrong decisions about four customers. A trusted correction did as well on new decisions there too. [Results in full](../results-in-full.md#the-larger-test-two-incidents-at-an-invented-bank)

@@ -20,6 +20,7 @@
     "dashboard/console/audit.js",
     "dashboard/console/tour.js",
     "README.md",
+    "docs/results-in-full.md", "docs/approval-record.md", "docs/submission/evidence-package.md", "docs/submission/evidence-index.md", "docs/submission/checklist.md", "docs/submission/gap-matrix.md",
     "LIMITATIONS.md",
     "docs/submission/demo-script.md",
     "docs/submission/pitch-deck-outline.md",
@@ -156,19 +157,19 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "| False notes added | **10 of 21** |"
         },
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "| **After the recall** | **1 of 21** |"
         },
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "| Correction published, false notes left in | 5 of 21 |"
         },
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "| Same, with the correction marked as verified | 0 of 21 |"
         },
         {
@@ -205,7 +206,7 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "**No real fraud was let through** in any state."
         }
       ],
@@ -238,7 +239,7 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "**Found 39 of 42 false notes and repaired 37.** 3 were missed: both models read them and judged them harmless. 2 wait for a person. None of the 49 true notes was damaged."
         },
         {
@@ -271,7 +272,7 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "**The recall found all ten wrong decisions, and all ten came out right when the same agents decided again on repaired memory.**"
         }
       ],
@@ -346,7 +347,7 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "**Both incidents stay \"partially recovered\"**"
         },
         {
@@ -464,11 +465,11 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "0.93 accuracy with five actions, 0.49 with keep-or-delete"
         },
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "1 of 167; deleting every match loses 119"
         },
         {
@@ -496,7 +497,7 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "9 of 9; 3 of 9 if the old figure is deleted"
         }
       ],
@@ -691,11 +692,11 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "A plain log search for the same names also reached every wrong decision, and it leaves fewer records to read."
         },
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "7 traces instead of 27 in one incident, 3 instead of 7 in the other"
         },
         {
@@ -703,7 +704,7 @@
           "text": "No person took part."
         },
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "found the same wrong decisions with less reading"
         },
         {
@@ -726,7 +727,7 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "**Not shown yet:** how often real models judge this correctly."
         },
         {
@@ -798,15 +799,15 @@
       ],
       "wording": [
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "**Editing by hand was just as accurate, and free.**"
         },
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "| Active work, the person | 4 min 43 s | at most 9 min 44 s | 18 s |"
         },
         {
-          "file": "README.md",
+          "file": "docs/results-in-full.md",
           "text": "**The public repositories are not repaired:** we corrected working copies."
         },
         {
@@ -849,11 +850,11 @@
    ],
    "wording": [
     {
-     "file": "README.md",
+     "file": "docs/results-in-full.md",
      "text": "Two fresh agents gave 0 of 4 right answers before the correction and 4 of 4 after it."
     },
     {
-     "file": "README.md",
+     "file": "docs/results-in-full.md",
      "text": "Both accounts belong to the same person."
     },
     {
@@ -862,7 +863,7 @@
     },
     {
      "file": "docs/submission/demo-script.md",
-     "text": "Before the correction, two fresh agents gave no right answer: zero of four."
+     "text": "Before: zero of four right. After: four of four."
     }
    ]
   },
@@ -890,7 +891,7 @@
      "text": "**The replay is not a clean experiment.**"
     },
     {
-     "file": "README.md",
+     "file": "docs/results-in-full.md",
      "text": "The replay by itself is not proof of cause"
     }
    ]
@@ -914,7 +915,7 @@
      ],
      "wording": [
       {
-       "file": "README.md",
+       "file": "docs/results-in-full.md",
        "text": "4 of these 9 are still treated as real in the agent instructions of 9 public repositories."
       },
       {

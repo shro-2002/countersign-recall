@@ -63,10 +63,11 @@ Everything here is also visible in the console. Numbers come from `runs/cloud-v3
 
 ## Platform and security
 
+- **There is no production deployment.** The public page replays recorded runs and connects to nothing. The runs themselves were live on Meko Cloud.
 - **Meko Cloud lets any agent delete any note.** Countersign touches only agents in the incident's scope; that rule is in our code.
 - **Meko learns from conversations by itself.** In the previous run it turned Countersign's own messages into notes that repeated the false
   claim. The product no longer writes such text.
-- **The database ran in a container on one laptop**, not in a managed cluster. Its owner could drop the triggers that protect the
+- **In the bank run the database ran in a container on one laptop**, not in a managed cluster. In the two real incidents the ledger was a local file. Only afterwards the first incident's ledger was rebuilt in a [standalone YugabyteDB AMP cluster](docs/amp-ledger.md), which is not the AMP inside a Meko datapack. The owner of a database could drop the triggers that protect the
   records.
 - **The audit chain shows that nobody edited the record**, not that each decision was right. A token shows who holds it.
 - **Checks run at the end of a recall.** There is no continuous monitoring.
@@ -87,7 +88,7 @@ Everything here is also visible in the console. Numbers come from `runs/cloud-v3
   suggest recognition rather than a fresh, careful review.
 - **No better accuracy.** All three methods got all four files right. Countersign cost the most.
 - **The review of the AI proposals includes an interruption.** Its time is an upper limit and does not show that such a review is slower than editing by hand.
-- **Countersign was given the evidence and the approved wording** in both runs on the first advisory: the owner had prepared the text for the original project. Only in the second incident did the program write the texts itself, and there one lost good advice. It can now look an advisory up by its number (`scripts/recall_advisory.py`), but somebody still has to name the
+- **Countersign was given the evidence and the approved wording** in both runs on the first advisory: the owner had prepared the text for the original project, with AI assistance. Only in the second incident did the program write the texts itself, and there one lost good advice. It can now look an advisory up by its number (`scripts/recall_advisory.py`), but somebody still has to name the
   number; it does not watch for withdrawals.
 - **The second run shows that it can work, not how often.** Two agents, two questions, one incident, one run ([result](docs/live-run-protocol.md)). Before the correction 2 of 4 answers repeated the false claim; the
   other 2 were UNKNOWN. The agents are told to trust an item marked as a verified correction, so it does not show that they would prefer it by themselves.
@@ -96,9 +97,9 @@ Everything here is also visible in the console. Numbers come from `runs/cloud-v3
 - **The second account belongs to the same person.** It shows that the correction crosses accounts. It is not a second user or a second organisation.
 - **The protocol was not public before the second run,** so that it is older than the result is our word.
 - **Going on in the middle was shown once,** in the second incident, on the same computer in another folder. The program was killed while it waited for a person, not in the middle of a change.
-- **In the second real incident the repair improved nothing.** The agents were right 10 of 10 before and after ([result](docs/second-incident-protocol.md#result-26-december-2026)), because a fourth file told the truth. Claude and Codex, asked from outside, were right on 7 of 8 correction questions before, on 8 of 8 with
+- **In the second real incident the repair improved nothing.** The agents were right 10 of 10 before and after ([result](docs/second-incident-protocol.md#result-26-december-2026)), because a fourth file told the truth. Claude and Codex, asked from outside, were right on 7 of 8 correction questions before (in two of the seven the search also returned earlier test answers), on 8 of 8 with
   the correction alone and on 8 of 8 after the full recall ([result](docs/cross-model-protocol.md#result-26-december-2026)). So over both real incidents we have one in which the recall changed answers, and none in which it did better than a published correction alone.
-- **Countersign dirties the memory it cleans.** Meko learns notes from our own messages; in the second incident 32 of them stood beside 6 real sections. They crowd search results, made one answer UNKNOWN, and four were flagged as the claim coming back, so the incident ended as partially recovered. The names of our test
+- **Countersign dirties the memory it cleans.** Meko learns notes from our own messages; in the second incident 32 of them stood beside 6 real sections. They crowd search results, made one answer UNKNOWN, and four were flagged as the claim coming back. That is one of the two reasons why the incident ended as partially recovered; the other is that no person had confirmed the file that was already right. The names of our test
   questions ("fix-pending") are one cause. Not fixed.
 - **A repair can lose good advice.** One of three repaired files no longer says what its patch prevents, and one valid sentence was reworded. Two more changes were outside the rule fixed for scoring and were found only when we compared the files side by side: an audit warning about deepmerge is gone from one file, and all three lost the reminder to check the patch again
   ([line by line](docs/approval-record.md#what-the-deepmerge-repairs-changed-besides-the-claim)). A person approved the texts knowing of the first loss. That person does not read Japanese, the language of the files, and relied on a machine translation.
@@ -107,7 +108,7 @@ Everything here is also visible in the console. Numbers come from `runs/cloud-v3
 - **Only one model family.** Claude Sonnet did all the checking, including the check of the correction notice. The ledger was SQLite, not YugabyteDB.
 - **The first run closed as partially recovered, and that result stays.** In the second run the published notice was recognised. The other cause, unrelated notes in the same datapack, could not occur there: the
   datapack was empty.
-- **Working copies only.** The public repositories still carry the old text until their maintainers change it.
+- **Working copies only.** The public repositories still carry the old text until their maintainers change it. Our [correction for the first project](https://github.com/o11y-dev/opentelemetry-skill/pull/132) was open and not reviewed on 27 December 2026.
 
 ## Known faults, not fixed
 

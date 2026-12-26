@@ -23,7 +23,7 @@ flowchart LR
   end
 
   subgraph CS["Countersign Recall: one orchestrator, runs by itself until a person is needed"]
-    CONTAIN["Contain"] --> HUNT["Hunt"] --> REM["Remediate"] --> TEACH["Learn"]
+    CONTAIN["Contain"] --> REM["Remediate"] --> TEACH["Learn"] --> PROVE["Prove"]
   end
 
   subgraph DB["Ledger, outside Meko: YugabyteDB, PostgreSQL,<br/>or a cluster in YugabyteDB AMP: what can be proven"]
@@ -35,7 +35,7 @@ flowchart LR
 
   OPERATOR["Operator: one report<br/>claim, truth, evidence"] --> CONTAIN
   PLAN["One recovery plan<br/>automatic · unclear · consequential"]
-  HUNT --> PLAN
+  CONTAIN --> PLAN
   REM --> PLAN
   PLAN --> PERSON["Person with a token:<br/>one decision for each item"] --> APP
   AUD -- "written by code" --> REPORT["Recovery report"]
@@ -45,13 +45,13 @@ flowchart LR
   A1 & A2 & A3 --> CONV
   A1 & A2 & A3 --> KB
   CONV --> LEARN --> MEM
-  CONV -- "which decisions read it?" --> HUNT
-  HUNT <--> MEM
+  CONV -- "which decisions read it?" --> CONTAIN
+  CONTAIN <--> MEM
   REM <--> APP
   REM -- "remove, correct, supersede" --> MEM
   REM --> VAL
   TEACH -- "checked correction" --> KB
-  TEACH -- "certificate" --> ART
+  PROVE -- "certificate" --> ART
   CS --> AUD
   CONV --> EV
   EV --- VAL
@@ -78,7 +78,7 @@ correction becomes collective knowledge, after a person has approved its exact w
 | Recall | As above, resumable from checkpoints in Meko that are signed with a key Meko never sees | `scripts/recall_advisory.py`, `checkpoint.py` |
 | Write the approved text back | Only if the file is still byte for byte the one that was reviewed; no commit, no push | `working_copies.py` |
 
-These steps ran live on 26 December 2026, from the number to four corrected working copies ([result](../live-run-protocol.md)). On the same day the second incident was [continued from Meko](../second-incident-protocol.md#after-the-machine-was-lost) after its program had been killed in the middle.
+These steps ran live on 26 December 2026, from the number to four corrected working copies ([result](../live-run-protocol.md)). On the same day the second incident was [continued from Meko](../second-incident-protocol.md#after-the-machine-was-lost) after its program had been killed while it waited for a person.
 
 ## From a report to a record
 

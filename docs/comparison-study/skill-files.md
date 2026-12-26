@@ -2,7 +2,7 @@
 
 **Status: ready, not run. No participant, no result.** Written on 2026-12-25, after the owner's own run and before any independent one.
 
-The [recorded comparison](../../README.md#the-first-incident-in-full) has one person in it, who built Countersign and saw the same text three times. This study repeats it with
+The [recorded comparison](../../docs/results-in-full.md#the-first-incident-in-full) has one person in it, who built Countersign and saw the same text three times. This study repeats it with
 people who did not. It is separate from the [bank study](README.md) and does not change that protocol.
 
 ## The question

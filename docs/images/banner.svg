@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-label="Countersign Recall. Incident recovery for AI memory." font-family='"Avenir Next","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif'>
+<defs><radialGradient id="a" cx=".82" cy=".1" r=".75"><stop offset="0" stop-color="#4a35b0" stop-opacity=".75"/><stop offset="1" stop-color="#4a35b0" stop-opacity="0"/></radialGradient><radialGradient id="b" cx=".08" cy="1" r=".7"><stop offset="0" stop-color="#1d4a94" stop-opacity=".6"/><stop offset="1" stop-color="#1d4a94" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="310" rx="22" fill="#080d1d"/><rect width="1200" height="310" rx="22" fill="url(#a)"/><rect width="1200" height="310" rx="22" fill="url(#b)"/>
+<g transform="translate(96 84)"><rect x="8" y="8" width="124" height="124" rx="35" fill="none" stroke="#fff" stroke-width="14"/><rect x="-20" y="61" width="180" height="18" rx="9" fill="#ff7a66" transform="rotate(-24 70 70)"/></g>
+<text x="292" y="160" font-size="86" font-weight="600" fill="#fff" letter-spacing="-2">Countersign Recall</text>
+<text x="296" y="222" font-size="39" fill="#cfd6f2">Incident recovery for <tspan fill="#b09bff" font-weight="600">AI memory</tspan></text>
+</svg>

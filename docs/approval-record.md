@@ -23,7 +23,9 @@ It also checks that every action came after its own approval, that a person with
 **What this means for the result.** The fresh agents answered between the notice and the promotion. They had read the repaired section, which a person had approved, and the notice, which no person had. The Meko traces of those answers call the notice an "approved correction"; that word meant the model's check.
 The program has asked a person about the notice since the second incident.
 
-**Where the words came from.** The owner had prepared the heading, the opening and the closing paragraph for the original project and gave them to the program beforehand. Countersign found the section, put these words in and kept the three security practices. In the second incident no wording was given, and the program wrote the texts.
+**Where the words came from.** *Clarified on 27 December 2026:* with AI assistance (Claude), as [pull request 132](https://github.com/o11y-dev/opentelemetry-skill/pull/132) says, the owner had prepared the heading, the opening and the closing paragraph for the original project, had read and approved them, and gave them to the program beforehand. Countersign found the section, put these words in and kept the three security practices. In the second incident no wording was given, and the program wrote the texts.
+
+**Two kinds of check in this incident.** The repaired text was approved by a person, bound to its SHA-256. The published notice was only checked by the model. The two are not the same, and the program treated them differently then.
 
 The approved section is, word for word, the one [offered to the original project](https://github.com/o11y-dev/opentelemetry-skill/pull/132) and the one approved in the first run on 25 December. That run's record is in `data/skill-recovery/events/countersign.jsonl`.
 
@@ -69,6 +71,15 @@ The scoring, fixed before the run, has two rules: the patch, its test and its pu
 | All three | The reminder to check or replace the patch once an official fix is out | **No,** it belongs to the claim | Half a loss. The owner's own corrected file keeps a reminder to check the patch whenever deepmerge is updated |
 
 The person who approved these texts does not read Japanese and relied on a machine translation. An approval shows who allowed which words. It does not show that the words are the best ones.
+
+### Why this incident closed as partially recovered
+
+*Added on 27 December 2026, from `open` in [`runs/second-incident.json`](../runs/second-incident.json).* Two reasons are recorded, and neither is the lost advice above:
+
+1. The second search flagged four notes that Meko had learned from our own status messages.
+2. No person had confirmed the fourth file, which was already right and still names the advisory.
+
+The lost advice is a separate flaw of the repairs. The closing rule does not look for it.
 
 ## Limits
 

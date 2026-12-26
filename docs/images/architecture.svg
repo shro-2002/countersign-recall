@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 844" role="img" aria-label="Architecture. Meko is in the middle and holds shared memory, decision traces, the knowledge base and artifacts. Public instruction files are loaded into it. Test agents, Claude and Codex read from it. Countersign works below in four phases: contain, remediate, learn, prove. A person approves the exact text before anything is rewritten. A ledger outside Meko keeps note versions, approvals and an audit chain. After the run, the ledger of the first incident was rebuilt from Meko in a standalone YugabyteDB AMP cluster." font-family='"Avenir Next","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif'><defs><marker id="cor" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff8d7f"/></marker><marker id="grn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#63e2a9"/></marker><marker id="vio" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b09bff"/></marker><marker id="blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#83b4ff"/></marker><marker id="amb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffc766"/></marker></defs><rect width="1200" height="844" rx="22" fill="#080d1d"/><rect x="24" y="48" width="226" height="122" rx="14" fill="#2b1620" stroke="#ff8d7f" stroke-width="2" />
+<text x="44" y="84" font-size="22" fill="#ff8d7f" font-weight="600" text-anchor="start">Instruction files</text>
+<text x="44" y="112" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">Public, for AI agents.</text>
+<text x="44" y="136" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">Some claims are stale</text>
+<rect x="24" y="252" width="226" height="122" rx="14" fill="#0d2a25" stroke="#63e2a9" stroke-width="2" />
+<text x="44" y="288" font-size="22" fill="#63e2a9" font-weight="600" text-anchor="start">Working copies</text>
+<text x="44" y="316" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">Corrected locally.</text>
+<text x="44" y="340" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">Public files unchanged</text>
+<rect x="322" y="30" width="566" height="362" rx="20" fill="#1c1842" stroke="#b09bff" stroke-width="2" />
+<text x="346" y="76" font-size="32" fill="#b09bff" font-weight="600" text-anchor="start">Meko<tspan dx="12" font-size="20" font-weight="400" fill="#a9b5d6">what the agents know</tspan></text>
+<rect x="346.0" y="100" width="251.0" height="124" rx="12" fill="#2a2360" stroke="#4b3f9a" stroke-width="2" />
+<text x="364.0" y="136" font-size="21" fill="#f0f3ff" font-weight="600" text-anchor="start">Shared memory</text>
+<text x="364.0" y="166" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">The notes every</text>
+<text x="364.0" y="190" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">agent searches</text>
+<rect x="613.0" y="100" width="251.0" height="124" rx="12" fill="#2a2360" stroke="#4b3f9a" stroke-width="2" />
+<text x="631.0" y="136" font-size="21" fill="#f0f3ff" font-weight="600" text-anchor="start">Decision traces</text>
+<text x="631.0" y="166" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">What an agent read,</text>
+<text x="631.0" y="190" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">and the reason it gave</text>
+<rect x="346.0" y="240" width="251.0" height="124" rx="12" fill="#2a2360" stroke="#4b3f9a" stroke-width="2" />
+<text x="364.0" y="276" font-size="21" fill="#f0f3ff" font-weight="600" text-anchor="start">Knowledge base</text>
+<text x="364.0" y="306" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">Published</text>
+<text x="364.0" y="330" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">corrections</text>
+<rect x="613.0" y="240" width="251.0" height="124" rx="12" fill="#2a2360" stroke="#4b3f9a" stroke-width="2" />
+<text x="631.0" y="276" font-size="21" fill="#f0f3ff" font-weight="600" text-anchor="start">Artifacts</text>
+<text x="631.0" y="306" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">Checkpoints and</text>
+<text x="631.0" y="330" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">the recovery report</text>
+<rect x="956" y="30" width="220" height="110" rx="14" fill="#111a33" stroke="#33406b" stroke-width="2" />
+<text x="976" y="76" font-size="22" fill="#f0f3ff" font-weight="600" text-anchor="start">Our test agents</text>
+<text x="976" y="106" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">Both incidents</text>
+<rect x="956" y="156" width="220" height="110" rx="14" fill="#111a33" stroke="#33406b" stroke-width="2" />
+<text x="976" y="202" font-size="22" fill="#f0f3ff" font-weight="600" text-anchor="start">Claude</text>
+<text x="976" y="232" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">Second incident</text>
+<rect x="956" y="282" width="220" height="110" rx="14" fill="#111a33" stroke="#33406b" stroke-width="2" />
+<text x="976" y="328" font-size="22" fill="#f0f3ff" font-weight="600" text-anchor="start">Codex</text>
+<text x="976" y="358" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">Second incident</text>
+<rect x="24" y="470" width="226" height="146" rx="14" fill="#2a210f" stroke="#ffc766" stroke-width="2" />
+<text x="44" y="506" font-size="22" fill="#ffc766" font-weight="600" text-anchor="start">A person</text>
+<text x="44" y="534" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">Approves the exact</text>
+<text x="44" y="558" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">new text, before</text>
+<text x="44" y="582" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">anything is rewritten</text>
+<rect x="322" y="460" width="566" height="166" rx="20" fill="#0f2145" stroke="#83b4ff" stroke-width="2" />
+<text x="346" y="500" font-size="26" fill="#83b4ff" font-weight="600" text-anchor="start">Countersign<tspan dx="12" font-size="17.5" font-weight="400" fill="#a9b5d6">runs by itself until a person is needed</tspan></text>
+<rect x="346.0" y="518" width="120.5" height="92" rx="10" fill="#17305f" stroke="#34589c" stroke-width="2" />
+<text x="406.25" y="546" font-size="18.5" fill="#f0f3ff" font-weight="600" text-anchor="middle">Contain</text>
+<text x="406.25" y="570" font-size="16" fill="#a9b5d6" font-weight="400" text-anchor="middle">find the</text>
+<text x="406.25" y="591" font-size="16" fill="#a9b5d6" font-weight="400" text-anchor="middle">false note</text>
+<rect x="478.5" y="518" width="120.5" height="92" rx="10" fill="#17305f" stroke="#34589c" stroke-width="2" />
+<text x="538.75" y="546" font-size="18.5" fill="#f0f3ff" font-weight="600" text-anchor="middle">Remediate</text>
+<text x="538.75" y="570" font-size="16" fill="#a9b5d6" font-weight="400" text-anchor="middle">repair it,</text>
+<text x="538.75" y="591" font-size="16" fill="#a9b5d6" font-weight="400" text-anchor="middle">if approved</text>
+<rect x="611.0" y="518" width="120.5" height="92" rx="10" fill="#17305f" stroke="#34589c" stroke-width="2" />
+<text x="671.25" y="546" font-size="18.5" fill="#f0f3ff" font-weight="600" text-anchor="middle">Learn</text>
+<text x="671.25" y="570" font-size="16" fill="#a9b5d6" font-weight="400" text-anchor="middle">publish the</text>
+<text x="671.25" y="591" font-size="16" fill="#a9b5d6" font-weight="400" text-anchor="middle">correction</text>
+<rect x="743.5" y="518" width="120.5" height="92" rx="10" fill="#17305f" stroke="#34589c" stroke-width="2" />
+<text x="803.75" y="546" font-size="18.5" fill="#f0f3ff" font-weight="600" text-anchor="middle">Prove</text>
+<text x="803.75" y="570" font-size="16" fill="#a9b5d6" font-weight="400" text-anchor="middle">ask agents</text>
+<text x="803.75" y="591" font-size="16" fill="#a9b5d6" font-weight="400" text-anchor="middle">again</text>
+<rect x="24" y="704" width="226" height="100" rx="14" fill="#0d2a25" stroke="#63e2a9" stroke-width="2" />
+<text x="44" y="740" font-size="22" fill="#63e2a9" font-weight="600" text-anchor="start">Recovery report</text>
+<text x="44" y="768" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">Written by code</text>
+<rect x="322" y="694" width="566" height="120" rx="20" fill="#0f2145" stroke="#83b4ff" stroke-width="2" />
+<text x="346" y="732" font-size="26" fill="#83b4ff" font-weight="600" text-anchor="start">Ledger<tspan dx="12" font-size="17.5" font-weight="400" fill="#a9b5d6">outside Meko: a local file in the runs</tspan></text>
+<rect x="346.0" y="750" width="164.66666666666666" height="48" rx="10" fill="#17305f" stroke="#34589c" stroke-width="2" />
+<text x="428.3333333333333" y="781" font-size="18" fill="#f0f3ff" font-weight="600" text-anchor="middle">Note versions</text>
+<rect x="522.6666666666666" y="750" width="164.66666666666666" height="48" rx="10" fill="#17305f" stroke="#34589c" stroke-width="2" />
+<text x="605.0" y="781" font-size="18" fill="#f0f3ff" font-weight="600" text-anchor="middle">Approvals</text>
+<rect x="699.3333333333333" y="750" width="164.66666666666666" height="48" rx="10" fill="#17305f" stroke="#34589c" stroke-width="2" />
+<text x="781.6666666666666" y="781" font-size="18" fill="#f0f3ff" font-weight="600" text-anchor="middle">Audit chain</text>
+<rect x="956" y="470" width="220" height="344" rx="14" fill="#0f2145" stroke="#83b4ff" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="976" y="508" font-size="22" fill="#83b4ff" font-weight="600" text-anchor="start">YugabyteDB</text>
+<text x="976" y="535" font-size="22" fill="#83b4ff" font-weight="600" text-anchor="start">AMP</text>
+<text x="976" y="572" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">Standalone cluster</text>
+<text x="976" y="598" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">After the run, the</text>
+<text x="976" y="624" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">first incident’s ledger</text>
+<text x="976" y="650" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">was rebuilt here from</text>
+<text x="976" y="676" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start">Meko: 17 of 17 steps</text>
+<text x="976" y="702" font-size="17" fill="#f0f3ff" font-weight="400" text-anchor="start"></text>
+<text x="976" y="728" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">Not the AMP inside</text>
+<text x="976" y="754" font-size="17" fill="#a9b5d6" font-weight="400" text-anchor="start">a Meko datapack</text>
+<path d="M254 109H314" fill="none" stroke="#ff8d7f" stroke-width="3"  marker-end="url(#cor)" />
+<path d="M318 313H260" fill="none" stroke="#63e2a9" stroke-width="3"  marker-end="url(#grn)" />
+<path d="M898 85H946" fill="none" stroke="#b09bff" stroke-width="3"  marker-end="url(#vio)" marker-start="url(#vio)"/>
+<path d="M898 211H946" fill="none" stroke="#b09bff" stroke-width="3"  marker-end="url(#vio)" marker-start="url(#vio)"/>
+<path d="M898 337H946" fill="none" stroke="#b09bff" stroke-width="3"  marker-end="url(#vio)" marker-start="url(#vio)"/>
+<path d="M452 402V450" fill="none" stroke="#83b4ff" stroke-width="3"  marker-end="url(#blue)" marker-start="url(#blue)"/>
+<text x="470" y="434" font-size="17.5" fill="#a9b5d6" font-weight="400" text-anchor="start">find, repair, publish, checkpoint</text>
+<path d="M254 543H314" fill="none" stroke="#ffc766" stroke-width="3"  marker-end="url(#amb)" />
+<path d="M452 630V684" fill="none" stroke="#83b4ff" stroke-width="3"  marker-end="url(#blue)" />
+<text x="470" y="665" font-size="17.5" fill="#a9b5d6" font-weight="400" text-anchor="start">every version and approval</text>
+<path d="M318 754H260" fill="none" stroke="#63e2a9" stroke-width="3"  marker-end="url(#grn)" />
+<path d="M848 396V424H1066V460" fill="none" stroke="#b09bff" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#vio)" />
+<text x="910" y="418" font-size="16.5" fill="#a9b5d6" font-weight="400" text-anchor="middle">after the run</text></svg>

@@ -4,9 +4,11 @@
 
 Open **[shro-2002.github.io/countersign-recall](https://shro-2002.github.io/countersign-recall/)**. It needs no sign-in. The same file is in the repository: `dashboard/public/index.html`.
 
-**The first box answers the question of Challenge 07 for one real answer: why did the agent say that?** What we asked, what it answered, its reason from Meko's trace, what it had read, what is true, who approved the repair, and what agents say now.
+**The first panel answers the question of Challenge 07 for one real answer: why did the agent say that?** It shows what we asked, what it answered, its reason from Meko's trace, what is true, who approved the repair, and what agents say now. The page replays recorded runs; it is not a production service.
 
 Press **Start the 2-minute walkthrough**: six steps follow one real decision from the wrong answer to the approved repair, and a map shows which part of the system did what. Press **Next step →** to move on; nothing moves by itself. At the end, **Inspect the evidence →** opens the record of this decision, and **Evidence tour** shows the records behind it in four stops: the answer, the change and its approval, fresh agents before and after, and a record that shows when somebody edits it. The walkthrough is about 460 words, two minutes at 230 words a minute (we have not timed readers); the evidence tour takes about two more.
+
+Prefer to watch? [Demo film, 4:49](https://youtu.be/v3hfkzR-OqY). Prefer to read? [Ten slides](Countersign_Recall_Pitch_Deck.pdf).
 
 Then, on your own:
 
@@ -76,7 +78,7 @@ It changes nothing and sends nothing to Meko or a model.
 | All eight answers with reasons, search steps and evidence ids | [`runs/live-recall-2.json`](../../runs/live-recall-2.json), `trace_as_meko_returned_it` |
 | The recovery report that was stored in Meko | [live-run-report.md](../live-run-report.md) |
 | What was fixed before the run, and what the result does not show | [live-run-protocol.md](../live-run-protocol.md) |
-| Compared with doing it by hand, with a plain correction and with other products | [Three ways](../../README.md#first-run-25-december-2026-the-same-job-done-three-ways), [alternatives](../competitive-differentiation.md), [when it is not worth it](../first-buyer.md) |
+| Compared with doing it by hand, with a plain correction and with other products | [Three ways](../results-in-full.md#first-run-25-december-2026-the-same-job-done-three-ways), [alternatives](../competitive-differentiation.md), [when it is not worth it](../first-buyer.md) |
 
 ## 5 minutes: check the numbers
 
@@ -120,5 +122,5 @@ Customers, cases and notes of the bank are made up. The withdrawn advisory with 
 
 ## Next
 
-[Architecture](architecture.md) · [Evidence per criterion](rubric-evidence-summary.md) · [Meko evidence matrix](meko-evidence-matrix.md) · [Limitations](../../LIMITATIONS.md) ·
+[Results in full](../results-in-full.md) · [Architecture](architecture.md) · [Evidence per criterion](rubric-evidence-summary.md) · [Meko evidence matrix](meko-evidence-matrix.md) · [Limitations](../../LIMITATIONS.md) ·
 [Claim registry](../../analysis/claim-evidence-registry.json)

@@ -1,6 +1,6 @@
 # Evidence package
 
-One page for judges, 26 December 2026. Each line says what was shown and where to check it. The three experiments of 26 December were each run once, by rules written down before; interruptions and changes are listed in their protocols.
+One page for judges, 26 December 2026; clarified on 27 December. Each line says what was shown and where to check it. The three experiments of 26 December were each run once, by rules written down before; interruptions and changes are listed in their protocols.
 
 ## In one sentence
 
@@ -27,9 +27,11 @@ What changed in the second incident, in English:
 
 **[Every approval, and the files that came out](../approval-record.md):** `uv run python scripts/reconcile_approvals.py`. That comparison also found losses that our scoring rule does not count: a warning about the audit result in one file, and in all three the reminder to check the patch again.
 
-In the first incident the new wording was the owner's, given beforehand. In the second the program wrote it.
+In the first incident the owner had prepared the new wording beforehand, with AI assistance, and approved the exact text. In the second the program wrote it.
 
-The public files themselves are not repaired. A [correction](https://github.com/o11y-dev/opentelemetry-skill/pull/132) was offered to the first project; nobody was contacted about the second.
+**Why the second is only partially recovered:** four notes that Meko had learned from our own messages were still flagged, and no person had confirmed the file that was already right. The lost advice is a separate flaw.
+
+The public files themselves are not repaired. A [correction](https://github.com/o11y-dev/opentelemetry-skill/pull/132) was offered to the first project, open and not reviewed on 27 December 2026; nobody was contacted about the second.
 
 ## 2. Claude and Codex on one memory
 
@@ -39,7 +41,7 @@ The public files themselves are not repaired. A [correction](https://github.com/
 | Codex, questions about the correction | 0 of 2 | 4 of 4 | 4 of 4 | 4 of 4 |
 | Both, controls | | 12 of 12 | 12 of 12 | 12 of 12 |
 
-**It shows** that agents of two vendors, knowing nothing by themselves, answer from the same note in Meko. **It does not show** that our recall taught them: the fourth file already told the truth, and the correction alone did as well. By our own rule we may not claim more. [All rules, answers and departures](../cross-model-protocol.md#result-26-december-2026)
+**It shows** that agents of two vendors, knowing nothing by themselves, answer from the same note in Meko. **It does not show** that our recall taught them: the fourth file already told the truth, and the correction alone did as well. Two of the seven right answers before the repair came from searches that also returned earlier test answers. By our own rule we may not claim more. [All rules, answers and departures](../cross-model-protocol.md#result-26-december-2026)
 
 ## 3. The program is killed, its folder abandoned
 
@@ -75,9 +77,9 @@ We had estimated $0.12 for the second incident.
 
 ## 6. Against the alternatives
 
-| | Right next answer | False note gone | Past decisions found | Who approved which words | Lost machine |
+| | Right next answer | False note gone | Past decisions found | Who approved which words | Killed program |
 |---|---|---|---|---|---|
-| Publish a correction that agents are told to trust | **As good as we are,** in every comparison we made | no | no | no | nothing to lose |
+| Publish a correction that agents are told to trust | **As good as we are,** in every comparison we made | no | no | no | nothing to resume |
 | The same, plus a log search and asking the agents again | **yes** | no | **yes, the same ten** | no | |
 | A person edits the files | **yes, free, as accurate** | in the files they find | no | in the commit | |
 | Countersign Recall | yes | yes | yes, on invented bank data | yes | continues, and asks again |
@@ -94,7 +96,7 @@ We give no score.
 | Impact (25) | Two withdrawn advisories in real public instruction files, one with 0 of 4 to 4 of 4 | One of two incidents showed no gain. No outside user, no known harm in the real cases |
 | Technical execution (20) | Lost approvals are asked for again; nothing twice; approval bound to the exact text; three databases | One of three repairs lost good advice. Partially recovered |
 | Innovation (15) | A restored copy acts only on approvals in its own ledger, and asks again; each answer joined to the version of the note it had read | Finding copies and replaying decisions is not new |
-| Presentation (10) | Predictions written first; what went against us is on this page | The video is not recorded |
+| Presentation (10) | Predictions written first; what went against us is on this page | Nobody outside the team has tried the page |
 
 ## 8. Check it yourself
 
@@ -116,7 +118,7 @@ Without keys. The network is needed once, for the packages.
 | `runs/cross-model.json`, `runs/incident-audit.json` | Claude and Codex: 64 answers, two audits |
 | `runs/amp-restore.json`, `runs/amp-question.json` | The ledger in the separate AMP cluster, and the joined answer |
 
-The film follows the [storyboard](demo-script.md).
+**To watch and to read:** [Demo film, 4:49](https://youtu.be/v3hfkzR-OqY), [what it says and shows](demo-script.md), [every claim in it](evidence-index.md). [Pitch deck](Countersign_Recall_Pitch_Deck.pdf), ten slides.
 
 ## 9. Limits
 

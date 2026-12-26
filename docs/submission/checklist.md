@@ -7,9 +7,10 @@
 
 | Item | State | Who |
 |---|---|---|
-| Video under 5 minutes, as a link | Storyboard ready ([4 min](demo-script.md)). **Not recorded** | Owner |
+| Video under 5 minutes, as a link | Finished on 27 December 2026: [4:49 on YouTube](https://youtu.be/v3hfkzR-OqY), public, [what it says](demo-script.md) | Done |
 | GitHub repository, public or open source, with setup instructions | [Public](https://github.com/shro-2002/countersign-recall) since 26 December 2026. Setup and every command were tried in an anonymous clone | Done |
-| Documentation (optional) | README, [architecture](architecture.md), [Meko evidence](meko-evidence-matrix.md), [limits](../../LIMITATIONS.md) | Done |
+| Slides (optional) | [Ten slides](Countersign_Recall_Pitch_Deck.pdf), with the film's address on slide 10 | Done |
+| Documentation (optional) | README, [results in full](../results-in-full.md), [architecture](architecture.md), [Meko evidence](meko-evidence-matrix.md), [limits](../../LIMITATIONS.md) | Done |
 
 ## What Theme 7 asks for
 
@@ -17,9 +18,9 @@
 |---|---|---|
 | A multi-agent system that makes real decisions | Three bank agents, live on Meko Cloud, synthetic customers | Done |
 | Traces for 10 or more decisions | 36 traced decisions for each incident | Done |
-| "Explain this decision" for a non-technical reader, within 2 minutes | *Overview*, *Start the 2-minute walkthrough*; [Meko's portal](../meko-portal-demo.md); *Investigation*, any customer | Built. All of it is about 460 words, 2 minutes at 230 words a minute. **Not tried by an independent person** |
+| "Explain this decision" for a non-technical reader, within 2 minutes | *Overview*, *Start the 2-minute walkthrough*, then **Next step →** five times; [Meko's portal](../meko-portal-demo.md); *Investigation*, any customer | Built. The walkthrough is about 460 words, 2 minutes at 230 words a minute. **Not tried by an independent person** |
 | An audit report made from trace data | *Download the recovery report*; for the real advisory it was stored in Meko and read back | Done |
-| Encouraged: replay or resume a failed workflow | Stop the demonstration and press *Resume*. A finished recall was restored from Meko alone, live | Done, and a run killed in the middle was continued from Meko, live |
+| Encouraged: replay or resume a failed workflow | Stop the demonstration and press *Resume*. A finished recall was restored from Meko alone, live | Done, and a run killed while it waited for a person was continued from Meko, live |
 
 ## Before the repository becomes public
 
@@ -32,13 +33,17 @@
 - [x] Only `dashboard/public/` is the web page: [checklist](hosting-checklist.md)
 - [x] The repository is called `countersign-recall`. The owner's public `countersign` is another project
 
-## Before the video
+## Before handing in
 
-- [ ] Everything under *Before recording* in the [demo script](demo-script.md)
-- [ ] The state of the correction in the original repository is said as it is on that day
+- [x] The film and the deck say what the records say: [every claim](evidence-index.md)
+- [x] The state of the correction in the original repository was read on 27 December 2026: open, no review, no comment
+- [ ] The owner has listened to the film once
+- [x] The film is [on YouTube](https://youtu.be/v3hfkzR-OqY) and plays without signing in; its address is in the README, on slide 10 and in these documents
+- [ ] The entry form is filled in and sent
+- [ ] The correction's state is read again on the day of the entry
 
 ## Optional, not needed for the submission
 
-- The maintainers accept the [correction](https://github.com/o11y-dev/opentelemetry-skill/pull/132), submitted on 25 December 2026.
+- The maintainers accept the [correction](https://github.com/o11y-dev/opentelemetry-skill/pull/132), submitted on 25 December 2026, open and not reviewed on 27 December 2026.
 - People outside the team explain one decision within two minutes ([trial](../human-approval-test.md), [usability test](../usability-study/README.md)). **Not done**, and said so on every page where it matters.
 - The [independent comparison](../comparison-study/skill-files.md).
