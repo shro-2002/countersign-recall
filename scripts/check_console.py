@@ -59,9 +59,9 @@ def serve(page: Path) -> str:
     return f"http://localhost:{server.server_address[1]}/{page.name}"
 
 
-def open_page(browser, url: str, size: str = "laptop", scheme: str = "light") -> tuple[Page, list[str]]:
+def open_page(browser, url: str, size: str = "laptop", scheme: str = "light", motion: str = "reduce") -> tuple[Page, list[str]]:
     width, height = SIZES[size]
-    context = browser.new_context(viewport={"width": width, "height": height}, color_scheme=scheme, reduced_motion="reduce")
+    context = browser.new_context(viewport={"width": width, "height": height}, color_scheme=scheme, reduced_motion=motion)
     context.add_init_script(f"localStorage.setItem('countersign.theme', localStorage.getItem('countersign.theme') || '{scheme}')")  # the page starts dark for a new visitor
     page, errors = context.new_page(), []
     page.set_default_timeout(10_000)
@@ -195,6 +195,63 @@ def check_walkthrough(browser, url: str) -> None:
         page.locator("#decision button", has_text="Back to the story").click()
     check("each of the 11 parts says what it did", len(parts_told) == 11 and all(parts_told))
     check(f"no script errors in the walkthrough {errors[:2]}", not errors)
+
+
+def check_guidance(browser, url: str) -> None:
+    """A new visitor sees that the walkthrough is clicked through: where to click, how far it goes, what comes next and how it ends."""
+    record = "() => { window.seen = []; const note = () => { seen.push(Math.round(scrollY)); requestAnimationFrame(note); }; note(); }"
+    in_view = "id => { const r = document.querySelector(id).getBoundingClientRect(); return r.top >= document.querySelector('.top').offsetHeight && r.bottom <= innerHeight; }"
+    for size, motion in (("laptop", "no-preference"), ("laptop", "reduce"), ("mobile", "no-preference"), ("small-mobile", "reduce")):
+        page, errors = open_page(browser, url, size, "dark", motion)
+        name = f"{size}, motion {motion}"
+        page.evaluate(record)
+        page.click("#start-walkthrough")
+        page.wait_for_selector("#story-nav.is-cued")
+        moving = page.evaluate("getComputedStyle(document.querySelector('#story-nav')).transitionDuration") != "0s"
+        page.wait_for_timeout(900)
+        check(f"{name}: starting shows the panel with its instruction and Next step", all(page.evaluate(in_view, i) for i in ("#story-nav", "#story-hint", "#story-steps")) and page.evaluate("document.activeElement.id") == "story-next")
+        ways = len(page.evaluate("[...new Set(seen)]"))
+        check(f"{name}: the page {'glides to it' if motion == 'no-preference' else 'moves there at once, without motion'}", (ways > 4 and moving) if motion == "no-preference" else (ways <= 3 and not moving))
+        check(f"{name}: the instruction and the button say what to do", page.inner_text("#story-hint") == "Follow 6 steps. Click Next to continue." and page.inner_text("#story-next") == "Next step →")
+        page.wait_for_selector("#story-nav:not(.is-cued)", timeout=4000)
+        page.wait_for_timeout(300)
+        check(f"{name}: nothing moves on by itself", "Step 1 of 6" in page.inner_text("#story-count"))
+        titles, previews, wrong = [], [], []
+        for step in range(1, 7):
+            titles.append(page.inner_text(".story-body h3"))
+            previews.append(page.inner_text("#story-preview") if page.locator("#story-preview").is_visible() else "")
+            done, now = page.locator("#story-steps .is-past").count(), page.locator("#story-steps [aria-current=step]").get_attribute("data-step")
+            if (done, now, page.locator("#story-steps button").count()) != (step - 1, str(step - 1), 6) or not page.evaluate(in_view, "#story-next"):
+                wrong.append(step)
+            if step < 6:
+                page.click("#story-next")
+        check(f"{name}: the six segments follow every step, with the button in view {wrong}", not wrong)
+        expected = [f"Up next: {t}" for t in titles[1:]] + [""]
+        check(f"{name}: the preview names the step that follows", previews == expected or (size == "small-mobile" and not any(previews)))
+        ending = page.inner_text("#decision")
+        check(f"{name}: step six says that it is complete and sums up the decision", page.inner_text("#story-hint") == "Walkthrough complete" and all(w in page.inner_text("#story-done") for w in ("PENDING", "approved", "4 of 4", "public files")) and "Next step" not in ending)
+        for segment in (2, 5):
+            page.locator("#story-steps button").nth(segment).click()
+            check(f"{name}: segment {segment + 1} opens its step", f"Step {segment + 1} of 6" in page.inner_text("#story-count"))
+        page.click("#story-back")
+        check(f"{name}: Back returns from the end", "Step 5 of 6" in page.inner_text("#story-count") and page.inner_text("#story-next") == "Next step →" and page.inner_text("#story-hint").startswith("Follow 6"))
+        page.click("#story-next")
+        page.click("#open-evidence")
+        page.wait_for_selector("#trace")
+        check(f"{name}: the evidence link opens the record of this decision", page.evaluate("location.hash") == "#/audit/advisory" and all(page.locator(i).count() == 1 for i in ("#trace", "#change", "#second-run")) and page.evaluate("scrollY") == 0)
+        page.go_back()
+        check(f"{name}: going back returns to the end of the walkthrough", "Step 6 of 6" in page.inner_text("#story-count"))
+        page.click("#story-next")
+        check(f"{name}: after the end the next story starts with its own instruction", page.inner_text("#story-hint") == "Follow 3 steps. Click Next to continue." and page.locator("#story-steps button").count() == 3)
+        visit(page, "audit/advisory")
+        if size != "laptop":
+            page.click("#menu")
+        page.click("#guide")
+        page.wait_for_selector("#story-nav.is-cued")
+        page.wait_for_timeout(900)
+        check(f"{name}: the walkthrough also starts from another page", "Step 1 of 6" in page.inner_text("#story-count") and page.evaluate(in_view, "#story-next"))
+        check(f"{name}: no script errors {errors[:2]}", not errors)
+        page.context.close()
 
 
 def check_origins(page: Page) -> None:
@@ -518,6 +575,7 @@ def main() -> int:
             "layouts": lambda: check_layouts(browser, url, shots),
             "links": lambda: on_one_page(check_links, check_counts, check_origins, check_practice_rules),
             "walkthrough": lambda: (check_walkthrough(browser, url), check_tour(browser, url)),
+            "guidance": lambda: check_guidance(browser, url),
             "accessibility": lambda: check_accessibility(browser, url),
             "outcomes": lambda: (check_other_outcomes(browser, source, scratch), check_public_is_offline(browser, source, scratch)),
             "live": lambda: (check_live(browser, source, scratch), check_reported_date(browser, source, scratch, shots)),

@@ -150,23 +150,29 @@ dl{margin:0;display:grid;gap:12px}dt{font-weight:600}dd{margin:0;color:var(--mut
 .phases{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:12.5px;color:var(--muted)}.phases i{font-style:normal}.phases i.is-on{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--act-fill);text-decoration-thickness:2px;text-underline-offset:4px}
 
 /* the story beside the map */
-.story{padding:0;gap:0;overflow:hidden}
+.story{padding:0;gap:0;overflow:hidden;scroll-margin-top:66px}
 .story-tabs{display:flex;align-items:center;gap:2px;overflow-x:auto;padding:0 16px 0 10px;border-bottom:1px solid var(--line);background:var(--sunk)}
 .story-tabs .origin{margin-left:auto;flex:none}.story-tabs button{border:0;background:none;border-radius:0;white-space:nowrap;font-size:14.5px;color:var(--muted);padding:12px 12px;min-height:46px;border-bottom:2px solid transparent}.story-tabs button:hover{color:var(--ink)}.story-tabs button[aria-pressed=true]{color:var(--ink);font-weight:600;border-color:var(--act-fill)}
 .story-grid{display:grid;grid-template-columns:clamp(312px,26vw,390px) minmax(0,1fr)}
-.story-text{padding:16px 22px 18px;display:grid;grid-template-rows:auto 1fr auto;gap:12px;border-right:1px solid var(--line);min-height:500px}.story-text .row button{min-height:38px;padding:5px 14px}
+.story-text{padding:16px 22px 18px;display:grid;grid-template-rows:auto auto 1fr auto;gap:12px;border-right:1px solid var(--line);min-height:500px}.story-text .row button{min-height:38px;padding:5px 14px}
 .story-body{display:grid;gap:12px;align-content:start}.story-body h3{font-size:21px;line-height:1.22;letter-spacing:-.02em}.story-body h3:focus{outline:none}
 .story-body .said{font-size:35px;line-height:1.05;font-weight:600;letter-spacing:-.03em}.said-pair{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:baseline}.said-pair .stack{display:contents}.said-pair .said{font-size:29px}.story-body .limit{font-size:13.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
 .story-map{padding:20px 22px;min-width:0}
-.dots{display:flex;gap:4px;list-style:none;margin:0;padding:0}.dots button{width:27px;min-height:27px;padding:0;border-radius:var(--r-s);display:grid;place-items:center;font-size:13.5px;font-weight:600;border-color:var(--line);background:none;color:var(--muted)}.dots button[aria-current]{background:var(--act-fill);border-color:var(--act-fill);color:var(--act-ink)}.dots .is-past button{color:var(--ink);border-color:var(--line-strong)}
+.story-nav{gap:8px;border-radius:var(--r-m)}.story-nav.is-cued{box-shadow:0 0 0 5px var(--act-soft),0 0 0 7px var(--act-fill)}
+.story-hint{color:var(--ink)}.story-hint.is-done{color:var(--good);font-weight:600}.story-hint.is-done::before{content:"✓ "/""}.story-preview{align-self:end}.story-preview:empty{display:none}
+.segments{display:flex;gap:5px;list-style:none;margin:0;padding:0}.segments li{flex:1}.story-text .segments button{display:block;width:100%;min-height:24px;padding:0;border:0;background:none}
+.segments button::before{content:"";display:block;height:4px;border-radius:2px;background:var(--line-strong)}.segments .is-past button::before{background:color-mix(in srgb,var(--act-fill) 62%,var(--panel))}.segments button[aria-current]::before{background:var(--act-fill)}.segments button:hover::before{background:var(--act)}
+.story-done{display:grid;gap:11px;padding:12px 14px;border:1px solid var(--good-line);border-radius:var(--r-m);background:var(--good-soft)}.story-done p{font-size:14.5px;line-height:1.45}.story-text .story-done button.link{min-height:24px;padding:0;font-size:14.5px}
+.as-button{display:inline-flex;align-items:center;gap:5px;min-height:42px;padding:8px 16px;border-radius:var(--r-m);background:var(--act-fill);color:var(--act-ink);font-weight:600;text-decoration:none}.as-button:hover{background:color-mix(in srgb,var(--act-fill) 86%,var(--ink))}
 .pairs{display:grid;gap:7px;margin:0}.pairs div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;border-top:1px solid var(--line);padding-top:7px}.pairs div:first-child{border-top:0;padding-top:0}.pairs dt{font-weight:400;color:var(--muted);font-size:14.5px}.pairs dd{font-weight:600;color:var(--ink);text-align:right}
 
 @media (max-width:1180px){.story-grid{grid-template-columns:minmax(0,1fr)}.story-text{border-right:0;border-bottom:1px solid var(--line);min-height:0}}
 @media (max-width:800px){.story-tabs{padding:0 6px}.story-tabs .origin{display:none}.story-text{padding:18px 16px 16px}.story-map{padding:16px}.story-body .said{font-size:31px}
 .map{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"files files" "meko meko" "agents agents" "cs cs" "person ledger";gap:10px}.map>svg{display:none}.meko{margin-inline:0}.agents{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.agents .unit{padding:9px 8px;align-content:start}
-.dots button{width:38px;min-height:44px}.story-text .row button{min-height:44px}.unit{min-height:48px}}
+.story-text .segments button,.story-text .story-done button.link,.as-button{min-height:44px}.story-text .row button{min-height:44px}.unit{min-height:48px}}
+@media (max-width:360px){.story-preview{display:none}}
 @media (max-width:430px){.story-body h3{font-size:20px}}
-@media (prefers-reduced-motion:no-preference){.unit{transition:border-color .2s,box-shadow .2s}.map path.is-on{stroke-dasharray:7 5;animation:route .9s linear infinite}.map:not(.is-fresh) path.is-on{animation:none;stroke-dasharray:none}@keyframes route{to{stroke-dashoffset:-24}}}
+@media (prefers-reduced-motion:no-preference){.unit{transition:border-color .2s,box-shadow .2s}.story-nav{transition:box-shadow .45s}.map path.is-on{stroke-dasharray:7 5;animation:route .9s linear infinite}.map:not(.is-fresh) path.is-on{animation:none;stroke-dasharray:none}@keyframes route{to{stroke-dashoffset:-24}}}
 
 .hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 40px;align-items:center}.hero h1{grid-column:1/-1}.hero p{font-size:16.5px;line-height:1.5;color:var(--muted);max-width:74ch}
 .section{display:grid;gap:18px;margin-top:calc(var(--space) - 24px);min-width:0}.section>.head h2{font-size:25px;letter-spacing:-.022em}.section>.head p{margin-top:6px}
@@ -585,7 +591,8 @@ function decisionSteps() {
       limit: ["The correction for the original project was ", outside(UPSTREAM, REAL.upstream), `. The working copies were written last, at ${utc(T.copies)}.`],
       lit: ["cs", "memory", "knowledge", "files"], routes: [["cs-memory", "good"], ["cs-knowledge", "good"], ["memory-files", "good"]], phases: ["remediate", "learn"], facts: {memory: ["good", "Repaired"], knowledge: ["good", "Published"], files: ["good", "4 repaired"]}},
     {title: "Asked again, the agents were right", body: () => [said("good", a.after, "New conversation, same question"), pairs([["Right before (2 wrong, 2 unknown)", `${right("before")} of ${S.length}`], ["Right after", `${right("after")} of ${S.length}`]]),
-        h("div", {cls: "row"}, button("Check the evidence", startTour, "", {id: "start-tour"}), link("audit/advisory", "Full record"))],
+        h("div", {cls: "story-done", id: "story-done"}, h("p", {}, `An agent said ${a.before} and named a false note. A person approved the exact new text; the note was repaired and a correction published. Asked again: ${right("after")} of ${S.length} right. The public files are unchanged.`),
+          h("div", {cls: "row"}, h("a", {href: "#/audit/advisory", cls: "as-button", id: "open-evidence"}, "Inspect the evidence ", arrow()), button("Evidence tour, 4 stops", startTour, "link", {id: "start-tour"})))],
       limit: "Two agents, two questions each. They are told to trust a verified correction, but not that there is one. Four answers show that it can work, not how often.",
       lit: ["test", "memory", "knowledge"], routes: [["memory-test", "good"], ["knowledge-test", "good"]], phases: ["prove"], facts: {test: ["good", a.after], memory: ["good", "Repaired"], knowledge: ["good", `Found ${S.filter(x => x.found).length} of ${S.length}`]}}];
 }
@@ -623,8 +630,14 @@ const story = {id: "decision", step: 0, part: null};
 
 const stepsOf = id => STORIES[id][1]();
 const storyAfter = id => { const ids = Object.keys(STORIES); return ids[(ids.indexOf(id) + 1) % ids.length]; };
-const stepDots = (steps, choose) => steps.map((step, i) => h("li", {cls: i < story.step ? "is-past" : ""},
-  h("button", {type: "button", "aria-label": `Step ${i + 1}: ${step.title}`, "aria-current": i === story.step ? "step" : null, "data-step": i, onclick: () => choose(i)}, i + 1)));
+const arrow = () => h("span", {"aria-hidden": "true"}, "→");
+/* One segment for each step: filled up to the present one. A segment is also a way to go to its step. */
+const segments = (steps, choose) => steps.map((step, i) => h("li", {cls: i < story.step ? "is-past" : ""},
+  h("button", {type: "button", title: step.title, "aria-label": `Step ${i + 1}: ${step.title}`, "aria-current": i === story.step ? "step" : null, "data-step": i, onclick: () => choose(i)})));
+function hintText(id, steps, isLast) {
+  if (!isLast) return `Follow ${steps.length} steps. Click Next to continue.`;
+  return id === "decision" ? "Walkthrough complete" : "End of this story";
+}
 const partText = (part, close) => [h("h3", {}, part.name), h("p", {}, part.does), h("p", {}, h("b", {}, "In the recording: "), part.did), h("p", {cls: "limit"}, part.limit), h("div", {}, button("Back to the story", close))];
 const stepText = step => [h("h3", {}, step.title), ...step.body().flat(9), h("p", {cls: "limit"}, step.limit)];
 
@@ -634,38 +647,55 @@ function storyPanel(query = {}) {
   story.step = Math.min(Math.max((parseInt(query.step, 10) || 1) - 1, 0), stepsOf(story.id).length - 1);
   const map = architectureMap(id => showPart(story.part === id ? null : id));
   const tabs = h("div", {cls: "story-tabs", role: "group", "aria-label": "Recorded stories"}, Object.entries(STORIES).map(([id, [name]]) => h("button", {type: "button", "data-story": id, onclick: () => move(id, 0)}, name)), origin("real", "Real files, our test agents"));
-  const count = h("span", {cls: "small muted", id: "story-count"}), content = h("div", {cls: "story-body", "aria-live": "polite"}), dots = h("ol", {cls: "dots", "aria-label": "Steps"});
+  const count = h("span", {cls: "small muted", id: "story-count"}), content = h("div", {cls: "story-body", "aria-live": "polite"}), bar = h("ol", {cls: "segments", id: "story-steps", "aria-label": "Steps"});
+  const hint = h("p", {cls: "small story-hint", id: "story-hint", "aria-live": "polite"}), preview = h("p", {cls: "small muted story-preview", id: "story-preview"});
   const isLastStep = () => story.step === stepsOf(story.id).length - 1;
   const back = button("Back", () => move(story.id, story.step - 1), "", {id: "story-back"});
-  const next = button("Next", () => isLastStep() ? move(storyAfter(story.id), 0) : move(story.id, story.step + 1), "primary", {id: "story-next"});
+  const next = button("", () => isLastStep() ? move(storyAfter(story.id), 0) : move(story.id, story.step + 1), "", {id: "story-next"});
+  const controls = h("div", {cls: "row story-nav", id: "story-nav"}, back, next);
   function showPart(id) { story.part = id; update(); }
   function move(id, step) {
-    Object.assign(story, {id, step, part: null});
+    Object.assign(story, {id, step, part: null}); controls.classList.remove("is-cued");
     if (route().workspace === "overview") history.replaceState(null, "", `#/overview?story=${id}&step=${step + 1}`);
     update();
   }
   /* Drawing again removes or switches off the pressed button; the focus goes to its successor. */
   function keepFocus(pressed, wasInside) {
-    if (pressed.dataset.step) dots.querySelector(`[data-step="${pressed.dataset.step}"]`)?.focus();
+    if (pressed.dataset.step) bar.querySelector(`[data-step="${pressed.dataset.step}"]`)?.focus();
     else if (wasInside && (document.activeElement === document.body || back.disabled)) next.focus({preventScroll: true});
+  }
+  function guide(steps) {
+    const isLast = isLastStep(), leadsToEvidence = isLast && story.id === "decision";
+    hint.textContent = hintText(story.id, steps, isLast);
+    hint.classList.toggle("is-done", isLast);
+    next.replaceChildren(isLast ? "Next story" : "Next step ", isLast ? "" : arrow()); next.classList.toggle("primary", !leadsToEvidence);
+    preview.textContent = isLast || story.part ? "" : `Up next: ${steps[story.step + 1].title}`;
+    bar.replaceChildren(...segments(steps, i => move(story.id, i)));
   }
   function update() {
     const steps = stepsOf(story.id), step = steps[story.step], part = PARTS[story.part], pressed = document.activeElement, wasInside = pressed === back || content.contains(pressed);
     tabs.querySelectorAll("button").forEach(tab => tab.setAttribute("aria-pressed", String(tab.dataset.story === story.id)));
     count.textContent = part ? "About this part" : `Step ${story.step + 1} of ${steps.length}`;
     content.replaceChildren(...(part ? partText(part, () => showPart(null)) : stepText(step)));
-    dots.replaceChildren(...stepDots(steps, i => move(story.id, i)));
-    back.disabled = story.step === 0; next.textContent = isLastStep() ? "Next story" : "Next";
+    back.disabled = story.step === 0;
+    guide(steps);
     keepFocus(pressed, wasInside);
     map.show(step, story.part);
   }
   update();
-  const text = h("div", {cls: "story-text"}, h("div", {cls: "row between"}, count, h("div", {cls: "row", style: "gap:8px"}, back, next)), content, dots);
+  const text = h("div", {cls: "story-text"}, h("div", {cls: "row between"}, count, controls), h("div", {cls: "stack tight"}, hint, bar), content, preview);
   return h("section", {cls: "box story", id: "decision", "aria-label": "Walkthrough and architecture"}, tabs, h("div", {cls: "story-grid"}, text, h("div", {cls: "story-map"}, map.host)));
 }
+/* Starting moves the panel to the top and marks its two buttons once. After that only the visitor moves on. */
+const CUE_MS = 2200;
 function startWalkthrough() {
   go("overview?story=decision&step=1");
-  setTimeout(() => { const panel = $("#decision"); panel.scrollIntoView({block: "nearest"}); if (panel.getBoundingClientRect().top < 0 || panel.offsetHeight > innerHeight) panel.scrollIntoView({block: "start"}); $("#story-next").focus({preventScroll: true}); say("Walkthrough, step 1 of 6"); }, 60);
+  setTimeout(() => {
+    const controls = $("#story-nav"), isStill = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    $("#decision").scrollIntoView({block: "start", behavior: isStill ? "instant" : "smooth"});
+    $("#story-next").focus({preventScroll: true}); say("Walkthrough, step 1 of 6. Press Next step to continue.");
+    controls.classList.add("is-cued"); setTimeout(() => controls.classList.remove("is-cued"), CUE_MS);
+  }, 60);
 }
 
 /* ---------- overview: one real decision on the map, then the numbers, the incidents and what is not shown ---------- */

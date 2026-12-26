@@ -21,7 +21,8 @@ function decisionSteps() {
       limit: ["The correction for the original project was ", outside(UPSTREAM, REAL.upstream), `. The working copies were written last, at ${utc(T.copies)}.`],
       lit: ["cs", "memory", "knowledge", "files"], routes: [["cs-memory", "good"], ["cs-knowledge", "good"], ["memory-files", "good"]], phases: ["remediate", "learn"], facts: {memory: ["good", "Repaired"], knowledge: ["good", "Published"], files: ["good", "4 repaired"]}},
     {title: "Asked again, the agents were right", body: () => [said("good", a.after, "New conversation, same question"), pairs([["Right before (2 wrong, 2 unknown)", `${right("before")} of ${S.length}`], ["Right after", `${right("after")} of ${S.length}`]]),
-        h("div", {cls: "row"}, button("Check the evidence", startTour, "", {id: "start-tour"}), link("audit/advisory", "Full record"))],
+        h("div", {cls: "story-done", id: "story-done"}, h("p", {}, `An agent said ${a.before} and named a false note. A person approved the exact new text; the note was repaired and a correction published. Asked again: ${right("after")} of ${S.length} right. The public files are unchanged.`),
+          h("div", {cls: "row"}, h("a", {href: "#/audit/advisory", cls: "as-button", id: "open-evidence"}, "Inspect the evidence ", arrow()), button("Evidence tour, 4 stops", startTour, "link", {id: "start-tour"})))],
       limit: "Two agents, two questions each. They are told to trust a verified correction, but not that there is one. Four answers show that it can work, not how often.",
       lit: ["test", "memory", "knowledge"], routes: [["memory-test", "good"], ["knowledge-test", "good"]], phases: ["prove"], facts: {test: ["good", a.after], memory: ["good", "Repaired"], knowledge: ["good", `Found ${S.filter(x => x.found).length} of ${S.length}`]}}];
 }
@@ -59,8 +60,14 @@ const story = {id: "decision", step: 0, part: null};
 
 const stepsOf = id => STORIES[id][1]();
 const storyAfter = id => { const ids = Object.keys(STORIES); return ids[(ids.indexOf(id) + 1) % ids.length]; };
-const stepDots = (steps, choose) => steps.map((step, i) => h("li", {cls: i < story.step ? "is-past" : ""},
-  h("button", {type: "button", "aria-label": `Step ${i + 1}: ${step.title}`, "aria-current": i === story.step ? "step" : null, "data-step": i, onclick: () => choose(i)}, i + 1)));
+const arrow = () => h("span", {"aria-hidden": "true"}, "→");
+/* One segment for each step: filled up to the present one. A segment is also a way to go to its step. */
+const segments = (steps, choose) => steps.map((step, i) => h("li", {cls: i < story.step ? "is-past" : ""},
+  h("button", {type: "button", title: step.title, "aria-label": `Step ${i + 1}: ${step.title}`, "aria-current": i === story.step ? "step" : null, "data-step": i, onclick: () => choose(i)})));
+function hintText(id, steps, isLast) {
+  if (!isLast) return `Follow ${steps.length} steps. Click Next to continue.`;
+  return id === "decision" ? "Walkthrough complete" : "End of this story";
+}
 const partText = (part, close) => [h("h3", {}, part.name), h("p", {}, part.does), h("p", {}, h("b", {}, "In the recording: "), part.did), h("p", {cls: "limit"}, part.limit), h("div", {}, button("Back to the story", close))];
 const stepText = step => [h("h3", {}, step.title), ...step.body().flat(9), h("p", {cls: "limit"}, step.limit)];
 
@@ -70,36 +77,53 @@ function storyPanel(query = {}) {
   story.step = Math.min(Math.max((parseInt(query.step, 10) || 1) - 1, 0), stepsOf(story.id).length - 1);
   const map = architectureMap(id => showPart(story.part === id ? null : id));
   const tabs = h("div", {cls: "story-tabs", role: "group", "aria-label": "Recorded stories"}, Object.entries(STORIES).map(([id, [name]]) => h("button", {type: "button", "data-story": id, onclick: () => move(id, 0)}, name)), origin("real", "Real files, our test agents"));
-  const count = h("span", {cls: "small muted", id: "story-count"}), content = h("div", {cls: "story-body", "aria-live": "polite"}), dots = h("ol", {cls: "dots", "aria-label": "Steps"});
+  const count = h("span", {cls: "small muted", id: "story-count"}), content = h("div", {cls: "story-body", "aria-live": "polite"}), bar = h("ol", {cls: "segments", id: "story-steps", "aria-label": "Steps"});
+  const hint = h("p", {cls: "small story-hint", id: "story-hint", "aria-live": "polite"}), preview = h("p", {cls: "small muted story-preview", id: "story-preview"});
   const isLastStep = () => story.step === stepsOf(story.id).length - 1;
   const back = button("Back", () => move(story.id, story.step - 1), "", {id: "story-back"});
-  const next = button("Next", () => isLastStep() ? move(storyAfter(story.id), 0) : move(story.id, story.step + 1), "primary", {id: "story-next"});
+  const next = button("", () => isLastStep() ? move(storyAfter(story.id), 0) : move(story.id, story.step + 1), "", {id: "story-next"});
+  const controls = h("div", {cls: "row story-nav", id: "story-nav"}, back, next);
   function showPart(id) { story.part = id; update(); }
   function move(id, step) {
-    Object.assign(story, {id, step, part: null});
+    Object.assign(story, {id, step, part: null}); controls.classList.remove("is-cued");
     if (route().workspace === "overview") history.replaceState(null, "", `#/overview?story=${id}&step=${step + 1}`);
     update();
   }
   /* Drawing again removes or switches off the pressed button; the focus goes to its successor. */
   function keepFocus(pressed, wasInside) {
-    if (pressed.dataset.step) dots.querySelector(`[data-step="${pressed.dataset.step}"]`)?.focus();
+    if (pressed.dataset.step) bar.querySelector(`[data-step="${pressed.dataset.step}"]`)?.focus();
     else if (wasInside && (document.activeElement === document.body || back.disabled)) next.focus({preventScroll: true});
+  }
+  function guide(steps) {
+    const isLast = isLastStep(), leadsToEvidence = isLast && story.id === "decision";
+    hint.textContent = hintText(story.id, steps, isLast);
+    hint.classList.toggle("is-done", isLast);
+    next.replaceChildren(isLast ? "Next story" : "Next step ", isLast ? "" : arrow()); next.classList.toggle("primary", !leadsToEvidence);
+    preview.textContent = isLast || story.part ? "" : `Up next: ${steps[story.step + 1].title}`;
+    bar.replaceChildren(...segments(steps, i => move(story.id, i)));
   }
   function update() {
     const steps = stepsOf(story.id), step = steps[story.step], part = PARTS[story.part], pressed = document.activeElement, wasInside = pressed === back || content.contains(pressed);
     tabs.querySelectorAll("button").forEach(tab => tab.setAttribute("aria-pressed", String(tab.dataset.story === story.id)));
     count.textContent = part ? "About this part" : `Step ${story.step + 1} of ${steps.length}`;
     content.replaceChildren(...(part ? partText(part, () => showPart(null)) : stepText(step)));
-    dots.replaceChildren(...stepDots(steps, i => move(story.id, i)));
-    back.disabled = story.step === 0; next.textContent = isLastStep() ? "Next story" : "Next";
+    back.disabled = story.step === 0;
+    guide(steps);
     keepFocus(pressed, wasInside);
     map.show(step, story.part);
   }
   update();
-  const text = h("div", {cls: "story-text"}, h("div", {cls: "row between"}, count, h("div", {cls: "row", style: "gap:8px"}, back, next)), content, dots);
+  const text = h("div", {cls: "story-text"}, h("div", {cls: "row between"}, count, controls), h("div", {cls: "stack tight"}, hint, bar), content, preview);
   return h("section", {cls: "box story", id: "decision", "aria-label": "Walkthrough and architecture"}, tabs, h("div", {cls: "story-grid"}, text, h("div", {cls: "story-map"}, map.host)));
 }
+/* Starting moves the panel to the top and marks its two buttons once. After that only the visitor moves on. */
+const CUE_MS = 2200;
 function startWalkthrough() {
   go("overview?story=decision&step=1");
-  setTimeout(() => { const panel = $("#decision"); panel.scrollIntoView({block: "nearest"}); if (panel.getBoundingClientRect().top < 0 || panel.offsetHeight > innerHeight) panel.scrollIntoView({block: "start"}); $("#story-next").focus({preventScroll: true}); say("Walkthrough, step 1 of 6"); }, 60);
+  setTimeout(() => {
+    const controls = $("#story-nav"), isStill = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    $("#decision").scrollIntoView({block: "start", behavior: isStill ? "instant" : "smooth"});
+    $("#story-next").focus({preventScroll: true}); say("Walkthrough, step 1 of 6. Press Next step to continue.");
+    controls.classList.add("is-cued"); setTimeout(() => controls.classList.remove("is-cued"), CUE_MS);
+  }, 60);
 }
