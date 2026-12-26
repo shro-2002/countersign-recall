@@ -2,7 +2,7 @@
 
 ## 2 minutes, nothing to install
 
-Open `dashboard/public/index.html` in a modern browser.
+Open **[shro-2002.github.io/countersign-recall](https://shro-2002.github.io/countersign-recall/)**. It needs no sign-in. The same file is in the repository: `dashboard/public/index.html`.
 
 **The first box answers the question of Challenge 07 for one real answer: why did the agent say that?** What we asked, what it answered, its reason from Meko's trace, what it had read, what is true, who approved the repair, and what agents say now.
 

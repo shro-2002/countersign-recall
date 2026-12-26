@@ -8,7 +8,7 @@
 | Item | State | Who |
 |---|---|---|
 | Video under 5 minutes, as a link | Storyboard ready ([4 min](demo-script.md)). **Not recorded** | Owner |
-| GitHub repository, public or open source, with setup instructions | Setup works from a clean copy. **There is no public repository yet** | Owner |
+| GitHub repository, public or open source, with setup instructions | [Public](https://github.com/shro-2002/countersign-recall) since 26 December 2026. Setup and every command were tried in an anonymous clone | Done |
 | Documentation (optional) | README, [architecture](architecture.md), [Meko evidence](meko-evidence-matrix.md), [limits](../../LIMITATIONS.md) | Done |
 
 ## What Theme 7 asks for
@@ -24,13 +24,13 @@
 ## Before the repository becomes public
 
 - [x] Licence: Apache-2.0 (`LICENSE`, `NOTICE`). `data/memshield/` stays CC BY-SA 4.0 and keeps its own licence file
-- [ ] The published branch is `main`, so that visitors see this version
+- [x] The published branch is `main`, so that visitors see this version
 - [x] No keys in the files or in the history (searched for Anthropic, NVIDIA, Groq, AWS and GitHub key patterns; the matches are test dummies)
 - [x] No private e-mail address or home directory in files or history, and no personal name in the files. Commits use a GitHub no-reply address
-- [ ] Publish a new repository with one commit, without the internal notes and with placeholders for the Meko datapack ids. Built and tested locally on 26 December, not pushed
+- [x] A new repository, without the internal notes and with placeholders for the Meko datapack ids. Published on 26 December
 - [x] `uv sync`, `uv run pytest -q` and `uv run python scripts/validate_claims.py` pass in a fresh clone
-- [ ] Publish only `dashboard/public/` as the web page: [checklist](hosting-checklist.md)
-- [ ] The repository is called `countersign-recall`. The owner's public `countersign` is another project
+- [x] Only `dashboard/public/` is the web page: [checklist](hosting-checklist.md)
+- [x] The repository is called `countersign-recall`. The owner's public `countersign` is another project
 
 ## Before the video
 

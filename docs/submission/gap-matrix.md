@@ -42,4 +42,5 @@ tested offline, what is missing. **Offline** means a stand-in for Meko and scrip
 | Clean clone | The public copy is built, installed and tested on 26 December | None |
 | Security review | Every finding so far is fixed, those of the automatic checks on each commit included | None known |
 | [Live-run protocol](../live-run-protocol.md): questions, scoring and what we may say | Frozen before the run, then followed; not public before it | None |
-| Public repository, hosting, video | Not done | Owner's approval |
+| Public repository, hosting | Done on 26 December 2026, checked without signing in | None |
+| Video | Not recorded | The owner |

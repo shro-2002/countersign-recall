@@ -94,7 +94,7 @@ We give no score.
 | Impact (25) | Two withdrawn advisories in real public instruction files, one with 0 of 4 to 4 of 4 | One of two incidents showed no gain. No outside user, no known harm in the real cases |
 | Technical execution (20) | Lost approvals are asked for again; nothing twice; approval bound to the exact text; three databases | One of three repairs lost good advice. Partially recovered |
 | Innovation (15) | A restored copy acts only on approvals in its own ledger, and asks again; each answer joined to the version of the note it had read | Finding copies and replaying decisions is not new |
-| Presentation (10) | Predictions written first; what went against us is on this page | The video is not recorded, the page not hosted |
+| Presentation (10) | Predictions written first; what went against us is on this page | The video is not recorded |
 
 ## 8. Check it yourself
 

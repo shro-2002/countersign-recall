@@ -4,9 +4,9 @@ Only the folder `dashboard/public/` is published: one page and one file of heade
 
 ## Before
 
-- [ ] `uv run python scripts/build_judge_app.py` leaves `git status` clean, so the page belongs to this commit
-- [ ] `uv run pytest -q tests/test_judge_app.py` passes
-- [ ] `grep -nE "sk-ant|nvapi-|gsk_|mko_|Bearer |/Users/" dashboard/public/index.html` finds nothing
+- [x] `uv run python scripts/build_judge_app.py` leaves `git status` clean, so the page belongs to this commit
+- [x] `uv run pytest -q tests/test_judge_app.py` passes
+- [x] `grep -nE "sk-ant|nvapi-|gsk_|mko_|Bearer |/Users/" dashboard/public/index.html` finds nothing
 
 ## Publish
 
@@ -15,9 +15,10 @@ Only the folder `dashboard/public/` is published: one page and one file of heade
 
 ## After, in a private window
 
-- [ ] The page opens without a sign-in and the first box is *Why did the agent say that?*
-- [ ] *Walk through one answer* goes through all four steps
-- [ ] *Audit*, *Integrity check* verifies the records and catches a changed one
-- [ ] The developer tools show one request and no error
-- [ ] It works on a phone
-- [ ] The address is in the README, in the entry form and in the description of the video
+- [x] The page opens without a sign-in and the first box is *Why did the agent say that?*
+- [x] *Walk through one answer* goes through all four steps
+- [x] *Audit*, *Integrity check* verifies the records and catches a changed one
+- [x] The developer tools show one request and no error
+- [x] It works on a phone
+- [x] The address is in the README
+- [ ] The address is in the entry form and in the description of the video

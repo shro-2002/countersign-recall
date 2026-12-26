@@ -83,5 +83,5 @@ None of these is new by itself. For finding wrong decisions, a trusted correctio
 ## Not done
 
 No independent usability test with people has been done, and nobody outside the team has approved anything. The protocols are kept for later ([trial](../human-approval-test.md), [usability test](../usability-study/README.md), [comparison](../comparison-study/README.md),
-[skill files](../comparison-study/skill-files.md)). The owner approved every change in the three runs on real advisories. The bank workflow that starts from one report has not been run on Meko Cloud. The page is not hosted, the
-video is not recorded, and the repository is not public. Those are the owner's steps.
+[skill files](../comparison-study/skill-files.md)). The owner approved every change in the three runs on real advisories. The bank workflow that starts from one report has not been run on Meko Cloud. The
+video is not recorded.
